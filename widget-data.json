@@ -1,11 +1,11 @@
 {
-  "headline": "1 en directo",
+  "headline": "Próximas citas",
   "headlineDetail": "Fútbol, F1 y MotoGP · hora peninsular española",
-  "item1Title": "Real Madrid 0–1 Deportivo Alavés · 0–1",
-  "item1Detail": "LALIGA · EN DIRECTO",
-  "item2Title": "GP Valencia 🇪🇸 · Warm Up",
-  "item2Detail": "MOTOGP · dom, 29 nov, 10:40",
-  "item3Title": "Valencia CF – CA Osasuna",
-  "item3Detail": "LALIGA · dom, 29 nov, 14:00",
-  "url": "https://steven2506.github.io/CONTENIDO-DEPORTIVO/deportes.html"
+  "item1Title": "GP Valencia 🇪🇸 · Warm Up",
+  "item1Detail": "MOTOGP · dom, 29 nov, 10:40",
+  "item2Title": "Valencia CF – CA Osasuna",
+  "item2Detail": "LALIGA · dom, 29 nov, 14:00",
+  "item3Title": "GP Valencia 🇪🇸 · Carrera",
+  "item3Detail": "MOTOGP · dom, 29 nov, 15:00",
+  "url": "https://steven2506.github.io/CONTENIDO-DEPORTIVO/motogp-gp.html?id=valencia"
 }
