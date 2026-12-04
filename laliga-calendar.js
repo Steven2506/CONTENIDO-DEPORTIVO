@@ -168,7 +168,7 @@ const laligaCalendar={
     {date:"Domingo, 29 de noviembre",time:"14:00",iso:"2026-11-29T14:00:00+01:00",home:"Valencia CF",away:"CA Osasuna",venue:"Camp de Mestalla",status:"Finalizado",referee:null,var:null,state:"finished",homeScore:1,awayScore:1}
   ],
   15:[
-    {date:"Viernes, 4 de diciembre",time:"21:00",iso:"2026-12-04T21:00:00+01:00",home:"Deportivo Alavés",away:"RCD Espanyol de Barcelona",venue:"Mendizorroza",status:"Programado",referee:null,var:null,state:"scheduled"},
+    {date:"Viernes, 4 de diciembre",time:"21:00",iso:"2026-12-04T21:00:00+01:00",home:"Deportivo Alavés",away:"RCD Espanyol de Barcelona",venue:"Mendizorroza",status:"Finalizado",referee:null,var:null,state:"finished",homeScore:2,awayScore:2},
     {date:"Domingo, 6 de diciembre",time:"16:15",iso:"2026-12-06T16:15:00+01:00",home:"Athletic Club",away:"Real Madrid",venue:"Estadio San Mamés",status:"Programado",referee:null,var:null,state:"scheduled"},
     {date:"Domingo, 6 de diciembre",time:"21:00",iso:"2026-12-06T21:00:00+01:00",home:"Atlético de Madrid",away:"Real Betis",venue:"Riyadh Air Metropolitano",status:"Programado",referee:null,var:null,state:"scheduled"},
     {date:"Sábado, 5 de diciembre",time:"21:00",iso:"2026-12-05T21:00:00+01:00",home:"FC Barcelona",away:"Celta",venue:"Spotify Camp Nou",status:"Programado",referee:null,var:null,state:"scheduled"},
@@ -180,16 +180,16 @@ const laligaCalendar={
     {date:"Sábado, 5 de diciembre",time:"18:30",iso:"2026-12-05T18:30:00+01:00",home:"Villarreal CF",away:"Real Sociedad",venue:"Estadio de la Cerámica",status:"Programado",referee:null,var:null,state:"scheduled"}
   ],
   16:[
-    {date:"Domingo, 13 de diciembre",time:"Por confirmar",iso:null,home:"Atlético de Madrid",away:"Valencia CF",venue:"Por confirmar",status:"Calendario oficial",referee:null,var:null},
-    {date:"Domingo, 13 de diciembre",time:"Por confirmar",iso:null,home:"Real Betis",away:"R. Racing Club",venue:"Por confirmar",status:"Calendario oficial",referee:null,var:null},
-    {date:"Domingo, 13 de diciembre",time:"Por confirmar",iso:null,home:"RC Deportivo",away:"Athletic Club",venue:"Por confirmar",status:"Calendario oficial",referee:null,var:null},
-    {date:"Domingo, 13 de diciembre",time:"Por confirmar",iso:null,home:"Elche CF",away:"Sevilla FC",venue:"Por confirmar",status:"Calendario oficial",referee:null,var:null},
-    {date:"Domingo, 13 de diciembre",time:"Por confirmar",iso:null,home:"RCD Espanyol de Barcelona",away:"Celta",venue:"Por confirmar",status:"Calendario oficial",referee:null,var:null},
-    {date:"Domingo, 13 de diciembre",time:"Por confirmar",iso:null,home:"Levante UD",away:"Deportivo Alavés",venue:"Por confirmar",status:"Calendario oficial",referee:null,var:null},
-    {date:"Domingo, 13 de diciembre",time:"Por confirmar",iso:null,home:"Málaga CF",away:"FC Barcelona",venue:"Por confirmar",status:"Calendario oficial",referee:null,var:null},
-    {date:"Domingo, 13 de diciembre",time:"Por confirmar",iso:null,home:"Real Madrid",away:"CA Osasuna",venue:"Por confirmar",status:"Calendario oficial",referee:null,var:null},
-    {date:"Domingo, 13 de diciembre",time:"Por confirmar",iso:null,home:"Real Sociedad",away:"Getafe CF",venue:"Por confirmar",status:"Calendario oficial",referee:null,var:null},
-    {date:"Domingo, 13 de diciembre",time:"Por confirmar",iso:null,home:"Villarreal CF",away:"Rayo Vallecano",venue:"Por confirmar",status:"Calendario oficial",referee:null,var:null}
+    {date:"Domingo, 13 de diciembre",time:"14:00",iso:"2026-12-13T14:00:00+01:00",home:"Atlético de Madrid",away:"Valencia CF",venue:"Riyadh Air Metropolitano",status:"Programado",referee:null,var:null,state:"scheduled"},
+    {date:"Sábado, 12 de diciembre",time:"21:00",iso:"2026-12-12T21:00:00+01:00",home:"Real Betis",away:"R. Racing Club",venue:"Estadio La Cartuja",status:"Programado",referee:null,var:null,state:"scheduled"},
+    {date:"Domingo, 13 de diciembre",time:"16:15",iso:"2026-12-13T16:15:00+01:00",home:"RC Deportivo",away:"Athletic Club",venue:"Estadio ABANCA-RIAZOR",status:"Programado",referee:null,var:null,state:"scheduled"},
+    {date:"Viernes, 11 de diciembre",time:"21:00",iso:"2026-12-11T21:00:00+01:00",home:"Elche CF",away:"Sevilla FC",venue:"Estadio Martínez Valero",status:"Programado",referee:null,var:null,state:"scheduled"},
+    {date:"Lunes, 14 de diciembre",time:"21:00",iso:"2026-12-14T21:00:00+01:00",home:"RCD Espanyol de Barcelona",away:"Celta",venue:"RCDE Stadium",status:"Programado",referee:null,var:null,state:"scheduled"},
+    {date:"Sábado, 12 de diciembre",time:"14:00",iso:"2026-12-12T14:00:00+01:00",home:"Levante UD",away:"Deportivo Alavés",venue:"Estadio Ciutat de València",status:"Programado",referee:null,var:null,state:"scheduled"},
+    {date:"Sábado, 12 de diciembre",time:"18:30",iso:"2026-12-12T18:30:00+01:00",home:"Málaga CF",away:"FC Barcelona",venue:"La Rosaleda",status:"Programado",referee:null,var:null,state:"scheduled"},
+    {date:"Domingo, 13 de diciembre",time:"21:00",iso:"2026-12-13T21:00:00+01:00",home:"Real Madrid",away:"CA Osasuna",venue:"Bernabéu",status:"Programado",referee:null,var:null,state:"scheduled"},
+    {date:"Domingo, 13 de diciembre",time:"18:30",iso:"2026-12-13T18:30:00+01:00",home:"Real Sociedad",away:"Getafe CF",venue:"Anoeta",status:"Programado",referee:null,var:null,state:"scheduled"},
+    {date:"Sábado, 12 de diciembre",time:"16:15",iso:"2026-12-12T16:15:00+01:00",home:"Villarreal CF",away:"Rayo Vallecano",venue:"Estadio de la Cerámica",status:"Programado",referee:null,var:null,state:"scheduled"}
   ],
   17:[
     {date:"Domingo, 20 de diciembre",time:"Por confirmar",iso:null,home:"Deportivo Alavés",away:"Elche CF",venue:"Por confirmar",status:"Calendario oficial",referee:null,var:null},
