@@ -1,11 +1,11 @@
 {
-  "headline": "Próximas citas",
+  "headline": "1 en directo",
   "headlineDetail": "Fútbol, F1 y MotoGP · hora peninsular española",
-  "item1Title": "Getafe CF – Valencia CF",
-  "item1Detail": "LALIGA · dom, 6 dic, 18:30",
-  "item2Title": "Atlético de Madrid – Real Betis",
-  "item2Detail": "LALIGA · dom, 6 dic, 21:00",
-  "item3Title": "Sevilla FC – Málaga CF",
-  "item3Detail": "LALIGA · lun, 7 dic, 21:00",
+  "item1Title": "Atlético de Madrid 0–0 Real Betis · 0–0",
+  "item1Detail": "LALIGA · EN DIRECTO",
+  "item2Title": "Sevilla FC – Málaga CF",
+  "item2Detail": "LALIGA · lun, 7 dic, 21:00",
+  "item3Title": "Viking – Feyenoord",
+  "item3Detail": "CHAMPIONS · mar, 8 dic, 18:45",
   "url": "https://steven2506.github.io/CONTENIDO-DEPORTIVO/deportes.html"
 }
