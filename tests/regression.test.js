@@ -33,7 +33,7 @@ function loadHomeFootballState(now){
   const FixedDate=class extends Date{static now(){return now;}};
   const context={Date:FixedDate};
   vm.createContext(context);
-  vm.runInContext(state+"\\nglobalThis.__state=homeFootballState;",context);
+  vm.runInContext(state+"\nglobalThis.__state=homeFootballState;",context);
   return context.__state;
 }
 function matchStateForTest(match){
