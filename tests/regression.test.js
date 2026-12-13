@@ -28,13 +28,12 @@ test("los partidos finalizados nunca aparecen como directos",()=>{
 });
 function loadHomeFootballState(now){
   const source=fs.readFileSync("home.js","utf8");
-  const live=source.match(/function isFootballLive\(match\)\{[\s\S]*?\n\}/)?.[0];
-  const state=source.match(/function homeFootballState\(match\)\{[^\n]*\}/)?.[0];
-  assert(live&&state,"No se encontraron las funciones reales de estado de la portada");
+  const state=source.match(/function homeFootballState\\(match\\)\\{[\\s\\S]*?\\n\\}/)?.[0];
+  assert(state,"No se encontró la función real de estado de la portada");
   const FixedDate=class extends Date{static now(){return now;}};
   const context={Date:FixedDate};
   vm.createContext(context);
-  vm.runInContext(live+"\n"+state+"\nglobalThis.__state=homeFootballState;",context);
+  vm.runInContext(state+"\\nglobalThis.__state=homeFootballState;",context);
   return context.__state;
 }
 function matchStateForTest(match){
@@ -74,18 +73,20 @@ test("los minutos y añadidos tienen rangos plausibles",()=>{
     }
   }
 });
-test("la portada no conserva partidos obsoletos como directos",()=>{
+test("la portada y fútbol descartan estados directos obsoletos con el mismo criterio",()=>{
   const now=Date.parse("2026-12-13T20:00:00Z"),state=loadHomeFootballState(now);
-  const recent={state:"live",iso:new Date(now-149*60*1000).toISOString(),homeScore:1,awayScore:0};
-  const staleWithScore={state:"live",iso:new Date(now-151*60*1000).toISOString(),homeScore:1,awayScore:0};
-  const staleWithoutScore={state:"live",iso:new Date(now-151*60*1000).toISOString()};
+  const recent={state:"live",iso:new Date(now-179*60*1000).toISOString(),homeScore:1,awayScore:0};
+  const staleWithScore={state:"live",iso:new Date(now-181*60*1000).toISOString(),homeScore:1,awayScore:0};
+  const staleWithoutScore={state:"live",iso:new Date(now-181*60*1000).toISOString()};
+  const stalePeriod={state:"live",iso:new Date(now-100*60*1000).toISOString(),period:"SecondHalf",periodStart:new Date(now-76*60*1000).toISOString(),homeScore:1,awayScore:0};
   assert.equal(state(recent),"live");
   assert.equal(state(staleWithScore),"finished");
   assert.equal(state(staleWithoutScore),"pending");
+  assert.equal(state(stalePeriod),"finished");
   assert.equal(state({state:"live"}),"live");
   assert.equal(state({state:"finished"}),"finished");
   for(const match of Object.values(loadFootball().laligaRounds).flat()){
-    if(match.state==="live"&&match.iso&&now-new Date(match.iso).getTime()>=150*60*1000){
+    if(match.state==="live"&&match.iso&&now-new Date(match.iso).getTime()>=180*60*1000){
       assert.notEqual(state(match),"live",match.home+"–"+match.away+" conserva un estado directo obsoleto");
     }
   }
