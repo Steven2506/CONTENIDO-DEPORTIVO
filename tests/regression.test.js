@@ -24,30 +24,19 @@ test("los partidos finalizados nunca aparecen como directos",()=>{
   assert.equal(finished.state,"finished");
   assert.equal(finished.homeScore,1);
   assert.equal(finished.awayScore,3);
-  assert.equal(matchStateForTest(finished),"finished");
+  assert.equal(loadFootballStateFunction("football.js","matchState",Date.now())(finished),"finished");
 });
-function loadHomeFootballState(now){
-  const source=fs.readFileSync("home.js","utf8");
-  const state=source.match(/function homeFootballState\(match\)\{[\s\S]*?\n\}/)?.[0];
-  assert(state,"No se encontró la función real de estado de la portada");
+function loadFootballStateFunction(path,functionName,now){
+  const source=fs.readFileSync(path,"utf8");
+  const pattern=functionName==="matchState"?/function matchState\\(match\\)\\{[\\s\\S]*?\\n\\}/:/function homeFootballState\\(match\\)\\{[\\s\\S]*?\\n\\}/;
+  const state=source.match(pattern)?.[0];
+  assert(state,"No se encontró "+functionName+" en "+path);
   const FixedDate=class extends Date{static now(){return now;}};
   const context={Date:FixedDate};
   vm.createContext(context);
-  vm.runInContext(state+"\nglobalThis.__state=homeFootballState;",context);
+  const dependency=functionName==="matchState"?"function inferredKickoffState(match){return null;}\\n":"";
+  vm.runInContext(dependency+state+"\\nglobalThis.__state="+functionName+";",context);
   return context.__state;
-}
-function matchStateForTest(match){
-  const hasScore=Number.isInteger(match.homeScore)&&Number.isInteger(match.awayScore);
-  const explicitStatus=String(match.status||"").trim().toLowerCase();
-  const explicitFinished=match.state==="finished"||["finalizado","final","ft","complete","completed"].includes(explicitStatus);
-  if(explicitFinished)return "finished";
-  if(match.state==="live"){
-    const sinceKickoff=match.iso?Date.now()-new Date(match.iso).getTime():0;
-    if(sinceKickoff>180*60*1000&&hasScore)return "finished";
-    return "live";
-  }
-  if(match.iso&&Date.now()-new Date(match.iso).getTime()>=180*60*1000)return hasScore?"finished":"pending";
-  return match.state||"scheduled";
 }
 test("ningún partido finalizado carece de marcador",()=>{
   const data=loadFootball();
@@ -74,20 +63,23 @@ test("los minutos y añadidos tienen rangos plausibles",()=>{
   }
 });
 test("la portada y fútbol descartan estados directos obsoletos con el mismo criterio",()=>{
-  const now=Date.parse("2026-12-13T20:00:00Z"),state=loadHomeFootballState(now);
+  const now=Date.parse("2026-12-13T20:00:00Z");
+  const states=[loadFootballStateFunction("football.js","matchState",now),loadFootballStateFunction("home.js","homeFootballState",now)];
   const recent={state:"live",iso:new Date(now-179*60*1000).toISOString(),homeScore:1,awayScore:0};
   const staleWithScore={state:"live",iso:new Date(now-181*60*1000).toISOString(),homeScore:1,awayScore:0};
   const staleWithoutScore={state:"live",iso:new Date(now-181*60*1000).toISOString()};
   const stalePeriod={state:"live",iso:new Date(now-100*60*1000).toISOString(),period:"SecondHalf",periodStart:new Date(now-76*60*1000).toISOString(),homeScore:1,awayScore:0};
-  assert.equal(state(recent),"live");
-  assert.equal(state(staleWithScore),"finished");
-  assert.equal(state(staleWithoutScore),"pending");
-  assert.equal(state(stalePeriod),"finished");
-  assert.equal(state({state:"live"}),"live");
-  assert.equal(state({state:"finished"}),"finished");
-  for(const match of Object.values(loadFootball().laligaRounds).flat()){
-    if(match.state==="live"&&match.iso&&now-new Date(match.iso).getTime()>=180*60*1000){
-      assert.notEqual(state(match),"live",match.home+"–"+match.away+" conserva un estado directo obsoleto");
+  for(const state of states){
+    assert.equal(state(recent),"live");
+    assert.equal(state(staleWithScore),"finished");
+    assert.equal(state(staleWithoutScore),"pending");
+    assert.equal(state(stalePeriod),"finished");
+    assert.equal(state({state:"live"}),"live");
+    assert.equal(state({state:"finished"}),"finished");
+    for(const match of Object.values(loadFootball().laligaRounds).flat()){
+      if(match.state==="live"&&match.iso&&now-new Date(match.iso).getTime()>=180*60*1000){
+        assert.notEqual(state(match),"live",match.home+"–"+match.away+" conserva un estado directo obsoleto");
+      }
     }
   }
 });
