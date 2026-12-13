@@ -28,14 +28,14 @@ test("los partidos finalizados nunca aparecen como directos",()=>{
 });
 function loadFootballStateFunction(path,functionName,now){
   const source=fs.readFileSync(path,"utf8");
-  const pattern=functionName==="matchState"?/function matchState\\(match\\)\\{[\\s\\S]*?\\n\\}/:/function homeFootballState\\(match\\)\\{[\\s\\S]*?\\n\\}/;
+  const pattern=functionName==="matchState"?/function matchState\(match\)\{[\s\S]*?\n\}/:/function homeFootballState\(match\)\{[\s\S]*?\n\}/;
   const state=source.match(pattern)?.[0];
   assert(state,"No se encontró "+functionName+" en "+path);
   const FixedDate=class extends Date{static now(){return now;}};
   const context={Date:FixedDate};
   vm.createContext(context);
-  const dependency=functionName==="matchState"?"function inferredKickoffState(match){return null;}\\n":"";
-  vm.runInContext(dependency+state+"\\nglobalThis.__state="+functionName+";",context);
+  const dependency=functionName==="matchState"?"function inferredKickoffState(match){return null;}\n":"";
+  vm.runInContext(dependency+state+"\nglobalThis.__state="+functionName+";",context);
   return context.__state;
 }
 test("ningún partido finalizado carece de marcador",()=>{
