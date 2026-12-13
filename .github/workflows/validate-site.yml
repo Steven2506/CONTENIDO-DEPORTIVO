@@ -19,6 +19,10 @@ jobs:
         run: |
           for file in *.js; do node --check "$file"; done
           node --test tests/regression.test.js
+      - name: Validar scripts Python y cierre de temporada MotoGP
+        run: |
+          python -m py_compile scripts/update_laliga_results.py scripts/update_champions.py scripts/update_motogp_schedule.py scripts/update_referees.py
+          python scripts/test_motogp_schedule.py
       - name: Comprobar HTML
         run: |
           python - <<'PY'
