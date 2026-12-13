@@ -312,3 +312,13 @@ test("el sincronizador actualiza horarios oficiales y sus cachés",()=>{
   assert.match(workflow,/node --check laliga-calendar\.js/);
   assert.match(workflow,/git add -- sports-data\.js laliga-current\.js laliga-calendar\.js/);
 });
+
+test("las automatizaciones solo publican desde main",()=>{
+  const workflows=["update-laliga-results.yml","update-champions.yml","update-motogp-schedule.yml","update-referees.yml","update-widget-data.yml"];
+  const mainGuard="if: github.ref == "+String.fromCharCode(39)+"refs/heads/main"+String.fromCharCode(39);
+  for(const name of workflows){
+    const source=fs.readFileSync(".github/workflows/"+name,"utf8");
+    assert.ok(source.includes(mainGuard),name+" puede publicar desde una rama de pruebas");
+    if(source.includes("  push:"))assert.ok(source.includes("branches: [main]"),name+" dispara automatizaciones fuera de main");
+  }
+});
