@@ -144,7 +144,33 @@ def main() -> int:
             raise RuntimeError(f"La ronda oficial del {start} no coincide con el calendario local")
         candidates.append((race, event))
     if not candidates:
-        raise RuntimeError("La API de MotoGP no devolvió rondas próximas para sincronizar")
+        # En el parón entre temporadas no existen sesiones futuras que sincronizar.
+        # Solo tratamos la ausencia de candidatos como un resultado normal si la API
+        # confirma que están presentes las 22 rondas del calendario local y todas
+        # han terminado. Si faltan eventos o hay fechas incoherentes, mantenemos
+        # el fallo para no ocultar una incidencia real de la fuente.
+        official_events = {
+            event.get("date_start"): event
+            for event in events
+            if isinstance(event.get("date_start"), str)
+        }
+        season_events = [official_events.get(race["date"][:10]) for race in races]
+        season_is_complete = (
+            len(season_events) == len(races)
+            and all(
+                event
+                and isinstance(event.get("date_end"), str)
+                and date.fromisoformat(event["date_end"]) < today
+                for event in season_events
+            )
+        )
+        if season_is_complete:
+            print(
+                f"Temporada {SEASON} finalizada: {len(races)} rondas verificadas; "
+                "no hay horarios próximos que actualizar."
+            )
+            return 0
+        raise RuntimeError("La API de MotoGP no devolvió rondas próximas para sincronizar y no se pudo confirmar el cierre de temporada")
 
     schedule = existing_schedule()
     changed_events = 0
