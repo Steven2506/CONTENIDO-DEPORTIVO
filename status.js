@@ -24,7 +24,7 @@ function dataChecks(){
     (match.iso&&Date.now()-new Date(match.iso).getTime()>180*60*1000)||
     (match.period==="SecondHalf"&&match.periodStart&&Date.now()-new Date(match.periodStart).getTime()>75*60*1000)
   ));
-  const badMinutes=league.filter(match=>{if(match.minute==null)return false;if(typeof match.minute==="number")return match.minute<0||match.minute>130;const parsed=String(match.minute).match(/^(45|90|105|120)\\+(\\d{1,2})$/);return !parsed||Number(parsed[2])>20;});
+  const badMinutes=league.filter(match=>{if(match.minute==null)return false;if(typeof match.minute==="number")return match.minute<0||match.minute>130;const parsed=String(match.minute).match(/^(45|90|105|120)\+(\d{1,2})$/);return !parsed||Number(parsed[2])>20;});
   const scheduled=all.filter(match=>match.state==="scheduled"||!match.state).length;
   const f1=typeof F1_CALENDAR!=="undefined"?F1_CALENDAR:[];
   const moto=window.MotoGPSchedule?.calendar||[];
