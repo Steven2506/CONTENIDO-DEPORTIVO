@@ -120,6 +120,37 @@ def bust_browser_cache() -> None:
         path.write_text(updated, encoding="utf-8")
 
 
+def season_is_complete(events: list[dict], races: list[dict], today: date) -> bool:
+    """Return true only when the official API confirms every local round has ended."""
+    expected_dates = [race["date"][:10] for race in races]
+    if len(expected_dates) != 22 or len(set(expected_dates)) != 22:
+        return False
+    official_events = {}
+    for event in events:
+        start = event.get("date_start")
+        if not isinstance(start, str):
+            continue
+        try:
+            start_day = date.fromisoformat(start[:10]).isoformat()
+        except ValueError:
+            continue
+        if start_day in official_events:
+            return False
+        official_events[start_day] = event
+    if set(official_events) != set(expected_dates):
+        return False
+    for start_day in expected_dates:
+        end = official_events[start_day].get("date_end")
+        if not isinstance(end, str):
+            return False
+        try:
+            end_day = date.fromisoformat(end[:10])
+        except ValueError:
+            return False
+        if end_day >= today:
+            return False
+    return True
+
 def main() -> int:
     today = datetime.now(timezone.utc).date()
     seasons = api_json("results/seasons")
@@ -144,27 +175,7 @@ def main() -> int:
             raise RuntimeError(f"La ronda oficial del {start} no coincide con el calendario local")
         candidates.append((race, event))
     if not candidates:
-        # En el parón entre temporadas no existen sesiones futuras que sincronizar.
-        # Solo tratamos la ausencia de candidatos como un resultado normal si la API
-        # confirma que están presentes las 22 rondas del calendario local y todas
-        # han terminado. Si faltan eventos o hay fechas incoherentes, mantenemos
-        # el fallo para no ocultar una incidencia real de la fuente.
-        official_events = {
-            event.get("date_start"): event
-            for event in events
-            if isinstance(event.get("date_start"), str)
-        }
-        season_events = [official_events.get(race["date"][:10]) for race in races]
-        season_is_complete = (
-            len(season_events) == len(races)
-            and all(
-                event
-                and isinstance(event.get("date_end"), str)
-                and date.fromisoformat(event["date_end"]) < today
-                for event in season_events
-            )
-        )
-        if season_is_complete:
+        if season_is_complete(events, races, today):
             print(
                 f"Temporada {SEASON} finalizada: {len(races)} rondas verificadas; "
                 "no hay horarios próximos que actualizar."
