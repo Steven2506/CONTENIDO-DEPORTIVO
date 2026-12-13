@@ -26,6 +26,17 @@ test("los partidos finalizados nunca aparecen como directos",()=>{
   assert.equal(finished.awayScore,3);
   assert.equal(matchStateForTest(finished),"finished");
 });
+function loadHomeFootballState(now){
+  const source=fs.readFileSync("home.js","utf8");
+  const live=source.match(/function isFootballLive\(match\)\{[\s\S]*?\n\}/)?.[0];
+  const state=source.match(/function homeFootballState\(match\)\{[^\n]*\}/)?.[0];
+  assert(live&&state,"No se encontraron las funciones reales de estado de la portada");
+  const FixedDate=class extends Date{static now(){return now;}};
+  const context={Date:FixedDate};
+  vm.createContext(context);
+  vm.runInContext(live+"\n"+state+"\nglobalThis.__state=homeFootballState;",context);
+  return context.__state;
+}
 function matchStateForTest(match){
   const hasScore=Number.isInteger(match.homeScore)&&Number.isInteger(match.awayScore);
   const explicitStatus=String(match.status||"").trim().toLowerCase();
@@ -63,13 +74,19 @@ test("los minutos y añadidos tienen rangos plausibles",()=>{
     }
   }
 });
-test("ningún partido obsoleto se presenta como directo",()=>{
-  const now=Date.now();
-  const home=fs.readFileSync("home.js","utf8");
-  assert.match(home,/function homeFootballState\(match\).*180\*60\*1000/);
+test("la portada no conserva partidos obsoletos como directos",()=>{
+  const now=Date.parse("2026-12-13T20:00:00Z"),state=loadHomeFootballState(now);
+  const recent={state:"live",iso:new Date(now-149*60*1000).toISOString(),homeScore:1,awayScore:0};
+  const staleWithScore={state:"live",iso:new Date(now-151*60*1000).toISOString(),homeScore:1,awayScore:0};
+  const staleWithoutScore={state:"live",iso:new Date(now-151*60*1000).toISOString()};
+  assert.equal(state(recent),"live");
+  assert.equal(state(staleWithScore),"finished");
+  assert.equal(state(staleWithoutScore),"pending");
+  assert.equal(state({state:"live"}),"live");
+  assert.equal(state({state:"finished"}),"finished");
   for(const match of Object.values(loadFootball().laligaRounds).flat()){
-    if(match.state==="live"&&match.iso&&now-new Date(match.iso).getTime()>=4*60*60*1000){
-      assert.notEqual(matchStateForTest(match),"live",match.home+"–"+match.away+" conserva un estado directo obsoleto");
+    if(match.state==="live"&&match.iso&&now-new Date(match.iso).getTime()>=150*60*1000){
+      assert.notEqual(state(match),"live",match.home+"–"+match.away+" conserva un estado directo obsoleto");
     }
   }
 });
