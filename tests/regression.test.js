@@ -322,3 +322,21 @@ test("las automatizaciones solo publican desde main",()=>{
     if(source.includes("  push:"))assert.ok(source.includes("branches: [main]"),name+" dispara automatizaciones fuera de main");
   }
 });
+
+test("el panel de estado reconoce el parón de F1 y MotoGP y detecta directos caducados",()=>{
+  const source=fs.readFileSync("status.js","utf8");
+  const fn=source.match(/function dataChecks\\(\\)\\{[\\s\\S]*?\\n\\}/)?.[0];
+  assert(fn,"No se encontró dataChecks en status.js");
+  const now=Date.parse("2026-12-13T20:00:00Z"),FixedDate=class extends Date{static now(){return now;}};
+  const oldLive={state:"live",iso:new Date(now-181*60*1000).toISOString()};
+  const scheduled={state:"scheduled",iso:new Date(now+86400000).toISOString()};
+  const end=(competition,race)=>{const sessions=race.sessions||[];if(sessions.length)return Math.max(...sessions.map(session=>Date.parse(Array.isArray(session)?session[1]:session.start)+(Array.isArray(session)?session[2]:session.duration||90)*60000));return Date.parse(race.date)+3*86400000;};
+  const context={Date:FixedDate,Number,footballData:{laligaRounds:{1:[oldLive,scheduled]}},officialChampionsFixtures:[{state:"scheduled"}],F1_CALENDAR:[{sessions:[["Carrera","2026-12-06T14:00:00Z",150]]}],window:{MotoGPSchedule:{calendar:[{date:"2026-11-27T09:00:00+01:00",sessions:[{start:"2026-11-29T13:00:00+01:00",duration:90}]}]}},motorsportRaceEnd:end};
+  vm.createContext(context);
+  vm.runInContext(fn+"\\nglobalThis.__checks=dataChecks();",context);
+  const checks=context.__checks;
+  const f1=checks.find(item=>item.label==="Calendario de F1"),moto=checks.find(item=>item.label==="Calendario de MotoGP"),live=checks.find(item=>item.label==="Partidos en directo");
+  assert.equal(f1.ok,true);assert.match(f1.value,/Temporada 2026 finalizada/);
+  assert.equal(moto.ok,true);assert.match(moto.value,/Temporada 2026 finalizada/);
+  assert.equal(live.ok,false);assert.match(live.value,/1 atascados/);
+});
