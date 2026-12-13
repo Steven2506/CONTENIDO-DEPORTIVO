@@ -15,14 +15,39 @@ const dateText=value=>new Intl.DateTimeFormat("es-ES",{dateStyle:"medium",timeSt
 const ageHours=value=>(Date.now()-new Date(value).getTime())/36e5;
 function resultState(result,maxAge){if(result?.error)return{kind:"warning",label:"Consulta no disponible"};const run=result?.run;if(!run)return{kind:"warning",label:"Sin ejecuciones"};if(run.status!=="completed")return{kind:"running",label:"En curso"};if(run.conclusion!=="success")return{kind:"error",label:"Error"};if(ageHours(run.updated_at||run.created_at)>maxAge)return{kind:"warning",label:"Sin ejecución reciente"};return{kind:"ok",label:"Operativo"};}
 function workflowCard(item,result){const run=result?.run,state=resultState(result,item.maxAge),detail=run?`Última ejecución: ${dateText(run.updated_at||run.created_at)}`:result?.error?result.error:"GitHub no ha devuelto ejecuciones";return '<article class="health-card '+state.kind+'"><div class="health-card-heading"><span class="health-dot" aria-hidden="true"></span><span class="health-badge">'+state.label+'</span></div><h3>'+item.label+'</h3><p>'+esc(detail)+'</p></article>';}
-function dataChecks(){const league=Object.values(typeof footballData!=="undefined"&&footballData.laligaRounds?footballData.laligaRounds:{}).flat(),champions=typeof officialChampionsFixtures!=="undefined"?officialChampionsFixtures:[],all=[...league,...champions],finalWithoutScore=all.filter(match=>(match.state==="finished"||match.status==="Finalizado")&&(!Number.isInteger(match.homeScore)||!Number.isInteger(match.awayScore))),staleLive=all.filter(match=>match.state==="live"&&match.iso&&Date.now()-new Date(match.iso).getTime()>4*36e5),badMinutes=league.filter(match=>{if(match.minute==null)return false;if(typeof match.minute==="number")return match.minute<0||match.minute>130;const parsed=String(match.minute).match(/^(45|90|105|120)\+(\d{1,2})$/);return !parsed||Number(parsed[2])>20;}),scheduled=all.filter(match=>match.state==="scheduled"||!match.state).length,f1=typeof F1_CALENDAR!=="undefined"?F1_CALENDAR:[],moto=window.MotoGPSchedule?.calendar||[],futureRaces=races=>races.filter(race=>{const date=new Date(race.date||race.sessions?.[0]?.[1]||race.sessions?.[0]?.start).getTime();return Number.isFinite(date)&&date>Date.now()-4*36e5;}).length;return[
-{label:"Marcadores finales",ok:!finalWithoutScore.length,value:finalWithoutScore.length?finalWithoutScore.length+" incompletos":all.filter(m=>m.state==="finished"||m.status==="Finalizado").length+" verificados"},
-{label:"Partidos en directo",ok:!staleLive.length,value:staleLive.length?staleLive.length+" atascados":"Sin directos atascados"},
-{label:"Minutos y añadidos",ok:!badMinutes.length,value:badMinutes.length?badMinutes.length+" incoherentes":"Formatos correctos"},
-{label:"Calendario disponible",ok:league.length>0&&champions.length>0,value:league.length+" LALIGA · "+champions.length+" Champions"},
-{label:"Próximos encuentros",ok:scheduled>0,value:scheduled+" programados"},
-{label:"Calendario de F1",ok:f1.length>0&&futureRaces(f1)>0,value:f1.length?`${futureRaces(f1)} grandes premios próximos`:"Calendario no cargado"},
-{label:"Calendario de MotoGP",ok:moto.length>0&&futureRaces(moto)>0,value:moto.length?`${futureRaces(moto)} grandes premios próximos`:"Calendario no cargado"}];}
+function dataChecks(){
+  const league=Object.values(typeof footballData!=="undefined"&&footballData.laligaRounds?footballData.laligaRounds:{}).flat();
+  const champions=typeof officialChampionsFixtures!=="undefined"?officialChampionsFixtures:[];
+  const all=[...league,...champions];
+  const finalWithoutScore=all.filter(match=>(match.state==="finished"||match.status==="Finalizado")&&(!Number.isInteger(match.homeScore)||!Number.isInteger(match.awayScore)));
+  const staleLive=all.filter(match=>match.state==="live"&&(
+    (match.iso&&Date.now()-new Date(match.iso).getTime()>180*60*1000)||
+    (match.period==="SecondHalf"&&match.periodStart&&Date.now()-new Date(match.periodStart).getTime()>75*60*1000)
+  ));
+  const badMinutes=league.filter(match=>{if(match.minute==null)return false;if(typeof match.minute==="number")return match.minute<0||match.minute>130;const parsed=String(match.minute).match(/^(45|90|105|120)\\+(\\d{1,2})$/);return !parsed||Number(parsed[2])>20;});
+  const scheduled=all.filter(match=>match.state==="scheduled"||!match.state).length;
+  const f1=typeof F1_CALENDAR!=="undefined"?F1_CALENDAR:[];
+  const moto=window.MotoGPSchedule?.calendar||[];
+  const futureRaces=(competition,races)=>races.filter(race=>{
+    const end=typeof motorsportRaceEnd==="function"?motorsportRaceEnd(competition,race):NaN;
+    return Number.isFinite(end)&&end>Date.now();
+  }).length;
+  const seasonLabel=races=>{
+    const race=races[0],start=race?.date||(Array.isArray(race?.sessions?.[0])?race.sessions[0][1]:race?.sessions?.[0]?.start);
+    const year=new Date(start||NaN).getFullYear();
+    return Number.isFinite(year)?year:"actual";
+  };
+  const f1Upcoming=futureRaces("f1",f1),motoUpcoming=futureRaces("motogp",moto);
+  return[
+    {label:"Marcadores finales",ok:!finalWithoutScore.length,value:finalWithoutScore.length?finalWithoutScore.length+" incompletos":all.filter(m=>m.state==="finished"||m.status==="Finalizado").length+" verificados"},
+    {label:"Partidos en directo",ok:!staleLive.length,value:staleLive.length?staleLive.length+" atascados":"Sin directos atascados"},
+    {label:"Minutos y añadidos",ok:!badMinutes.length,value:badMinutes.length?badMinutes.length+" incoherentes":"Formatos correctos"},
+    {label:"Calendario disponible",ok:league.length>0&&champions.length>0,value:league.length+" LALIGA · "+champions.length+" Champions"},
+    {label:"Próximos encuentros",ok:scheduled>0,value:scheduled+" programados"},
+    {label:"Calendario de F1",ok:f1.length>0,value:f1Upcoming?`${f1Upcoming} grandes premios pendientes o en curso`:f1.length?`Temporada ${seasonLabel(f1)} finalizada`:"Calendario no cargado"},
+    {label:"Calendario de MotoGP",ok:moto.length>0,value:motoUpcoming?`${motoUpcoming} grandes premios pendientes o en curso`:moto.length?`Temporada ${seasonLabel(moto)} finalizada`:"Calendario no cargado"}
+  ];
+}
 function renderData(){const checks=dataChecks();document.getElementById("data-health").innerHTML=checks.map(check=>'<article class="health-card '+(check.ok?"ok":"error")+'"><div class="health-card-heading"><span class="health-dot" aria-hidden="true"></span><span class="health-badge">'+(check.ok?"Correcto":"Atención")+'</span></div><h3>'+check.label+'</h3><p>'+check.value+'</p></article>').join("");return checks.every(check=>check.ok);}
 async function refresh(){
   const button=document.getElementById("health-refresh");
