@@ -2,6 +2,7 @@ name: Actualizar resultados LALIGA
 
 on:
   push:
+    branches: [main]
     paths:
       - ".github/workflows/update-laliga-results.yml"
       - "scripts/update_laliga_results.py"
@@ -48,6 +49,7 @@ jobs:
         run: node --test tests/regression.test.js
 
       - name: Publicar solo si hay cambios
+        if: github.ref == 'refs/heads/main'
         run: |
           printf '%s\n' '20260826-motogp-sessions' > .pages-deploy
           if git diff --quiet -- sports-data.js laliga-current.js laliga-calendar.js deportes.html index.html .pages-deploy; then

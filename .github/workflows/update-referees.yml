@@ -37,6 +37,7 @@ jobs:
         run: node --check sports-data.js
 
       - name: Publicar solo si hay datos nuevos
+        if: github.ref == 'refs/heads/main'
         run: |
           if git diff --quiet -- sports-data.js deportes.html index.html; then
             echo "No hay designaciones nuevas."

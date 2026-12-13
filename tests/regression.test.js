@@ -24,20 +24,19 @@ test("los partidos finalizados nunca aparecen como directos",()=>{
   assert.equal(finished.state,"finished");
   assert.equal(finished.homeScore,1);
   assert.equal(finished.awayScore,3);
-  assert.equal(matchStateForTest(finished),"finished");
+  assert.equal(loadFootballStateFunction("football.js","matchState",Date.now())(finished),"finished");
 });
-function matchStateForTest(match){
-  const hasScore=Number.isInteger(match.homeScore)&&Number.isInteger(match.awayScore);
-  const explicitStatus=String(match.status||"").trim().toLowerCase();
-  const explicitFinished=match.state==="finished"||["finalizado","final","ft","complete","completed"].includes(explicitStatus);
-  if(explicitFinished)return "finished";
-  if(match.state==="live"){
-    const sinceKickoff=match.iso?Date.now()-new Date(match.iso).getTime():0;
-    if(sinceKickoff>180*60*1000&&hasScore)return "finished";
-    return "live";
-  }
-  if(match.iso&&Date.now()-new Date(match.iso).getTime()>=180*60*1000)return hasScore?"finished":"pending";
-  return match.state||"scheduled";
+function loadFootballStateFunction(path,functionName,now){
+  const source=fs.readFileSync(path,"utf8");
+  const pattern=functionName==="matchState"?/function matchState\(match\)\{[\s\S]*?\n\}/:/function homeFootballState\(match\)\{[\s\S]*?\n\}/;
+  const state=source.match(pattern)?.[0];
+  assert(state,"No se encontró "+functionName+" en "+path);
+  const FixedDate=class extends Date{static now(){return now;}};
+  const context={Date:FixedDate};
+  vm.createContext(context);
+  const dependency=functionName==="matchState"?"function inferredKickoffState(match){return null;}\n":"";
+  vm.runInContext(dependency+state+"\nglobalThis.__state="+functionName+";",context);
+  return context.__state;
 }
 test("ningún partido finalizado carece de marcador",()=>{
   const data=loadFootball();
@@ -63,10 +62,25 @@ test("los minutos y añadidos tienen rangos plausibles",()=>{
     }
   }
 });
-test("ningún directo lleva más de cuatro horas abierto",()=>{
-  const now=Date.now();
-  for(const match of Object.values(loadFootball().laligaRounds).flat()){
-    if(match.state==="live"&&match.iso) assert(now-new Date(match.iso).getTime()<4*60*60*1000,`${match.home}–${match.away} sigue en directo`);
+test("la portada y fútbol descartan estados directos obsoletos con el mismo criterio",()=>{
+  const now=Date.parse("2026-12-13T20:00:00Z");
+  const states=[loadFootballStateFunction("football.js","matchState",now),loadFootballStateFunction("home.js","homeFootballState",now)];
+  const recent={state:"live",iso:new Date(now-179*60*1000).toISOString(),homeScore:1,awayScore:0};
+  const staleWithScore={state:"live",iso:new Date(now-181*60*1000).toISOString(),homeScore:1,awayScore:0};
+  const staleWithoutScore={state:"live",iso:new Date(now-181*60*1000).toISOString()};
+  const stalePeriod={state:"live",iso:new Date(now-100*60*1000).toISOString(),period:"SecondHalf",periodStart:new Date(now-76*60*1000).toISOString(),homeScore:1,awayScore:0};
+  for(const state of states){
+    assert.equal(state(recent),"live");
+    assert.equal(state(staleWithScore),"finished");
+    assert.equal(state(staleWithoutScore),"pending");
+    assert.equal(state(stalePeriod),"finished");
+    assert.equal(state({state:"live"}),"live");
+    assert.equal(state({state:"finished"}),"finished");
+    for(const match of Object.values(loadFootball().laligaRounds).flat()){
+      if(match.state==="live"&&match.iso&&now-new Date(match.iso).getTime()>=180*60*1000){
+        assert.notEqual(state(match),"live",match.home+"–"+match.away+" conserva un estado directo obsoleto");
+      }
+    }
   }
 });
 test("la pestaña En directo y la portada recorren todas las jornadas",()=>{
@@ -289,4 +303,32 @@ test("el sincronizador actualiza horarios oficiales y sus cachés",()=>{
   assert.match(updater,/laliga-calendar\\\.js/);
   assert.match(workflow,/node --check laliga-calendar\.js/);
   assert.match(workflow,/git add -- sports-data\.js laliga-current\.js laliga-calendar\.js/);
+});
+
+test("las automatizaciones solo publican desde main",()=>{
+  const workflows=["update-laliga-results.yml","update-champions.yml","update-motogp-schedule.yml","update-referees.yml","update-widget-data.yml"];
+  const mainGuard="if: github.ref == "+String.fromCharCode(39)+"refs/heads/main"+String.fromCharCode(39);
+  for(const name of workflows){
+    const source=fs.readFileSync(".github/workflows/"+name,"utf8");
+    assert.ok(source.includes(mainGuard),name+" puede publicar desde una rama de pruebas");
+    if(source.includes("  push:"))assert.ok(source.includes("branches: [main]"),name+" dispara automatizaciones fuera de main");
+  }
+});
+
+test("el panel de estado reconoce el parón de F1 y MotoGP y detecta directos caducados",()=>{
+  const source=fs.readFileSync("status.js","utf8");
+  const fn=source.match(/function dataChecks\(\)\{[\s\S]*?\n\}/)?.[0];
+  assert(fn,"No se encontró dataChecks en status.js");
+  const now=Date.parse("2026-12-13T20:00:00Z"),FixedDate=class extends Date{static now(){return now;}};
+  const oldLive={state:"live",iso:new Date(now-181*60*1000).toISOString()};
+  const scheduled={state:"scheduled",iso:new Date(now+86400000).toISOString()};
+  const end=(competition,race)=>{const sessions=race.sessions||[];if(sessions.length)return Math.max(...sessions.map(session=>Date.parse(Array.isArray(session)?session[1]:session.start)+(Array.isArray(session)?session[2]:session.duration||90)*60000));return Date.parse(race.date)+3*86400000;};
+  const context={Date:FixedDate,Number,footballData:{laligaRounds:{1:[oldLive,scheduled]}},officialChampionsFixtures:[{state:"scheduled"}],F1_CALENDAR:[{sessions:[["Carrera","2026-12-06T14:00:00Z",150]]}],window:{MotoGPSchedule:{calendar:[{date:"2026-11-27T09:00:00+01:00",sessions:[{start:"2026-11-29T13:00:00+01:00",duration:90}]}]}},motorsportRaceEnd:end};
+  vm.createContext(context);
+  vm.runInContext(fn+"\nglobalThis.__checks=dataChecks();",context);
+  const checks=context.__checks;
+  const f1=checks.find(item=>item.label==="Calendario de F1"),moto=checks.find(item=>item.label==="Calendario de MotoGP"),live=checks.find(item=>item.label==="Partidos en directo");
+  assert.equal(f1.ok,true);assert.match(f1.value,/Temporada 2026 finalizada/);
+  assert.equal(moto.ok,true);assert.match(moto.value,/Temporada 2026 finalizada/);
+  assert.equal(live.ok,false);assert.match(live.value,/1 atascados/);
 });

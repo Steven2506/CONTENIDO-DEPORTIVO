@@ -120,6 +120,37 @@ def bust_browser_cache() -> None:
         path.write_text(updated, encoding="utf-8")
 
 
+def season_is_complete(events: list[dict], races: list[dict], today: date) -> bool:
+    """Return true only when the official API confirms every local round has ended."""
+    expected_dates = [race["date"][:10] for race in races]
+    if len(expected_dates) != 22 or len(set(expected_dates)) != 22:
+        return False
+    official_events = {}
+    for event in events:
+        start = event.get("date_start")
+        if not isinstance(start, str):
+            continue
+        try:
+            start_day = date.fromisoformat(start[:10]).isoformat()
+        except ValueError:
+            continue
+        if start_day in official_events:
+            return False
+        official_events[start_day] = event
+    if set(official_events) != set(expected_dates):
+        return False
+    for start_day in expected_dates:
+        end = official_events[start_day].get("date_end")
+        if not isinstance(end, str):
+            return False
+        try:
+            end_day = date.fromisoformat(end[:10])
+        except ValueError:
+            return False
+        if end_day >= today:
+            return False
+    return True
+
 def main() -> int:
     today = datetime.now(timezone.utc).date()
     seasons = api_json("results/seasons")
@@ -144,7 +175,13 @@ def main() -> int:
             raise RuntimeError(f"La ronda oficial del {start} no coincide con el calendario local")
         candidates.append((race, event))
     if not candidates:
-        raise RuntimeError("La API de MotoGP no devolvió rondas próximas para sincronizar")
+        if season_is_complete(events, races, today):
+            print(
+                f"Temporada {SEASON} finalizada: {len(races)} rondas verificadas; "
+                "no hay horarios próximos que actualizar."
+            )
+            return 0
+        raise RuntimeError("La API de MotoGP no devolvió rondas próximas para sincronizar y no se pudo confirmar el cierre de temporada")
 
     schedule = existing_schedule()
     changed_events = 0

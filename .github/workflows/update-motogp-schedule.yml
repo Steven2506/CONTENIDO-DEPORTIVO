@@ -47,6 +47,7 @@ jobs:
         run: node --check motogp-schedule-data.js
 
       - name: Publicar solo si hay cambios
+        if: github.ref == 'refs/heads/main'
         run: |
           if git diff --quiet -- motogp-schedule-data.js index.html MotoGP.html motogp-gp.html; then
             echo "No hay horarios nuevos."
