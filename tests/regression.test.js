@@ -28,7 +28,7 @@ test("los partidos finalizados nunca aparecen como directos",()=>{
 });
 function loadHomeFootballState(now){
   const source=fs.readFileSync("home.js","utf8");
-  const state=source.match(/function homeFootballState\\(match\\)\\{[\\s\\S]*?\\n\\}/)?.[0];
+  const state=source.match(/function homeFootballState\(match\)\{[\s\S]*?\n\}/)?.[0];
   assert(state,"No se encontró la función real de estado de la portada");
   const FixedDate=class extends Date{static now(){return now;}};
   const context={Date:FixedDate};
