@@ -1,12 +1,3 @@
-function isFootballLive(match){
-  if(match.state==="live"){
-    if(!match.iso)return true;
-    return Date.now()-new Date(match.iso).getTime()<150*60*1000;
-  }
-  if(!match.iso||match.state==="finished"||match.state==="postponed")return false;
-  const elapsed=Date.now()-new Date(match.iso).getTime();
-  return elapsed>=0&&elapsed<150*60*1000;
-}
 function localDay(timestamp){return new Intl.DateTimeFormat("en-CA",{year:"numeric",month:"2-digit",day:"2-digit",timeZone:window.WolfTimezone?.get()||"Europe/Madrid"}).format(new Date(timestamp));}
 
 let homeF1SessionKey="",homeMotoSessionKey="";
@@ -38,7 +29,20 @@ document.addEventListener("DOMContentLoaded", async () => {
   document.addEventListener("visibilitychange",()=>{if(!document.hidden){renderHomeMotorCards();renderEventHub();checkHomeDataUpdate();}});
 });
 async function checkHomeDataUpdate(){try{const response=await fetch("sports-data.js?version-check=1",{method:"HEAD",cache:"no-store"});if(!response.ok)return;const revision=response.headers.get("etag")||response.headers.get("last-modified");if(!revision)return;const key="wolf-sports-etag",previous=sessionStorage.getItem(key);sessionStorage.setItem(key,revision);if(previous&&previous!==revision)location.reload();}catch(error){console.info("Sincronización temporalmente no disponible.");}}
-function homeFootballState(match){if(match.state==="finished"||match.status==="Finalizado")return "finished";if(match.state==="live")return isFootballLive(match)?"live":Number.isInteger(match.homeScore)&&Number.isInteger(match.awayScore)?"finished":"pending";return isFootballLive(match)?"live":match.state||"scheduled";}
+function homeFootballState(match){
+  const hasScore=Number.isInteger(match.homeScore)&&Number.isInteger(match.awayScore);
+  const explicitStatus=String(match.status||"").trim().toLowerCase();
+  if(match.state==="finished"||["finalizado","final","ft","complete","completed"].includes(explicitStatus))return "finished";
+  if(match.state==="live"){
+    const sinceKickoff=match.iso?Date.now()-new Date(match.iso).getTime():0;
+    const sincePeriod=match.periodStart?Date.now()-new Date(match.periodStart).getTime():0;
+    const staleSecondHalf=match.period==="SecondHalf"&&sincePeriod>75*60*1000;
+    if(staleSecondHalf||sinceKickoff>180*60*1000)return hasScore?"finished":"pending";
+    return "live";
+  }
+  if(match.iso&&match.state!=="postponed"&&Date.now()-new Date(match.iso).getTime()>=180*60*1000)return hasScore?"finished":"pending";
+  return match.state||"scheduled";
+}
 function homeFootballEvent(match,competition){
   if(!match.iso)return null;const state=homeFootballState(match),hasScore=Number.isInteger(match.homeScore)&&Number.isInteger(match.awayScore),showScore=(state==="live"||state==="finished")&&hasScore;
   return {id:`${competition}-${match.id||match.iso}-${match.home}`,title:showScore?`${match.home} ${match.homeScore}–${match.awayScore} ${match.away}`:`${match.home} – ${match.away}`,startAt:new Date(match.iso).getTime(),href:"deportes.html",participants:[match.home,match.away],status:state};
