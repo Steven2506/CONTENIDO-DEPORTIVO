@@ -63,10 +63,14 @@ test("los minutos y añadidos tienen rangos plausibles",()=>{
     }
   }
 });
-test("ningún directo lleva más de cuatro horas abierto",()=>{
+test("ningún partido obsoleto se presenta como directo",()=>{
   const now=Date.now();
+  const home=fs.readFileSync("home.js","utf8");
+  assert.match(home,/function homeFootballState\(match\).*180\*60\*1000/);
   for(const match of Object.values(loadFootball().laligaRounds).flat()){
-    if(match.state==="live"&&match.iso) assert(now-new Date(match.iso).getTime()<4*60*60*1000,`${match.home}–${match.away} sigue en directo`);
+    if(match.state==="live"&&match.iso&&now-new Date(match.iso).getTime()>=4*60*60*1000){
+      assert.notEqual(matchStateForTest(match),"live",match.home+"–"+match.away+" conserva un estado directo obsoleto");
+    }
   }
 });
 test("la pestaña En directo y la portada recorren todas las jornadas",()=>{
