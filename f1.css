@@ -80,3 +80,13 @@
 .race-card .race-open:hover{color:#fff}
 .f1-next-countdown{display:grid;gap:3px;width:max-content;max-width:100%;margin:12px 0;padding:9px 12px;border-left:2px solid var(--f1-red);background:linear-gradient(100deg,rgba(255,59,85,.09),rgba(255,255,255,.025))}.f1-next-countdown strong{color:var(--f1-cyan);font-size:clamp(1rem,2.5vw,1.45rem);font-variant-numeric:tabular-nums;font-weight:950;letter-spacing:.02em}.f1-next-countdown small{color:#858d9a;font-size:.57rem;font-weight:800;letter-spacing:.04em}
 
+
+
+/* F1 2027 launch card */
+.f1-2027-launch{display:flex;align-items:center;justify-content:space-between;gap:22px;margin:22px 0 28px;padding:clamp(20px,3vw,30px);border:1px solid rgba(255,57,79,.35);border-radius:16px;background:radial-gradient(ellipse at 85% 50%,rgba(255,49,76,.17),transparent 42%),linear-gradient(115deg,#171923,#0b0d13);box-shadow:0 16px 38px rgba(0,0,0,.2)}
+.f1-2027-launch-tag{color:#ff6478;font-size:.65rem;font-weight:900;letter-spacing:.16em}
+.f1-2027-launch-copy h2{margin:8px 0 5px;color:#f5f6fa;font-size:clamp(1.25rem,3vw,2rem);font-style:italic;text-transform:uppercase}
+.f1-2027-launch-copy p{margin:0;color:#aab1bf;font-size:.85rem}
+.f1-2027-launch-link{display:inline-flex;align-items:center;gap:16px;flex:none;padding:13px 17px;border-radius:7px;background:#ff334f;color:#fff;text-decoration:none;font-size:.7rem;font-weight:950;letter-spacing:.08em;transition:transform .2s,background .2s}
+.f1-2027-launch-link:hover{transform:translateY(-2px);background:#ff5269}
+@media(max-width:620px){.f1-2027-launch{align-items:flex-start;flex-direction:column}.f1-2027-launch-link{width:100%;justify-content:space-between}}
