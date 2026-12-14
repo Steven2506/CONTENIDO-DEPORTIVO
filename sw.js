@@ -13,7 +13,7 @@ const APP_SHELL=[
   "./F1-2027-fernando-alonso.html",
   "./f1-2027-driver.css?v=1",
   "./f1-2027-driver.js?v=1",
-  "./f1-2027-preview.css?v=3",
+  "./f1-2027-preview.css?v=4",
   "./f1-2027-preview.js?v=4",
   "./data/f1/2027/grok_1797282059161.jpg",
   "./gp.html",
