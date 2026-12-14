@@ -1,5 +1,6 @@
 """Unit tests for safe MotoGP off-season detection."""
 from __future__ import annotations
+
 import sys
 import types
 import unittest
@@ -10,33 +11,46 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.modules.setdefault("requests", types.ModuleType("requests"))
 import update_motogp_schedule as sync
 
+
 class SeasonCompletionTests(unittest.TestCase):
     def setUp(self):
-        self.today = date(2026, 12, 13)
-        self.races = [{"date": (date(2026, 1, 1) + timedelta(days=7 * i)).isoformat()} for i in range(22)]
-        self.events = [
-            {"date_start": race["date"], "date_end": (date.fromisoformat(race["date"]) + timedelta(days=3)).isoformat(), "id": str(i)}
-            for i, race in enumerate(self.races)
+        self.today = date(2026, 12, 14)
+        self.races = [
+            {"date": (date(2026, 1, 2) + timedelta(days=7 * i)).isoformat()}
+            for i in range(22)
         ]
 
-    def test_all_22_official_rounds_finished(self):
-        self.assertTrue(sync.season_is_complete(self.events, self.races, self.today))
+    def test_all_22_local_rounds_finished(self):
+        self.assertTrue(sync.season_is_complete(self.races, self.today))
 
-    def test_missing_official_round_is_not_a_completed_season(self):
-        self.assertFalse(sync.season_is_complete(self.events[:-1], self.races, self.today))
+    def test_repository_2026_calendar_is_in_off_season(self):
+        actual_races = sync.calendar_races()
+        self.assertEqual(len(actual_races), 22)
+        self.assertTrue(sync.season_is_complete(actual_races, date(2026, 12, 14)))
 
-    def test_duplicate_official_round_is_not_a_completed_season(self):
-        self.assertFalse(sync.season_is_complete(self.events + [self.events[0]], self.races, self.today))
+    def test_missing_round_does_not_confirm_completion(self):
+        self.assertFalse(sync.season_is_complete(self.races[:-1], self.today))
 
-    def test_future_or_today_event_is_not_completed(self):
-        events = [dict(event) for event in self.events]
-        events[-1]["date_end"] = self.today.isoformat()
-        self.assertFalse(sync.season_is_complete(events, self.races, self.today))
+    def test_duplicate_round_date_does_not_confirm_completion(self):
+        races = [dict(race) for race in self.races]
+        races[-1]["date"] = races[0]["date"]
+        self.assertFalse(sync.season_is_complete(races, self.today))
 
-    def test_invalid_official_end_date_is_not_completed(self):
-        events = [dict(event) for event in self.events]
-        events[0]["date_end"] = "not-a-date"
-        self.assertFalse(sync.season_is_complete(events, self.races, self.today))
+    def test_current_weekend_is_not_finished_until_monday(self):
+        races = [dict(race) for race in self.races]
+        races[-1]["date"] = (self.today - timedelta(days=2)).isoformat()
+        self.assertFalse(sync.season_is_complete(races, self.today))
+
+    def test_future_round_does_not_confirm_completion(self):
+        races = [dict(race) for race in self.races]
+        races[-1]["date"] = (self.today + timedelta(days=10)).isoformat()
+        self.assertFalse(sync.season_is_complete(races, self.today))
+
+    def test_invalid_calendar_date_does_not_confirm_completion(self):
+        races = [dict(race) for race in self.races]
+        races[0]["date"] = "not-a-date"
+        self.assertFalse(sync.season_is_complete(races, self.today))
+
 
 if __name__ == "__main__":
     unittest.main()
