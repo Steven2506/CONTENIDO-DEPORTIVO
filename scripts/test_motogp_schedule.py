@@ -23,6 +23,11 @@ class SeasonCompletionTests(unittest.TestCase):
     def test_all_22_local_rounds_finished(self):
         self.assertTrue(sync.season_is_complete(self.races, self.today))
 
+    def test_repository_2026_calendar_is_in_off_season(self):
+        actual_races = sync.calendar_races()
+        self.assertEqual(len(actual_races), 22)
+        self.assertTrue(sync.season_is_complete(actual_races, date(2026, 12, 14)))
+
     def test_missing_round_does_not_confirm_completion(self):
         self.assertFalse(sync.season_is_complete(self.races[:-1], self.today))
 
