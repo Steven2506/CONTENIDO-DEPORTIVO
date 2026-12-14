@@ -311,6 +311,583 @@
       ],
       "verificationStatus": "partial",
       "notes": []
+    },
+    {
+      "id": "fernando-alonso",
+      "number": 14,
+      "firstName": "Fernando",
+      "lastName": "Alonso",
+      "fullName": "Fernando Alonso",
+      "nationality": "Spanish",
+      "dateOfBirth": "1981-07-29",
+      "placeOfBirth": "Oviedo, España",
+      "teamId": "aston-martin",
+      "portrait": null,
+      "flag": null,
+      "biography": null,
+      "career": {
+        "debutSeason": 2001,
+        "grandPrixEntries": null,
+        "raceWins": null,
+        "podiums": null,
+        "polePositions": null,
+        "fastestLaps": null,
+        "worldTitles": 2
+      },
+      "seasonStats": {
+        "points": null,
+        "position": null,
+        "wins": null,
+        "podiums": null,
+        "poles": null
+      },
+      "previousTeams": [
+        "Minardi",
+        "Renault",
+        "McLaren",
+        "Ferrari",
+        "Alpine"
+      ],
+      "sources": [
+        "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
+        "https://www.formula1.com/en/drivers/fernando-alonso"
+      ],
+      "verificationStatus": "partial",
+      "notes": []
+    },
+    {
+      "id": "lance-stroll",
+      "number": 18,
+      "firstName": "Lance",
+      "lastName": "Stroll",
+      "fullName": "Lance Stroll",
+      "nationality": "Canadian",
+      "dateOfBirth": "1998-10-29",
+      "placeOfBirth": "Montreal, Canadá",
+      "teamId": "aston-martin",
+      "portrait": null,
+      "flag": null,
+      "biography": null,
+      "career": {
+        "debutSeason": 2017,
+        "grandPrixEntries": null,
+        "raceWins": null,
+        "podiums": null,
+        "polePositions": null,
+        "fastestLaps": null,
+        "worldTitles": null
+      },
+      "seasonStats": {
+        "points": null,
+        "position": null,
+        "wins": null,
+        "podiums": null,
+        "poles": null
+      },
+      "previousTeams": [
+        "Williams",
+        "Racing Point"
+      ],
+      "sources": [
+        "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
+        "https://www.formula1.com/en/drivers/lance-stroll"
+      ],
+      "verificationStatus": "partial",
+      "notes": []
+    },
+    {
+      "id": "alex-albon",
+      "number": 23,
+      "firstName": "Alexander",
+      "lastName": "Albon",
+      "fullName": "Alexander Albon",
+      "nationality": "Thai-British",
+      "dateOfBirth": "1996-03-23",
+      "placeOfBirth": "Londres, Reino Unido",
+      "teamId": "williams",
+      "portrait": null,
+      "flag": null,
+      "biography": null,
+      "career": {
+        "debutSeason": 2019,
+        "grandPrixEntries": null,
+        "raceWins": null,
+        "podiums": null,
+        "polePositions": null,
+        "fastestLaps": null,
+        "worldTitles": null
+      },
+      "seasonStats": {
+        "points": null,
+        "position": null,
+        "wins": null,
+        "podiums": null,
+        "poles": null
+      },
+      "previousTeams": [
+        "Toro Rosso",
+        "Red Bull"
+      ],
+      "sources": [
+        "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
+        "https://www.formula1.com/en/drivers/alexander-albon"
+      ],
+      "verificationStatus": "partial",
+      "notes": [
+        "Edad correcta a 14-12-2026: 30 años; cumple 31 el 23-03-2027."
+      ]
+    },
+    {
+      "id": "carlos-sainz",
+      "number": 55,
+      "firstName": "Carlos",
+      "lastName": "Sainz",
+      "fullName": "Carlos Sainz",
+      "nationality": "Spanish",
+      "dateOfBirth": "1994-09-01",
+      "placeOfBirth": "Madrid, España",
+      "teamId": "williams",
+      "portrait": null,
+      "flag": null,
+      "biography": null,
+      "career": {
+        "debutSeason": 2015,
+        "grandPrixEntries": null,
+        "raceWins": null,
+        "podiums": null,
+        "polePositions": null,
+        "fastestLaps": null,
+        "worldTitles": null
+      },
+      "seasonStats": {
+        "points": null,
+        "position": null,
+        "wins": null,
+        "podiums": null,
+        "poles": null
+      },
+      "previousTeams": [
+        "Toro Rosso",
+        "Renault",
+        "McLaren",
+        "Ferrari"
+      ],
+      "sources": [
+        "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
+        "https://www.formula1.com/en/drivers/carlos-sainz"
+      ],
+      "verificationStatus": "partial",
+      "notes": []
+    },
+    {
+      "id": "pierre-gasly",
+      "number": 10,
+      "firstName": "Pierre",
+      "lastName": "Gasly",
+      "fullName": "Pierre Gasly",
+      "nationality": "French",
+      "dateOfBirth": "1996-02-07",
+      "placeOfBirth": "Rouen, Francia",
+      "teamId": "alpine",
+      "portrait": null,
+      "flag": null,
+      "biography": null,
+      "career": {
+        "debutSeason": 2017,
+        "grandPrixEntries": null,
+        "raceWins": null,
+        "podiums": null,
+        "polePositions": null,
+        "fastestLaps": null,
+        "worldTitles": null
+      },
+      "seasonStats": {
+        "points": null,
+        "position": null,
+        "wins": null,
+        "podiums": null,
+        "poles": null
+      },
+      "previousTeams": [
+        "Toro Rosso",
+        "AlphaTauri"
+      ],
+      "sources": [
+        "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
+        "https://www.formula1.com/en/drivers/pierre-gasly"
+      ],
+      "verificationStatus": "partial",
+      "notes": [
+        "Edad correcta a 14-12-2026: 30 años; cumple 31 el 07-02-2027."
+      ]
+    },
+    {
+      "id": "franco-colapinto",
+      "number": 43,
+      "firstName": "Franco",
+      "lastName": "Colapinto",
+      "fullName": "Franco Colapinto",
+      "nationality": "Argentine",
+      "dateOfBirth": "2003-05-27",
+      "placeOfBirth": "Pilar, Argentina",
+      "teamId": "alpine",
+      "portrait": null,
+      "flag": null,
+      "biography": null,
+      "career": {
+        "debutSeason": 2024,
+        "grandPrixEntries": null,
+        "raceWins": null,
+        "podiums": null,
+        "polePositions": null,
+        "fastestLaps": null,
+        "worldTitles": null
+      },
+      "seasonStats": {
+        "points": null,
+        "position": null,
+        "wins": null,
+        "podiums": null,
+        "poles": null
+      },
+      "previousTeams": [
+        "Williams"
+      ],
+      "sources": [
+        "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
+        "https://www.formula1.com/en/drivers/franco-colapinto"
+      ],
+      "verificationStatus": "partial",
+      "notes": []
+    },
+    {
+      "id": "gabriel-bortoleto",
+      "number": 5,
+      "firstName": "Gabriel",
+      "lastName": "Bortoleto",
+      "fullName": "Gabriel Bortoleto",
+      "nationality": "Brazilian",
+      "dateOfBirth": "2004-10-14",
+      "placeOfBirth": "São Paulo, Brasil",
+      "teamId": "audi",
+      "portrait": null,
+      "flag": null,
+      "biography": null,
+      "career": {
+        "debutSeason": 2025,
+        "grandPrixEntries": null,
+        "raceWins": null,
+        "podiums": null,
+        "polePositions": null,
+        "fastestLaps": null,
+        "worldTitles": null
+      },
+      "seasonStats": {
+        "points": null,
+        "position": null,
+        "wins": null,
+        "podiums": null,
+        "poles": null
+      },
+      "previousTeams": [
+        "Sauber"
+      ],
+      "sources": [
+        "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
+        "https://www.formula1.com/en/drivers/gabriel-bortoleto"
+      ],
+      "verificationStatus": "partial",
+      "notes": []
+    },
+    {
+      "id": "nico-hulkenberg",
+      "number": 27,
+      "firstName": "Nico",
+      "lastName": "Hülkenberg",
+      "fullName": "Nico Hülkenberg",
+      "nationality": "German",
+      "dateOfBirth": "1987-08-19",
+      "placeOfBirth": "Emmerich am Rhein, Alemania",
+      "teamId": "audi",
+      "portrait": null,
+      "flag": null,
+      "biography": null,
+      "career": {
+        "debutSeason": 2010,
+        "grandPrixEntries": null,
+        "raceWins": null,
+        "podiums": null,
+        "polePositions": null,
+        "fastestLaps": null,
+        "worldTitles": null
+      },
+      "seasonStats": {
+        "points": null,
+        "position": null,
+        "wins": null,
+        "podiums": null,
+        "poles": null
+      },
+      "previousTeams": [
+        "Williams",
+        "Force India",
+        "Renault",
+        "Haas",
+        "Sauber"
+      ],
+      "sources": [
+        "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
+        "https://www.formula1.com/en/drivers/nico-hulkenberg"
+      ],
+      "verificationStatus": "partial",
+      "notes": [
+        "Edad correcta a 14-12-2026: 39 años; cumple 40 el 19-08-2027."
+      ]
+    },
+    {
+      "id": "oliver-bearman",
+      "number": 87,
+      "firstName": "Oliver",
+      "lastName": "Bearman",
+      "fullName": "Oliver Bearman",
+      "nationality": "British",
+      "dateOfBirth": "2005-05-08",
+      "placeOfBirth": "Chelmsford, Inglaterra",
+      "teamId": "haas",
+      "portrait": null,
+      "flag": null,
+      "biography": null,
+      "career": {
+        "debutSeason": 2024,
+        "grandPrixEntries": null,
+        "raceWins": null,
+        "podiums": null,
+        "polePositions": null,
+        "fastestLaps": null,
+        "worldTitles": null
+      },
+      "seasonStats": {
+        "points": null,
+        "position": null,
+        "wins": null,
+        "podiums": null,
+        "poles": null
+      },
+      "previousTeams": [
+        "Haas"
+      ],
+      "sources": [
+        "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
+        "https://www.formula1.com/en/drivers/oliver-bearman"
+      ],
+      "verificationStatus": "partial",
+      "notes": []
+    },
+    {
+      "id": "rafael-camara",
+      "number": 50,
+      "firstName": "Rafael",
+      "lastName": "Câmara",
+      "fullName": "Rafael Câmara",
+      "nationality": "Brazilian",
+      "dateOfBirth": "2005-05-05",
+      "placeOfBirth": "Recife, Brasil",
+      "teamId": "haas",
+      "portrait": null,
+      "flag": null,
+      "biography": null,
+      "career": {
+        "debutSeason": 2027,
+        "grandPrixEntries": null,
+        "raceWins": null,
+        "podiums": null,
+        "polePositions": null,
+        "fastestLaps": null,
+        "worldTitles": null
+      },
+      "seasonStats": {
+        "points": null,
+        "position": null,
+        "wins": null,
+        "podiums": null,
+        "poles": null
+      },
+      "previousTeams": [],
+      "sources": [
+        "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
+        "https://www.formula1.com/en/drivers/rafael-camara"
+      ],
+      "verificationStatus": "partial",
+      "notes": [
+        "Debutante en Fórmula 1 en la temporada 2027."
+      ]
+    },
+    {
+      "id": "liam-lawson",
+      "number": 30,
+      "firstName": "Liam",
+      "lastName": "Lawson",
+      "fullName": "Liam Lawson",
+      "nationality": "New Zealander",
+      "dateOfBirth": "2002-02-11",
+      "placeOfBirth": "Hastings, Nueva Zelanda",
+      "teamId": "racing-bulls",
+      "portrait": null,
+      "flag": null,
+      "biography": null,
+      "career": {
+        "debutSeason": 2023,
+        "grandPrixEntries": null,
+        "raceWins": null,
+        "podiums": null,
+        "polePositions": null,
+        "fastestLaps": null,
+        "worldTitles": null
+      },
+      "seasonStats": {
+        "points": null,
+        "position": null,
+        "wins": null,
+        "podiums": null,
+        "poles": null
+      },
+      "previousTeams": [
+        "AlphaTauri",
+        "Racing Bulls",
+        "Red Bull"
+      ],
+      "sources": [
+        "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
+        "https://www.formula1.com/en/drivers/liam-lawson"
+      ],
+      "verificationStatus": "partial",
+      "notes": []
+    },
+    {
+      "id": "arvid-lindblad",
+      "number": 41,
+      "firstName": "Arvid",
+      "lastName": "Lindblad",
+      "fullName": "Arvid Lindblad",
+      "nationality": "British",
+      "dateOfBirth": "2007-08-08",
+      "placeOfBirth": "Virginia Water, Inglaterra",
+      "teamId": "racing-bulls",
+      "portrait": null,
+      "flag": null,
+      "biography": null,
+      "career": {
+        "debutSeason": 2026,
+        "grandPrixEntries": null,
+        "raceWins": null,
+        "podiums": null,
+        "polePositions": null,
+        "fastestLaps": null,
+        "worldTitles": null
+      },
+      "seasonStats": {
+        "points": null,
+        "position": null,
+        "wins": null,
+        "podiums": null,
+        "poles": null
+      },
+      "previousTeams": [],
+      "sources": [
+        "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
+        "https://www.formula1.com/en/drivers/arvid-lindblad"
+      ],
+      "verificationStatus": "partial",
+      "notes": []
+    },
+    {
+      "id": "sergio-perez",
+      "number": 11,
+      "firstName": "Sergio",
+      "lastName": "Pérez",
+      "fullName": "Sergio Pérez",
+      "nationality": "Mexican",
+      "dateOfBirth": "1990-01-26",
+      "placeOfBirth": "Guadalajara, México",
+      "teamId": "cadillac",
+      "portrait": null,
+      "flag": null,
+      "biography": null,
+      "career": {
+        "debutSeason": 2011,
+        "grandPrixEntries": null,
+        "raceWins": 6,
+        "podiums": null,
+        "polePositions": null,
+        "fastestLaps": null,
+        "worldTitles": null
+      },
+      "seasonStats": {
+        "points": null,
+        "position": null,
+        "wins": null,
+        "podiums": null,
+        "poles": null
+      },
+      "previousTeams": [
+        "Sauber",
+        "McLaren",
+        "Force India",
+        "Racing Point",
+        "Red Bull"
+      ],
+      "sources": [
+        "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
+        "https://www.formula1.com/en/drivers/sergio-perez"
+      ],
+      "verificationStatus": "partial",
+      "notes": [
+        "Edad correcta a 14-12-2026: 36 años; cumple 37 el 26-01-2027."
+      ]
+    },
+    {
+      "id": "valtteri-bottas",
+      "number": 77,
+      "firstName": "Valtteri",
+      "lastName": "Bottas",
+      "fullName": "Valtteri Bottas",
+      "nationality": "Finnish",
+      "dateOfBirth": "1989-08-28",
+      "placeOfBirth": "Nastola, Finlandia",
+      "teamId": "cadillac",
+      "portrait": null,
+      "flag": null,
+      "biography": null,
+      "career": {
+        "debutSeason": 2013,
+        "grandPrixEntries": null,
+        "raceWins": 10,
+        "podiums": null,
+        "polePositions": null,
+        "fastestLaps": null,
+        "worldTitles": null
+      },
+      "seasonStats": {
+        "points": null,
+        "position": null,
+        "wins": null,
+        "podiums": null,
+        "poles": null
+      },
+      "previousTeams": [
+        "Williams",
+        "Mercedes",
+        "Alfa Romeo",
+        "Sauber"
+      ],
+      "sources": [
+        "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
+        "https://www.formula1.com/en/drivers/valtteri-bottas"
+      ],
+      "verificationStatus": "partial",
+      "notes": [
+        "Edad correcta a 14-12-2026: 37 años; cumple 38 el 28-08-2027."
+      ]
     }
   ],
   "recordTemplate": {
