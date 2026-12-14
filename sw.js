@@ -1,6 +1,6 @@
 "use strict";
 
-const CACHE_VERSION="wolfgames-pwa-20261116-phase1-cache-cleanup1";
+const CACHE_VERSION="wolfgames-pwa-20261214-f1-2027-hero1";
 const SHELL_CACHE=`${CACHE_VERSION}-shell`;
 const RUNTIME_CACHE=`${CACHE_VERSION}-runtime`;
 const APP_SHELL=[
@@ -9,6 +9,10 @@ const APP_SHELL=[
   "./directos.html",
   "./deportes.html",
   "./F1.html",
+  "./F1-2027-preview.html",
+  "./f1-2027-preview.css?v=3",
+  "./f1-2027-preview.js?v=3",
+  "./data/f1/2027/grok_1797282059161.jpg",
   "./gp.html",
   "./motogp-gp.html",
   "./MotoGP.html",
@@ -49,7 +53,7 @@ const APP_SHELL=[
 const LIVE_DATA_FILES=new Set([
   "sports-data.js","laliga-current.js","laliga-calendar.js","football.js",
   "champions-data.js","champions-fixtures.js","champions-draw.js","champions-centre.js","champions.js","widget-data.json",
-  "f1-data.js","motorsport-core.js","f1calendar.js","motogpcalendar.js","motogp-schedule-data.js","motogp-results-data.js","sports-widget.js","home.js","status.js","weather.js"
+  "f1-2027-preview.js","f1-2027-preview.css","f1-data.js","motorsport-core.js","f1calendar.js","motogpcalendar.js","motogp-schedule-data.js","motogp-results-data.js","sports-widget.js","home.js","status.js","weather.js"
 ]);
 
 self.addEventListener("install",event=>{
