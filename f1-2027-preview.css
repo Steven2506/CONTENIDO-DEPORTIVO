@@ -53,3 +53,29 @@
 
 .f27-team-mark{display:grid;place-items:center;flex:none;width:42px;height:42px;border:1px solid color-mix(in srgb,var(--team-accent) 65%,transparent);border-radius:9px;background:color-mix(in srgb,var(--team-accent) 13%,#0b0e15);color:var(--team-accent);font-size:.76rem;font-weight:1000;font-style:italic;letter-spacing:-.04em;text-shadow:0 0 16px color-mix(in srgb,var(--team-accent) 35%,transparent)}
 @media(max-width:560px){.f27-team-mark,.f27-team-logo{width:34px;height:34px}.f27-team-mark{font-size:.65rem}}
+
+/* F1 2027 hero artwork */
+.f27-hero{
+  background-image:
+    linear-gradient(90deg,rgba(7,9,15,.97) 0%,rgba(7,9,15,.88) 38%,rgba(7,9,15,.42) 67%,rgba(7,9,15,.24) 100%),
+    linear-gradient(0deg,rgba(7,9,15,.55),transparent 42%),
+    url("data/f1/2027/grok_1797282059161.jpg");
+  background-size:cover;
+  background-position:center 54%;
+  background-repeat:no-repeat;
+}
+.f27-hero-art{opacity:.42}
+@media(max-width:850px){
+  .f27-hero{background-position:58% center}
+  .f27-hero-art{opacity:.28}
+}
+@media(max-width:560px){
+  .f27-hero{
+    background-image:
+      linear-gradient(90deg,rgba(7,9,15,.94),rgba(7,9,15,.68) 65%,rgba(7,9,15,.42)),
+      linear-gradient(0deg,rgba(7,9,15,.68),transparent 58%),
+      url("data/f1/2027/grok_1797282059161.jpg");
+    background-position:61% center;
+  }
+  .f27-hero-art{opacity:.18}
+}
