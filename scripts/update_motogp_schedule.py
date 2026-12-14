@@ -120,45 +120,37 @@ def bust_browser_cache() -> None:
         path.write_text(updated, encoding="utf-8")
 
 
-def season_is_complete(events: list[dict], races: list[dict], today: date) -> bool:
-    """Return true only when the official API confirms every local round has ended."""
-    expected_dates = [race["date"][:10] for race in races]
+def season_is_complete(races: list[dict], today: date) -> bool:
+    """Use the maintained local calendar as the source of truth during the off-season."""
+    expected_dates = [race.get("date", "")[:10] for race in races]
     if len(expected_dates) != 22 or len(set(expected_dates)) != 22:
         return False
-    official_events = {}
-    for event in events:
-        start = event.get("date_start")
-        if not isinstance(start, str):
-            continue
-        try:
-            start_day = date.fromisoformat(start[:10]).isoformat()
-        except ValueError:
-            continue
-        if start_day in official_events:
-            return False
-        official_events[start_day] = event
-    if set(official_events) != set(expected_dates):
+    try:
+        start_days = [date.fromisoformat(value) for value in expected_dates]
+    except (TypeError, ValueError):
         return False
-    for start_day in expected_dates:
-        end = official_events[start_day].get("date_end")
-        if not isinstance(end, str):
-            return False
-        try:
-            end_day = date.fromisoformat(end[:10])
-        except ValueError:
-            return False
-        if end_day >= today:
-            return False
-    return True
+    # MotoGP weekends run Friday-Sunday. Keep the final weekend active through Sunday.
+    return all(start_day + timedelta(days=2) < today for start_day in start_days)
+
 
 def main() -> int:
     today = datetime.now(timezone.utc).date()
+    races = calendar_races()
+    # Do not depend on the third-party results API to recognize the end of a season.
+    # This also makes the scheduled job succeed if the API archives/removes the season.
+    if season_is_complete(races, today):
+        print(
+            f"Temporada {SEASON} finalizada según el calendario local: "
+            f"{len(races)} rondas disputadas; sincronización en pausa hasta actualizar "
+            "el calendario de la próxima temporada."
+        )
+        return 0
+
     seasons = api_json("results/seasons")
     season = next((item for item in seasons if item.get("year") == SEASON), None)
     if not season or not season.get("id"):
         raise RuntimeError(f"MotoGP no devolvió el identificador de la temporada {SEASON}")
 
-    races = calendar_races()
     races_by_date = {race["date"][:10]: race for race in races}
     events = api_json("results/events", {"seasonUuid": season["id"]})
     start_limit, end_limit = today - timedelta(days=7), today + timedelta(days=45)
@@ -175,13 +167,7 @@ def main() -> int:
             raise RuntimeError(f"La ronda oficial del {start} no coincide con el calendario local")
         candidates.append((race, event))
     if not candidates:
-        if season_is_complete(events, races, today):
-            print(
-                f"Temporada {SEASON} finalizada: {len(races)} rondas verificadas; "
-                "no hay horarios próximos que actualizar."
-            )
-            return 0
-        raise RuntimeError("La API de MotoGP no devolvió rondas próximas para sincronizar y no se pudo confirmar el cierre de temporada")
+        raise RuntimeError("La API de MotoGP no devolvió rondas próximas y el calendario local todavía contiene una ronda activa o futura")
 
     schedule = existing_schedule()
     changed_events = 0
