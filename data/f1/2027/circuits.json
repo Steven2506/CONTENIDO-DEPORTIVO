@@ -1,0 +1,1014 @@
+{
+  "season": 2027,
+  "sourcePolicy": "Circuit facts must be checked against FIA, circuit/promoter or Formula 1 sources. Unknown values stay null.",
+  "items": [
+    {
+      "id": "bahrain",
+      "round": 1,
+      "name": "Bahrain International Circuit",
+      "location": "Sakhir",
+      "country": null,
+      "coordinates": null,
+      "configuration": null,
+      "length_km": null,
+      "race_laps": null,
+      "race_distance_km": null,
+      "direction": null,
+      "turns": {
+        "total": null,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": null,
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": null,
+        "track_map_source": null,
+        "alt": null
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": null
+      },
+      "notes": [],
+      "sources": [],
+      "verificationStatus": "pending"
+    },
+    {
+      "id": "saudi-arabia",
+      "round": 2,
+      "name": "Jeddah Corniche Circuit",
+      "location": "Yeda",
+      "country": null,
+      "coordinates": null,
+      "configuration": null,
+      "length_km": null,
+      "race_laps": null,
+      "race_distance_km": null,
+      "direction": null,
+      "turns": {
+        "total": null,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": null,
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": null,
+        "track_map_source": null,
+        "alt": null
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": null
+      },
+      "notes": [],
+      "sources": [],
+      "verificationStatus": "pending"
+    },
+    {
+      "id": "australia",
+      "round": 3,
+      "name": "Albert Park Grand Prix Circuit",
+      "location": "Melbourne",
+      "country": null,
+      "coordinates": null,
+      "configuration": null,
+      "length_km": null,
+      "race_laps": null,
+      "race_distance_km": null,
+      "direction": null,
+      "turns": {
+        "total": null,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": null,
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": null,
+        "track_map_source": null,
+        "alt": null
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": null
+      },
+      "notes": [],
+      "sources": [],
+      "verificationStatus": "pending"
+    },
+    {
+      "id": "japan",
+      "round": 4,
+      "name": "Suzuka International Racing Course",
+      "location": "Suzuka",
+      "country": null,
+      "coordinates": null,
+      "configuration": null,
+      "length_km": null,
+      "race_laps": null,
+      "race_distance_km": null,
+      "direction": null,
+      "turns": {
+        "total": null,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": null,
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": null,
+        "track_map_source": null,
+        "alt": null
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": null
+      },
+      "notes": [],
+      "sources": [],
+      "verificationStatus": "pending"
+    },
+    {
+      "id": "china",
+      "round": 5,
+      "name": "Shanghai International Circuit",
+      "location": "Shanghái",
+      "country": null,
+      "coordinates": null,
+      "configuration": null,
+      "length_km": null,
+      "race_laps": null,
+      "race_distance_km": null,
+      "direction": null,
+      "turns": {
+        "total": null,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": null,
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": null,
+        "track_map_source": null,
+        "alt": null
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": null
+      },
+      "notes": [],
+      "sources": [],
+      "verificationStatus": "pending"
+    },
+    {
+      "id": "miami",
+      "round": 6,
+      "name": "Miami International Autodrome",
+      "location": "Miami Gardens",
+      "country": null,
+      "coordinates": null,
+      "configuration": null,
+      "length_km": null,
+      "race_laps": null,
+      "race_distance_km": null,
+      "direction": null,
+      "turns": {
+        "total": null,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": null,
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": null,
+        "track_map_source": null,
+        "alt": null
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": null
+      },
+      "notes": [],
+      "sources": [],
+      "verificationStatus": "pending"
+    },
+    {
+      "id": "canada",
+      "round": 7,
+      "name": "Circuit Gilles-Villeneuve",
+      "location": "Montreal",
+      "country": null,
+      "coordinates": null,
+      "configuration": null,
+      "length_km": null,
+      "race_laps": null,
+      "race_distance_km": null,
+      "direction": null,
+      "turns": {
+        "total": null,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": null,
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": null,
+        "track_map_source": null,
+        "alt": null
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": null
+      },
+      "notes": [],
+      "sources": [],
+      "verificationStatus": "pending"
+    },
+    {
+      "id": "monaco",
+      "round": 8,
+      "name": "Circuit de Monaco",
+      "location": "Montecarlo",
+      "country": null,
+      "coordinates": null,
+      "configuration": null,
+      "length_km": null,
+      "race_laps": null,
+      "race_distance_km": null,
+      "direction": null,
+      "turns": {
+        "total": null,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": null,
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": null,
+        "track_map_source": null,
+        "alt": null
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": null
+      },
+      "notes": [],
+      "sources": [],
+      "verificationStatus": "pending"
+    },
+    {
+      "id": "portugal",
+      "round": 9,
+      "name": "Autódromo Internacional do Algarve",
+      "location": "Portimão",
+      "country": null,
+      "coordinates": null,
+      "configuration": null,
+      "length_km": null,
+      "race_laps": null,
+      "race_distance_km": null,
+      "direction": null,
+      "turns": {
+        "total": null,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": null,
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": null,
+        "track_map_source": null,
+        "alt": null
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": null
+      },
+      "notes": [],
+      "sources": [],
+      "verificationStatus": "pending"
+    },
+    {
+      "id": "great-britain",
+      "round": 10,
+      "name": "Silverstone Circuit",
+      "location": "Silverstone",
+      "country": null,
+      "coordinates": null,
+      "configuration": null,
+      "length_km": null,
+      "race_laps": null,
+      "race_distance_km": null,
+      "direction": null,
+      "turns": {
+        "total": null,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": null,
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": null,
+        "track_map_source": null,
+        "alt": null
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": null
+      },
+      "notes": [],
+      "sources": [],
+      "verificationStatus": "pending"
+    },
+    {
+      "id": "austria",
+      "round": 11,
+      "name": "Red Bull Ring",
+      "location": "Spielberg",
+      "country": null,
+      "coordinates": null,
+      "configuration": null,
+      "length_km": null,
+      "race_laps": null,
+      "race_distance_km": null,
+      "direction": null,
+      "turns": {
+        "total": null,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": null,
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": null,
+        "track_map_source": null,
+        "alt": null
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": null
+      },
+      "notes": [],
+      "sources": [],
+      "verificationStatus": "pending"
+    },
+    {
+      "id": "belgium",
+      "round": 12,
+      "name": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "country": null,
+      "coordinates": null,
+      "configuration": null,
+      "length_km": null,
+      "race_laps": null,
+      "race_distance_km": null,
+      "direction": null,
+      "turns": {
+        "total": null,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": null,
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": null,
+        "track_map_source": null,
+        "alt": null
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": null
+      },
+      "notes": [],
+      "sources": [],
+      "verificationStatus": "pending"
+    },
+    {
+      "id": "hungary",
+      "round": 13,
+      "name": "Hungaroring",
+      "location": "Mogyoród",
+      "country": null,
+      "coordinates": null,
+      "configuration": null,
+      "length_km": null,
+      "race_laps": null,
+      "race_distance_km": null,
+      "direction": null,
+      "turns": {
+        "total": null,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": null,
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": null,
+        "track_map_source": null,
+        "alt": null
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": null
+      },
+      "notes": [],
+      "sources": [],
+      "verificationStatus": "pending"
+    },
+    {
+      "id": "italy",
+      "round": 14,
+      "name": "Autodromo Nazionale Monza",
+      "location": "Monza",
+      "country": null,
+      "coordinates": null,
+      "configuration": null,
+      "length_km": null,
+      "race_laps": null,
+      "race_distance_km": null,
+      "direction": null,
+      "turns": {
+        "total": null,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": null,
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": null,
+        "track_map_source": null,
+        "alt": null
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": null
+      },
+      "notes": [],
+      "sources": [],
+      "verificationStatus": "pending"
+    },
+    {
+      "id": "spain",
+      "round": 15,
+      "name": "Madring",
+      "location": "Madrid",
+      "country": null,
+      "coordinates": null,
+      "configuration": null,
+      "length_km": null,
+      "race_laps": null,
+      "race_distance_km": null,
+      "direction": null,
+      "turns": {
+        "total": null,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": null,
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": null,
+        "track_map_source": null,
+        "alt": null
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": null
+      },
+      "notes": [],
+      "sources": [],
+      "verificationStatus": "pending"
+    },
+    {
+      "id": "azerbaijan",
+      "round": 16,
+      "name": "Baku City Circuit",
+      "location": "Bakú",
+      "country": null,
+      "coordinates": null,
+      "configuration": null,
+      "length_km": null,
+      "race_laps": null,
+      "race_distance_km": null,
+      "direction": null,
+      "turns": {
+        "total": null,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": null,
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": null,
+        "track_map_source": null,
+        "alt": null
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": null
+      },
+      "notes": [],
+      "sources": [],
+      "verificationStatus": "pending"
+    },
+    {
+      "id": "turkiye",
+      "round": 17,
+      "name": "Istanbul Park",
+      "location": "Estambul",
+      "country": null,
+      "coordinates": null,
+      "configuration": null,
+      "length_km": null,
+      "race_laps": null,
+      "race_distance_km": null,
+      "direction": null,
+      "turns": {
+        "total": null,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": null,
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": null,
+        "track_map_source": null,
+        "alt": null
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": null
+      },
+      "notes": [],
+      "sources": [],
+      "verificationStatus": "pending"
+    },
+    {
+      "id": "singapore",
+      "round": 18,
+      "name": "Marina Bay Street Circuit",
+      "location": "Singapur",
+      "country": null,
+      "coordinates": null,
+      "configuration": null,
+      "length_km": null,
+      "race_laps": null,
+      "race_distance_km": null,
+      "direction": null,
+      "turns": {
+        "total": null,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": null,
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": null,
+        "track_map_source": null,
+        "alt": null
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": null
+      },
+      "notes": [],
+      "sources": [],
+      "verificationStatus": "pending"
+    },
+    {
+      "id": "united-states",
+      "round": 19,
+      "name": "Circuit of The Americas",
+      "location": "Austin",
+      "country": null,
+      "coordinates": null,
+      "configuration": null,
+      "length_km": null,
+      "race_laps": null,
+      "race_distance_km": null,
+      "direction": null,
+      "turns": {
+        "total": null,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": null,
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": null,
+        "track_map_source": null,
+        "alt": null
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": null
+      },
+      "notes": [],
+      "sources": [],
+      "verificationStatus": "pending"
+    },
+    {
+      "id": "mexico",
+      "round": 20,
+      "name": "Autódromo Hermanos Rodríguez",
+      "location": "Ciudad de México",
+      "country": null,
+      "coordinates": null,
+      "configuration": null,
+      "length_km": null,
+      "race_laps": null,
+      "race_distance_km": null,
+      "direction": null,
+      "turns": {
+        "total": null,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": null,
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": null,
+        "track_map_source": null,
+        "alt": null
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": null
+      },
+      "notes": [],
+      "sources": [],
+      "verificationStatus": "pending"
+    },
+    {
+      "id": "sao-paulo",
+      "round": 21,
+      "name": "Autódromo José Carlos Pace",
+      "location": "São Paulo",
+      "country": null,
+      "coordinates": null,
+      "configuration": null,
+      "length_km": null,
+      "race_laps": null,
+      "race_distance_km": null,
+      "direction": null,
+      "turns": {
+        "total": null,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": null,
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": null,
+        "track_map_source": null,
+        "alt": null
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": null
+      },
+      "notes": [],
+      "sources": [],
+      "verificationStatus": "pending"
+    },
+    {
+      "id": "las-vegas",
+      "round": 22,
+      "name": "Las Vegas Strip Circuit",
+      "location": "Las Vegas",
+      "country": null,
+      "coordinates": null,
+      "configuration": null,
+      "length_km": null,
+      "race_laps": null,
+      "race_distance_km": null,
+      "direction": null,
+      "turns": {
+        "total": null,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": null,
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": null,
+        "track_map_source": null,
+        "alt": null
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": null
+      },
+      "notes": [],
+      "sources": [],
+      "verificationStatus": "pending"
+    },
+    {
+      "id": "qatar",
+      "round": 23,
+      "name": "Lusail International Circuit",
+      "location": "Lusail",
+      "country": null,
+      "coordinates": null,
+      "configuration": null,
+      "length_km": null,
+      "race_laps": null,
+      "race_distance_km": null,
+      "direction": null,
+      "turns": {
+        "total": null,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": null,
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": null,
+        "track_map_source": null,
+        "alt": null
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": null
+      },
+      "notes": [],
+      "sources": [],
+      "verificationStatus": "pending"
+    },
+    {
+      "id": "abu-dhabi",
+      "round": 24,
+      "name": "Yas Marina Circuit",
+      "location": "Abu Dabi",
+      "country": null,
+      "coordinates": null,
+      "configuration": null,
+      "length_km": null,
+      "race_laps": null,
+      "race_distance_km": null,
+      "direction": null,
+      "turns": {
+        "total": null,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": null,
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": null,
+        "track_map_source": null,
+        "alt": null
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": null
+      },
+      "notes": [],
+      "sources": [],
+      "verificationStatus": "pending"
+    }
+  ]
+}

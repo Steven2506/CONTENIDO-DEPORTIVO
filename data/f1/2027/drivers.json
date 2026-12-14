@@ -1,0 +1,37 @@
+{
+  "season": 2027,
+  "items": [],
+  "recordTemplate": {
+    "id": "driver-id",
+    "number": null,
+    "firstName": null,
+    "lastName": null,
+    "fullName": null,
+    "nationality": null,
+    "dateOfBirth": null,
+    "placeOfBirth": null,
+    "teamId": null,
+    "portrait": null,
+    "flag": null,
+    "biography": null,
+    "career": {
+      "debutSeason": null,
+      "grandPrixEntries": null,
+      "raceWins": null,
+      "podiums": null,
+      "polePositions": null,
+      "fastestLaps": null,
+      "worldTitles": null
+    },
+    "seasonStats": {
+      "points": null,
+      "position": null,
+      "wins": null,
+      "podiums": null,
+      "poles": null
+    },
+    "previousTeams": [],
+    "sources": [],
+    "verificationStatus": "pending"
+  }
+}

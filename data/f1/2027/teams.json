@@ -1,0 +1,25 @@
+{
+  "season": 2027,
+  "items": [],
+  "recordTemplate": {
+    "id": "team-id",
+    "name": null,
+    "shortName": null,
+    "nationality": null,
+    "base": null,
+    "teamPrincipal": null,
+    "technicalDirector": null,
+    "powerUnit": null,
+    "logo": null,
+    "carImage": null,
+    "drivers": [],
+    "history": {
+      "constructorsTitles": null,
+      "raceWins": null,
+      "podiums": null,
+      "polеPositions": null
+    },
+    "sources": [],
+    "verificationStatus": "pending"
+  }
+}
