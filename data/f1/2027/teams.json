@@ -1,111 +1,6 @@
 {
   "season": 2027,
-  "items": [
-    {
-      "id": "mercedes",
-      "name": "Mercedes-AMG Petronas Formula One Team",
-      "shortName": "Mercedes",
-      "nationality": null,
-      "base": null,
-      "teamPrincipal": null,
-      "technicalDirector": null,
-      "powerUnit": null,
-      "logo": null,
-      "carImage": null,
-      "drivers": [
-        "kimi-antonelli",
-        "george-russell"
-      ],
-      "history": {
-        "constructorsTitles": null,
-        "raceWins": null,
-        "podiums": null,
-        "polePositions": null
-      },
-      "sources": [
-        "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX"
-      ],
-      "verificationStatus": "partial"
-    },
-    {
-      "id": "ferrari",
-      "name": "Scuderia Ferrari HP",
-      "shortName": "Ferrari",
-      "nationality": null,
-      "base": null,
-      "teamPrincipal": null,
-      "technicalDirector": null,
-      "powerUnit": null,
-      "logo": null,
-      "carImage": null,
-      "drivers": [
-        "charles-leclerc",
-        "lewis-hamilton"
-      ],
-      "history": {
-        "constructorsTitles": null,
-        "raceWins": null,
-        "podiums": null,
-        "polePositions": null
-      },
-      "sources": [
-        "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX"
-      ],
-      "verificationStatus": "partial"
-    },
-    {
-      "id": "red-bull",
-      "name": "Oracle Red Bull Racing",
-      "shortName": "Red Bull Racing",
-      "nationality": null,
-      "base": null,
-      "teamPrincipal": null,
-      "technicalDirector": null,
-      "powerUnit": null,
-      "logo": null,
-      "carImage": null,
-      "drivers": [
-        "max-verstappen",
-        "isack-hadjar"
-      ],
-      "history": {
-        "constructorsTitles": null,
-        "raceWins": null,
-        "podiums": null,
-        "polePositions": null
-      },
-      "sources": [
-        "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX"
-      ],
-      "verificationStatus": "partial"
-    },
-    {
-      "id": "mclaren",
-      "name": "McLaren Mastercard Formula 1 Team",
-      "shortName": "McLaren",
-      "nationality": null,
-      "base": null,
-      "teamPrincipal": null,
-      "technicalDirector": null,
-      "powerUnit": null,
-      "logo": null,
-      "carImage": null,
-      "drivers": [
-        "lando-norris",
-        "oscar-piastri"
-      ],
-      "history": {
-        "constructorsTitles": null,
-        "raceWins": null,
-        "podiums": null,
-        "polePositions": null
-      },
-      "sources": [
-        "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX"
-      ],
-      "verificationStatus": "partial"
-    }
-  ],
+  "items": [],
   "recordTemplate": {
     "id": "team-id",
     "name": null,
@@ -122,7 +17,7 @@
       "constructorsTitles": null,
       "raceWins": null,
       "podiums": null,
-      "polePositions": null
+      "polеPositions": null
     },
     "sources": [],
     "verificationStatus": "pending"

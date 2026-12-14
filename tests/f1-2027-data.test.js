@@ -27,9 +27,22 @@ test("las fichas de circuito incluyen todas las rondas sin inventar datos técni
     assert.equal(circuit.verificationStatus,"pending");
   }
 });
-test("los datos de pilotos, equipos, resultados y clasificación empiezan vacíos",()=>{
-  assert.deepEqual(read("drivers.json").items,[]);
-  assert.deepEqual(read("teams.json").items,[]);
+test("los perfiles de pilotos y equipos parciales están enlazados y trazables",()=>{
+  const drivers=read("drivers.json").items,teams=read("teams.json").items;
+  assert.equal(drivers.length,8);
+  assert.equal(teams.length,4);
+  assert.equal(new Set(drivers.map(d=>d.id)).size,8);
+  assert.equal(new Set(teams.map(t=>t.id)).size,4);
+  for(const driver of drivers){
+    assert(driver.id && driver.fullName && driver.teamId);
+    assert(driver.sources.length>=2);
+    assert(teams.some(team=>team.id===driver.teamId && team.drivers.includes(driver.id)));
+  }
+  assert.equal(drivers.find(d=>d.id==="lewis-hamilton").dateOfBirth,"1985-01-07");
+  assert.equal(drivers.find(d=>d.id==="lewis-hamilton").number,44);
+  assert.equal(drivers.find(d=>d.id==="lando-norris").number,null);
+});
+test("resultados y clasificación permanecen vacíos hasta validación",()=>{
   assert.deepEqual(read("standings.json").drivers,[]);
   assert.deepEqual(read("standings.json").constructors,[]);
   assert.deepEqual(read("results.json").events,[]);
