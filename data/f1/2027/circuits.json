@@ -10,12 +10,12 @@
       "country": null,
       "coordinates": null,
       "configuration": null,
-      "length_km": null,
+      "length_km": 5.412,
       "race_laps": null,
       "race_distance_km": null,
       "direction": null,
       "turns": {
-        "total": null,
+        "total": 15,
         "right": null,
         "left": null
       },
@@ -40,8 +40,13 @@
         "opened_year": null,
         "first_f1_race_year": null
       },
-      "notes": [],
-      "sources": [],
+      "notes": [
+        "Longitud y número de curvas corroborados en la ficha oficial de entradas F1 2027 y en la ficha técnica de Formula1.com. Vueltas y distancia de carrera 2027 pendientes."
+      ],
+      "sources": [
+        "https://ticketing.formula1.com/bahrain/",
+        "https://www.formula1.com/en/information/bahrain-bahrain-international-circuit-sakhir.2CaIdaOTCgQ3Yfnb37NmSS"
+      ],
       "verificationStatus": "pending"
     },
     {
@@ -57,7 +62,7 @@
       "race_distance_km": null,
       "direction": null,
       "turns": {
-        "total": null,
+        "total": 27,
         "right": null,
         "left": null
       },
@@ -82,8 +87,13 @@
         "opened_year": null,
         "first_f1_race_year": null
       },
-      "notes": [],
-      "sources": [],
+      "notes": [
+        "El número de curvas (27) está publicado por la tienda oficial F1 2027. La longitud aparece como 6,174 km en la tienda oficial y 6,175 km en la página de carrera 2027 de Formula1.com; se deja length_km en null hasta resolver la discrepancia."
+      ],
+      "sources": [
+        "https://ticketing.formula1.com/saudi-arabia/",
+        "https://www.formula1.com/en/racing/2027/saudi-arabia"
+      ],
       "verificationStatus": "pending"
     },
     {
@@ -94,12 +104,12 @@
       "country": null,
       "coordinates": null,
       "configuration": null,
-      "length_km": null,
+      "length_km": 5.278,
       "race_laps": null,
       "race_distance_km": null,
       "direction": null,
       "turns": {
-        "total": null,
+        "total": 14,
         "right": null,
         "left": null
       },
@@ -124,8 +134,13 @@
         "opened_year": null,
         "first_f1_race_year": null
       },
-      "notes": [],
-      "sources": [],
+      "notes": [
+        "Longitud y número de curvas corroborados por la tienda oficial F1 2027 y la guía de Formula1.com. No se trasladan vueltas ni distancia de 2026 a 2027."
+      ],
+      "sources": [
+        "https://ticketing.formula1.com/australia/",
+        "https://www.formula1.com/en/latest/article/circuit-guide-2026-australian-grand-prix-albert-park.19zPlhKhMbTaVNFIPKAAMa"
+      ],
       "verificationStatus": "pending"
     },
     {
@@ -136,12 +151,12 @@
       "country": null,
       "coordinates": null,
       "configuration": null,
-      "length_km": null,
+      "length_km": 5.807,
       "race_laps": null,
       "race_distance_km": null,
       "direction": null,
       "turns": {
-        "total": null,
+        "total": 18,
         "right": null,
         "left": null
       },
@@ -166,8 +181,13 @@
         "opened_year": null,
         "first_f1_race_year": null
       },
-      "notes": [],
-      "sources": [],
+      "notes": [
+        "Longitud y 18 curvas corresponden al trazado de cuatro ruedas; corroborados por Suzuka Circuit y Formula1.com."
+      ],
+      "sources": [
+        "https://www.suzukacircuit.jp/eng/course_s/",
+        "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-suzuka-circuit.2BbgsRdkeux78UBGbmYiZV"
+      ],
       "verificationStatus": "pending"
     },
     {
@@ -178,12 +198,12 @@
       "country": null,
       "coordinates": null,
       "configuration": null,
-      "length_km": null,
+      "length_km": 5.451,
       "race_laps": null,
       "race_distance_km": null,
       "direction": null,
       "turns": {
-        "total": null,
+        "total": 16,
         "right": null,
         "left": null
       },
@@ -208,8 +228,13 @@
         "opened_year": null,
         "first_f1_race_year": null
       },
-      "notes": [],
-      "sources": [],
+      "notes": [
+        "Longitud y número total de curvas corroborados por Formula1.com y documentación FIA. El desglose de curvas por sentido se conserva sin cargar en esta fase."
+      ],
+      "sources": [
+        "https://www.formula1.com/en/information/china-shanghai-interational-circuit-shanghai.7ESK3ZQ5DHqihx3DpPZKWL",
+        "https://www.fia.com/sites/default/files/media_kit-formula_1_heineken_chinese_grand_prix_2026.pdf"
+      ],
       "verificationStatus": "pending"
     },
     {
@@ -220,12 +245,12 @@
       "country": null,
       "coordinates": null,
       "configuration": null,
-      "length_km": null,
+      "length_km": 5.412,
       "race_laps": null,
       "race_distance_km": null,
       "direction": null,
       "turns": {
-        "total": null,
+        "total": 19,
         "right": null,
         "left": null
       },
@@ -250,8 +275,13 @@
         "opened_year": null,
         "first_f1_race_year": null
       },
-      "notes": [],
-      "sources": [],
+      "notes": [
+        "Longitud y 19 curvas publicados por Formula1.com para 2027 y corroborados por su guía técnica."
+      ],
+      "sources": [
+        "https://www.formula1.com/en/racing/2027/miami",
+        "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-miami-international-autodrome.zMEQ1nU4xZKuvc9EsGXDr"
+      ],
       "verificationStatus": "pending"
     },
     {
@@ -262,12 +292,12 @@
       "country": null,
       "coordinates": null,
       "configuration": null,
-      "length_km": null,
+      "length_km": 4.361,
       "race_laps": null,
       "race_distance_km": null,
       "direction": null,
       "turns": {
-        "total": null,
+        "total": 14,
         "right": null,
         "left": null
       },
@@ -292,8 +322,13 @@
         "opened_year": null,
         "first_f1_race_year": null
       },
-      "notes": [],
-      "sources": [],
+      "notes": [
+        "Longitud y 14 curvas corroborados por la ficha y guía oficiales de Formula1.com."
+      ],
+      "sources": [
+        "https://www.formula1.com/en/information/canada-circuit-de-gilles-villeneuve-montreal.3ootdKogPeMEGqcNpleNrN",
+        "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-circuit-gilles-villeneuve.5RUqO9YE80jmCiuODWNX9g"
+      ],
       "verificationStatus": "pending"
     },
     {

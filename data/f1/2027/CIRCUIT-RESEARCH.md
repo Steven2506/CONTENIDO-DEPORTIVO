@@ -67,3 +67,32 @@ Este documento es el registro de investigación previo a completar `circuits.jso
 ## Próxima fase
 
 Investigar y contrastar el resto de circuitos con fuentes primarias; después completar por lotes los datos estáticos y mantener separados los datos dinámicos del evento 2027 (DRS, sectores, vueltas, mapas FIA y horarios). Las fichas solo pasan a `verified` cuando todos los campos publicados tienen fuente trazable.
+
+
+## Datos confirmados incorporados a las fichas (14-12-2026)
+
+Se han trasladado a `circuits.json` únicamente longitud y número total de curvas cuando existe respaldo oficial suficiente. Los campos de vueltas, distancia de carrera, récords, DRS, sectores, reparto derecha/izquierda y mapa FIA 2027 siguen pendientes.
+
+| Circuito | Longitud | Curvas | Estado / criterio |
+|---|---:|---:|---|
+| Bahrain | 5,412 km | 15 | Confirmado en ficha oficial de entradas F1 2027 y ficha de Formula1.com. |
+| Jeddah | Pendiente | 27 | 27 curvas confirmadas por F1; longitud discrepante: 6,174 km en tienda F1 2027 frente a 6,175 km en la página de carrera 2027. |
+| Albert Park | 5,278 km | 14 | Confirmado en tienda oficial F1 2027 y guía de Formula1.com. |
+| Suzuka | 5,807 km | 18 | Confirmado por Suzuka Circuit (trazado de cuatro ruedas) y Formula1.com. |
+| Shanghai | 5,451 km | 16 | Confirmado por Formula1.com y documentación FIA. |
+| Miami | 5,412 km | 19 | Publicado en la página oficial de carrera 2027 y corroborado por guía de Formula1.com. |
+| Gilles-Villeneuve | 4,361 km | 14 | Confirmado por ficha y guía oficiales de Formula1.com. |
+
+### Fuentes primarias añadidas
+
+- Bahrain: https://ticketing.formula1.com/bahrain/ ; https://www.formula1.com/en/information/bahrain-bahrain-international-circuit-sakhir.2CaIdaOTCgQ3Yfnb37NmSS
+- Jeddah: https://ticketing.formula1.com/saudi-arabia/ ; https://www.formula1.com/en/racing/2027/saudi-arabia
+- Albert Park: https://ticketing.formula1.com/australia/ ; https://www.formula1.com/en/latest/article/circuit-guide-2026-australian-grand-prix-albert-park.19zPlhKhMbTaVNFIPKAAMa
+- Suzuka: https://www.suzukacircuit.jp/eng/course_s/ ; https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-suzuka-circuit.2BbgsRdkeux78UBGbmYiZV
+- Shanghai: https://www.formula1.com/en/information/china-shanghai-interational-circuit-shanghai.7ESK3ZQ5DHqihx3DpPZKWL ; https://www.fia.com/sites/default/files/media_kit-formula_1_heineken_chinese_grand_prix_2026.pdf
+- Miami: https://www.formula1.com/en/racing/2027/miami ; https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-miami-international-autodrome.zMEQ1nU4xZKuvc9EsGXDr
+- Canadá: https://www.formula1.com/en/information/canada-circuit-de-gilles-villeneuve-montreal.3ootdKogPeMEGqcNpleNrN ; https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-circuit-gilles-villeneuve.5RUqO9YE80jmCiuODWNX9g
+
+### Cautela con la distancia de carrera 2027
+
+No se han copiado las vueltas ni las distancias de 2026. Formula1.com informó de la aprobación de una reducción de la distancia reglamentaria de carrera a 290 km para 2027 (pendiente de aprobación formal del WMSC en la noticia consultada). Por tanto, las vueltas deben calcularse/confirmarse para cada evento cuando la normativa definitiva y la documentación FIA de 2027 estén disponibles: https://www.formula1.com/en/latest/article/regulatory-changes-for-2026-and-2027-agreed-at-latest-f1-commission-meeting.2wFfaMinLUT40dRVw3FeCC
