@@ -1,0 +1,1 @@
+(()=>{'use strict';const dob=new Date('1981-07-29T00:00:00Z');const now=new Date();let age=now.getUTCFullYear()-dob.getUTCFullYear();if(now.getUTCMonth()<dob.getUTCMonth()||(now.getUTCMonth()===dob.getUTCMonth()&&now.getUTCDate()<dob.getUTCDate()))age--;const node=document.getElementById('fa-age');if(node)node.textContent=age+' AÑOS';})();
