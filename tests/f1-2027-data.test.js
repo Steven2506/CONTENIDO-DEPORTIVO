@@ -29,10 +29,10 @@ test("las fichas de circuito incluyen todas las rondas sin inventar datos técni
 });
 test("los perfiles de pilotos y equipos parciales están enlazados y trazables",()=>{
   const drivers=read("drivers.json").items,teams=read("teams.json").items;
-  assert.equal(drivers.length,8);
-  assert.equal(teams.length,4);
-  assert.equal(new Set(drivers.map(d=>d.id)).size,8);
-  assert.equal(new Set(teams.map(t=>t.id)).size,4);
+  assert.equal(drivers.length,22);
+  assert.equal(teams.length,11);
+  assert.equal(new Set(drivers.map(d=>d.id)).size,22);
+  assert.equal(new Set(teams.map(t=>t.id)).size,11);
   for(const driver of drivers){
     assert(driver.id && driver.fullName && driver.teamId);
     assert(driver.sources.length>=2);
@@ -41,6 +41,10 @@ test("los perfiles de pilotos y equipos parciales están enlazados y trazables",
   assert.equal(drivers.find(d=>d.id==="lewis-hamilton").dateOfBirth,"1985-01-07");
   assert.equal(drivers.find(d=>d.id==="lewis-hamilton").number,44);
   assert.equal(drivers.find(d=>d.id==="lando-norris").number,null);
+  assert.equal(drivers.find(d=>d.id==="fernando-alonso").career.worldTitles,2);
+  assert.equal(drivers.find(d=>d.id==="rafael-camara").career.debutSeason,2027);
+  assert.equal(drivers.find(d=>d.id==="sergio-perez").career.raceWins,6);
+  assert.equal(drivers.find(d=>d.id==="valtteri-bottas").career.raceWins,10);
 });
 test("resultados y clasificación permanecen vacíos hasta validación",()=>{
   assert.deepEqual(read("standings.json").drivers,[]);
