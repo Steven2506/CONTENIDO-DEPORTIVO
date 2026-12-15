@@ -66,7 +66,7 @@
       "race_distance_km": null,
       "direction": null,
       "turns": {
-        "total": 27,
+        "total": null,
         "right": null,
         "left": null
       },
@@ -426,7 +426,7 @@
       "race_distance_km": null,
       "direction": null,
       "turns": {
-        "total": 15,
+        "total": null,
         "right": null,
         "left": null
       },
