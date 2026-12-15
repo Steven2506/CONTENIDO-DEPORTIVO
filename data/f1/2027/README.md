@@ -37,9 +37,9 @@ La lista de fechas y los fines de semana Sprint se han estructurado a partir de 
 
 - Países: 24/24 completados a partir del calendario FIA/F1.
 - Longitudes: 23/24 incorporadas; Jeddah permanece en `null` por discrepancias entre las fichas oficiales de F1 y la lista FIA. Portimão y Türkiye conservan la longitud de referencia técnica disponible, pero requieren validación específica de la configuración de regreso. Red Bull Ring se fija en 4.326 km y Lusail en 5.419 km según la guía oficial de F1.
-- Vueltas y distancias oficiales de carrera: incorporadas en 23/24 fichas; Jeddah sigue pendiente por la falta de una cifra coherente entre las referencias de longitud/distancia.
+- Vueltas y distancias oficiales de carrera: incorporadas en 24/24 fichas, usando los datos oficiales de F1 para el trazado de competición; la longitud de Jeddah sigue en `null` por discrepancias entre referencias.
 - Récords oficiales de vuelta en carrera: incorporados en 23 fichas, incluyendo la referencia temporal del piloto y año; Madring queda sin récord previo y Jeddah pendiente.
-- Curvas totales: incorporadas en 21/24 fichas; Jeddah, Portimão y Türkiye siguen pendientes de corroboración en una fuente oficial que indique expresamente el número de curvas.
+- Curvas totales: incorporadas en 22/24 fichas; Portimão y Türkiye siguen pendientes de corroboración en una fuente oficial que indique expresamente el número de curvas.
 - Año del primer Gran Premio de F1 en el circuito: disponible en 24/24 fichas, con Madrid fijado en su debut de 2026.
 - Zonas DRS clásicas no se trasladan automáticamente a 2027: el reglamento técnico 2026 introdujo Straight Mode y Overtake Mode en sustitución del DRS. Las zonas y puntos de activación deben documentarse según la información oficial específica de cada evento.
 - Sectores, coordenadas, elevación y configuración/dirección exactas siguen pendientes de verificación individual.
