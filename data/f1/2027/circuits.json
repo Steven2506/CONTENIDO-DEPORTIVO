@@ -62,11 +62,11 @@
       "coordinates": null,
       "configuration": null,
       "length_km": null,
-      "race_laps": null,
-      "race_distance_km": null,
+      "race_laps": 50,
+      "race_distance_km": 308.45,
       "direction": null,
       "turns": {
-        "total": null,
+        "total": 27,
         "right": null,
         "left": null
       },
@@ -102,7 +102,8 @@
       "sources": [
         "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
         "https://www.formula1.com/en/racing/2027/saudi-arabia",
-        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)"
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
+        "https://www.formula1.com/en/racing/2021/saudi-arabia"
       ],
       "verificationStatus": "partial"
     },
