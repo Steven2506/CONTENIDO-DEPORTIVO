@@ -6,8 +6,8 @@ Esta carpeta es la fuente de datos estructurada de la temporada 2027. Se mantien
 
 - `season.json`: metadatos y rutas de los conjuntos de datos.
 - `calendar.json`: 24 Grandes Premios, fechas oficiales de fin de semana y fines de semana Sprint.
-- `teams.json`: fichas de escuderías. `items` permanece vacío hasta verificar la parrilla y recibir/contrastar los datos.
-- `drivers.json`: fichas de pilotos. `items` permanece vacío hasta verificar las alineaciones.
+- `teams.json`: fichas de las 11 escuderías de la parrilla 2027, con datos pendientes identificados y fuentes asociadas.
+- `drivers.json`: fichas de los 22 pilotos de la parrilla 2027, con estadísticas y datos biográficos sujetos a su nivel de verificación.
 - `circuits.json`: ficha técnica prevista para cada trazado. Los datos no confirmados son `null`; no se estiman curvas, récords ni zonas de adelantamiento.
 - `standings.json`: clasificación de pilotos y constructores, con espacio para snapshots por ronda.
 - `results.json`: resultados por Gran Premio y sesión.
@@ -31,4 +31,4 @@ Esta carpeta es la fuente de datos estructurada de la temporada 2027. Se mantien
 - Formula 1: https://www.formula1.com/en/racing/2027
 - FIA: https://www.fia.com/news/2027-fia-formula-one-world-championship-calendar-announced
 
-La lista de fechas está publicada oficialmente. Los horarios de cada sesión se añadirán cuando se validen con la programación oficial completa.
+La lista de fechas y los fines de semana Sprint se han estructurado a partir de las fuentes oficiales. Los horarios de sesiones se incorporarán únicamente cuando se validen con la programación oficial completa.
