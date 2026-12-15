@@ -78,7 +78,12 @@
         "max_m": null
       },
       "lap_records": {
-        "official_race": null,
+        "official_race": {
+          "time": "1:30.734",
+          "driver": "Lewis Hamilton",
+          "year": 2021,
+          "recordType": "F1 race lap record"
+        },
         "absolute": null
       },
       "images": {
@@ -89,10 +94,11 @@
       },
       "history": {
         "opened_year": null,
-        "first_f1_race_year": null
+        "first_f1_race_year": 2021
       },
       "notes": [
-        "La FIA publica 6.176 km en su lista de circuitos licenciados (04-11-2026), mientras la ficha oficial de F1 para 2027 publica 6.174 km. Se mantiene length_km en null hasta resolver la diferencia."
+        "La FIA publica 6.176 km en su lista de circuitos licenciados (04-11-2026), mientras la ficha oficial de F1 para 2027 publica 6.174 km. Se mantiene length_km en null hasta resolver la diferencia.",
+        "La longitud aparece con tres cifras distintas en referencias oficiales y técnicas (6.174, 6.175 y 6.176 km); se conserva null hasta resolver la discrepancia. Récord de carrera y año de debut contrastados con la ficha oficial de F1."
       ],
       "sources": [
         "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
