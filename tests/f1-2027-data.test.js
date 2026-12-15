@@ -45,7 +45,8 @@ test("las fichas de circuito cubren las 24 rondas sin inventar datos técnicos",
   assert.equal(circuits.items.filter(c=>c.race_laps!==null).length,24);
   assert.equal(circuits.items.filter(c=>c.race_distance_km!==null).length,24);
   assert.equal(circuits.items.filter(c=>c.lap_records.official_race!==null).length,23);
-  assert.equal(circuits.items.filter(c=>c.turns.total!==null).length,22);\n  assert.equal(circuits.items.filter(c=>c.history.first_f1_race_year!==null).length,24);
+  assert.equal(circuits.items.filter(c=>c.turns.total!==null).length,22);
+  assert.equal(circuits.items.filter(c=>c.history.first_f1_race_year!==null).length,24);
 });
 
 test("la parrilla conserva los 22 pilotos y las 11 escuderías",()=>{
