@@ -16,7 +16,7 @@ test("la base F1 2027 contiene 24 rondas y 10 fines de semana Sprint",()=>{
   for(const event of calendar.events){
     assert.match(event.weekend.start,/^2027-\d{2}-\d{2}$/);
     assert.match(event.weekend.end,/^2027-\d{2}-\d{2}$/);
-    assert.ok(event.name && event.circuit && event.location);
+    assert.ok(event.name && event.circuit && event.location && event.country);
   }
 });
 
@@ -27,6 +27,7 @@ test("las fichas de circuito cubren las 24 rondas sin inventar datos técnicos",
     const circuit=circuits.items.find(item=>item.id===event.id);
     assert.ok(circuit,"Falta ficha de "+event.id);
     assert.equal(circuit.round,event.round);
+    assert.equal(circuit.country,event.country);
     assert.equal(circuit.turns.right,null);
     assert.equal(circuit.turns.left,null);
     assert.equal(circuit.lap_records.official_race,null);
