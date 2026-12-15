@@ -7,15 +7,15 @@
       "round": 1,
       "name": "Bahrain International Circuit",
       "location": "Sakhir",
-      "country": null,
+      "country": "Bahréin",
       "coordinates": null,
       "configuration": null,
-      "length_km": null,
+      "length_km": 5.412,
       "race_laps": null,
       "race_distance_km": null,
       "direction": null,
       "turns": {
-        "total": null,
+        "total": 15,
         "right": null,
         "left": null
       },
@@ -41,15 +41,18 @@
         "first_f1_race_year": null
       },
       "notes": [],
-      "sources": [],
-      "verificationStatus": "pending"
+      "sources": [
+        "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026), páginas 2-10"
+      ],
+      "verificationStatus": "partial"
     },
     {
       "id": "saudi-arabia",
       "round": 2,
       "name": "Jeddah Corniche Circuit",
       "location": "Yeda",
-      "country": null,
+      "country": "Arabia Saudí",
       "coordinates": null,
       "configuration": null,
       "length_km": null,
@@ -57,7 +60,7 @@
       "race_distance_km": null,
       "direction": null,
       "turns": {
-        "total": null,
+        "total": 27,
         "right": null,
         "left": null
       },
@@ -82,24 +85,29 @@
         "opened_year": null,
         "first_f1_race_year": null
       },
-      "notes": [],
-      "sources": [],
-      "verificationStatus": "pending"
+      "notes": [
+        "La FIA publica 6.176 km en su lista de circuitos licenciados (04-11-2026), mientras la ficha oficial de F1 para 2027 publica 6.174 km. Se mantiene length_km en null hasta resolver la diferencia."
+      ],
+      "sources": [
+        "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026), páginas 2-10"
+      ],
+      "verificationStatus": "partial"
     },
     {
       "id": "australia",
       "round": 3,
       "name": "Albert Park Grand Prix Circuit",
       "location": "Melbourne",
-      "country": null,
+      "country": "Australia",
       "coordinates": null,
       "configuration": null,
-      "length_km": null,
+      "length_km": 5.278,
       "race_laps": null,
       "race_distance_km": null,
       "direction": null,
       "turns": {
-        "total": null,
+        "total": 14,
         "right": null,
         "left": null
       },
@@ -125,18 +133,21 @@
         "first_f1_race_year": null
       },
       "notes": [],
-      "sources": [],
-      "verificationStatus": "pending"
+      "sources": [
+        "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026), páginas 2-10"
+      ],
+      "verificationStatus": "partial"
     },
     {
       "id": "japan",
       "round": 4,
       "name": "Suzuka International Racing Course",
       "location": "Suzuka",
-      "country": null,
+      "country": "Japón",
       "coordinates": null,
       "configuration": null,
-      "length_km": null,
+      "length_km": 5.807,
       "race_laps": null,
       "race_distance_km": null,
       "direction": null,
@@ -167,18 +178,21 @@
         "first_f1_race_year": null
       },
       "notes": [],
-      "sources": [],
-      "verificationStatus": "pending"
+      "sources": [
+        "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026), páginas 2-10"
+      ],
+      "verificationStatus": "partial"
     },
     {
       "id": "china",
       "round": 5,
       "name": "Shanghai International Circuit",
       "location": "Shanghái",
-      "country": null,
+      "country": "China",
       "coordinates": null,
       "configuration": null,
-      "length_km": null,
+      "length_km": 5.451,
       "race_laps": null,
       "race_distance_km": null,
       "direction": null,
@@ -209,18 +223,21 @@
         "first_f1_race_year": null
       },
       "notes": [],
-      "sources": [],
-      "verificationStatus": "pending"
+      "sources": [
+        "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026), páginas 2-10"
+      ],
+      "verificationStatus": "partial"
     },
     {
       "id": "miami",
       "round": 6,
       "name": "Miami International Autodrome",
       "location": "Miami Gardens",
-      "country": null,
+      "country": "Estados Unidos",
       "coordinates": null,
       "configuration": null,
-      "length_km": null,
+      "length_km": 5.412,
       "race_laps": null,
       "race_distance_km": null,
       "direction": null,
@@ -251,18 +268,21 @@
         "first_f1_race_year": null
       },
       "notes": [],
-      "sources": [],
-      "verificationStatus": "pending"
+      "sources": [
+        "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026), páginas 2-10"
+      ],
+      "verificationStatus": "partial"
     },
     {
       "id": "canada",
       "round": 7,
       "name": "Circuit Gilles-Villeneuve",
       "location": "Montreal",
-      "country": null,
+      "country": "Canadá",
       "coordinates": null,
       "configuration": null,
-      "length_km": null,
+      "length_km": 4.361,
       "race_laps": null,
       "race_distance_km": null,
       "direction": null,
@@ -293,23 +313,26 @@
         "first_f1_race_year": null
       },
       "notes": [],
-      "sources": [],
-      "verificationStatus": "pending"
+      "sources": [
+        "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026), páginas 2-10"
+      ],
+      "verificationStatus": "partial"
     },
     {
       "id": "monaco",
       "round": 8,
       "name": "Circuit de Monaco",
       "location": "Montecarlo",
-      "country": null,
+      "country": "Mónaco",
       "coordinates": null,
       "configuration": null,
-      "length_km": null,
+      "length_km": 3.337,
       "race_laps": null,
       "race_distance_km": null,
       "direction": null,
       "turns": {
-        "total": null,
+        "total": 19,
         "right": null,
         "left": null
       },
@@ -335,23 +358,26 @@
         "first_f1_race_year": null
       },
       "notes": [],
-      "sources": [],
-      "verificationStatus": "pending"
+      "sources": [
+        "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026), páginas 2-10"
+      ],
+      "verificationStatus": "partial"
     },
     {
       "id": "portugal",
       "round": 9,
       "name": "Autódromo Internacional do Algarve",
       "location": "Portimão",
-      "country": null,
+      "country": "Portugal",
       "coordinates": null,
       "configuration": null,
-      "length_km": null,
+      "length_km": 4.653,
       "race_laps": null,
       "race_distance_km": null,
       "direction": null,
       "turns": {
-        "total": null,
+        "total": 15,
         "right": null,
         "left": null
       },
@@ -377,18 +403,21 @@
         "first_f1_race_year": null
       },
       "notes": [],
-      "sources": [],
-      "verificationStatus": "pending"
+      "sources": [
+        "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026), páginas 2-10"
+      ],
+      "verificationStatus": "partial"
     },
     {
       "id": "great-britain",
       "round": 10,
       "name": "Silverstone Circuit",
       "location": "Silverstone",
-      "country": null,
+      "country": "Reino Unido",
       "coordinates": null,
       "configuration": null,
-      "length_km": null,
+      "length_km": 5.891,
       "race_laps": null,
       "race_distance_km": null,
       "direction": null,
@@ -419,15 +448,18 @@
         "first_f1_race_year": null
       },
       "notes": [],
-      "sources": [],
-      "verificationStatus": "pending"
+      "sources": [
+        "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026), páginas 2-10"
+      ],
+      "verificationStatus": "partial"
     },
     {
       "id": "austria",
       "round": 11,
       "name": "Red Bull Ring",
       "location": "Spielberg",
-      "country": null,
+      "country": "Austria",
       "coordinates": null,
       "configuration": null,
       "length_km": null,
@@ -460,19 +492,24 @@
         "opened_year": null,
         "first_f1_race_year": null
       },
-      "notes": [],
-      "sources": [],
-      "verificationStatus": "pending"
+      "notes": [
+        "El PDF aportado indica aproximadamente 4.318 km; la lista FIA de circuitos licenciados (04-11-2026) indica 4.326 km. Se mantiene length_km en null hasta confirmar la configuración/medición aplicable."
+      ],
+      "sources": [
+        "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026), páginas 2-10"
+      ],
+      "verificationStatus": "partial"
     },
     {
       "id": "belgium",
       "round": 12,
       "name": "Circuit de Spa-Francorchamps",
       "location": "Stavelot",
-      "country": null,
+      "country": "Bélgica",
       "coordinates": null,
       "configuration": null,
-      "length_km": null,
+      "length_km": 7.004,
       "race_laps": null,
       "race_distance_km": null,
       "direction": null,
@@ -503,18 +540,21 @@
         "first_f1_race_year": null
       },
       "notes": [],
-      "sources": [],
-      "verificationStatus": "pending"
+      "sources": [
+        "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026), páginas 2-10"
+      ],
+      "verificationStatus": "partial"
     },
     {
       "id": "hungary",
       "round": 13,
       "name": "Hungaroring",
       "location": "Mogyoród",
-      "country": null,
+      "country": "Hungría",
       "coordinates": null,
       "configuration": null,
-      "length_km": null,
+      "length_km": 4.381,
       "race_laps": null,
       "race_distance_km": null,
       "direction": null,
@@ -545,18 +585,21 @@
         "first_f1_race_year": null
       },
       "notes": [],
-      "sources": [],
-      "verificationStatus": "pending"
+      "sources": [
+        "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026), páginas 2-10"
+      ],
+      "verificationStatus": "partial"
     },
     {
       "id": "italy",
       "round": 14,
       "name": "Autodromo Nazionale Monza",
       "location": "Monza",
-      "country": null,
+      "country": "Italia",
       "coordinates": null,
       "configuration": null,
-      "length_km": null,
+      "length_km": 5.793,
       "race_laps": null,
       "race_distance_km": null,
       "direction": null,
@@ -587,23 +630,26 @@
         "first_f1_race_year": null
       },
       "notes": [],
-      "sources": [],
-      "verificationStatus": "pending"
+      "sources": [
+        "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026), páginas 2-10"
+      ],
+      "verificationStatus": "partial"
     },
     {
       "id": "spain",
       "round": 15,
       "name": "Madring",
       "location": "Madrid",
-      "country": null,
+      "country": "España",
       "coordinates": null,
       "configuration": null,
-      "length_km": null,
+      "length_km": 5.414,
       "race_laps": null,
       "race_distance_km": null,
       "direction": null,
       "turns": {
-        "total": null,
+        "total": 22,
         "right": null,
         "left": null
       },
@@ -629,18 +675,21 @@
         "first_f1_race_year": null
       },
       "notes": [],
-      "sources": [],
-      "verificationStatus": "pending"
+      "sources": [
+        "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026), páginas 2-10"
+      ],
+      "verificationStatus": "partial"
     },
     {
       "id": "azerbaijan",
       "round": 16,
       "name": "Baku City Circuit",
       "location": "Bakú",
-      "country": null,
+      "country": "Azerbaiyán",
       "coordinates": null,
       "configuration": null,
-      "length_km": null,
+      "length_km": 6.003,
       "race_laps": null,
       "race_distance_km": null,
       "direction": null,
@@ -671,18 +720,21 @@
         "first_f1_race_year": null
       },
       "notes": [],
-      "sources": [],
-      "verificationStatus": "pending"
+      "sources": [
+        "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026), páginas 2-10"
+      ],
+      "verificationStatus": "partial"
     },
     {
       "id": "turkiye",
       "round": 17,
       "name": "Istanbul Park",
       "location": "Estambul",
-      "country": null,
+      "country": "Türkiye",
       "coordinates": null,
       "configuration": null,
-      "length_km": null,
+      "length_km": 5.338,
       "race_laps": null,
       "race_distance_km": null,
       "direction": null,
@@ -713,18 +765,21 @@
         "first_f1_race_year": null
       },
       "notes": [],
-      "sources": [],
-      "verificationStatus": "pending"
+      "sources": [
+        "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026), páginas 2-10"
+      ],
+      "verificationStatus": "partial"
     },
     {
       "id": "singapore",
       "round": 18,
       "name": "Marina Bay Street Circuit",
       "location": "Singapur",
-      "country": null,
+      "country": "Singapur",
       "coordinates": null,
       "configuration": null,
-      "length_km": null,
+      "length_km": 4.927,
       "race_laps": null,
       "race_distance_km": null,
       "direction": null,
@@ -755,18 +810,21 @@
         "first_f1_race_year": null
       },
       "notes": [],
-      "sources": [],
-      "verificationStatus": "pending"
+      "sources": [
+        "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026), páginas 2-10"
+      ],
+      "verificationStatus": "partial"
     },
     {
       "id": "united-states",
       "round": 19,
       "name": "Circuit of The Americas",
       "location": "Austin",
-      "country": null,
+      "country": "Estados Unidos",
       "coordinates": null,
       "configuration": null,
-      "length_km": null,
+      "length_km": 5.513,
       "race_laps": null,
       "race_distance_km": null,
       "direction": null,
@@ -797,18 +855,21 @@
         "first_f1_race_year": null
       },
       "notes": [],
-      "sources": [],
-      "verificationStatus": "pending"
+      "sources": [
+        "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026), páginas 2-10"
+      ],
+      "verificationStatus": "partial"
     },
     {
       "id": "mexico",
       "round": 20,
       "name": "Autódromo Hermanos Rodríguez",
       "location": "Ciudad de México",
-      "country": null,
+      "country": "México",
       "coordinates": null,
       "configuration": null,
-      "length_km": null,
+      "length_km": 4.304,
       "race_laps": null,
       "race_distance_km": null,
       "direction": null,
@@ -839,18 +900,21 @@
         "first_f1_race_year": null
       },
       "notes": [],
-      "sources": [],
-      "verificationStatus": "pending"
+      "sources": [
+        "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026), páginas 2-10"
+      ],
+      "verificationStatus": "partial"
     },
     {
       "id": "sao-paulo",
       "round": 21,
       "name": "Autódromo José Carlos Pace",
       "location": "São Paulo",
-      "country": null,
+      "country": "Brasil",
       "coordinates": null,
       "configuration": null,
-      "length_km": null,
+      "length_km": 4.309,
       "race_laps": null,
       "race_distance_km": null,
       "direction": null,
@@ -881,18 +945,21 @@
         "first_f1_race_year": null
       },
       "notes": [],
-      "sources": [],
-      "verificationStatus": "pending"
+      "sources": [
+        "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026), páginas 2-10"
+      ],
+      "verificationStatus": "partial"
     },
     {
       "id": "las-vegas",
       "round": 22,
       "name": "Las Vegas Strip Circuit",
       "location": "Las Vegas",
-      "country": null,
+      "country": "Estados Unidos",
       "coordinates": null,
       "configuration": null,
-      "length_km": null,
+      "length_km": 6.2,
       "race_laps": null,
       "race_distance_km": null,
       "direction": null,
@@ -923,15 +990,18 @@
         "first_f1_race_year": null
       },
       "notes": [],
-      "sources": [],
-      "verificationStatus": "pending"
+      "sources": [
+        "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026), páginas 2-10"
+      ],
+      "verificationStatus": "partial"
     },
     {
       "id": "qatar",
       "round": 23,
       "name": "Lusail International Circuit",
       "location": "Lusail",
-      "country": null,
+      "country": "Catar",
       "coordinates": null,
       "configuration": null,
       "length_km": null,
@@ -964,19 +1034,24 @@
         "opened_year": null,
         "first_f1_race_year": null
       },
-      "notes": [],
-      "sources": [],
-      "verificationStatus": "pending"
+      "notes": [
+        "El PDF aportado indica aproximadamente 5.419 km; otras referencias oficiales publican 5.418 km. Se mantiene length_km en null hasta cerrar la discrepancia."
+      ],
+      "sources": [
+        "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026), páginas 2-10"
+      ],
+      "verificationStatus": "partial"
     },
     {
       "id": "abu-dhabi",
       "round": 24,
       "name": "Yas Marina Circuit",
       "location": "Abu Dabi",
-      "country": null,
+      "country": "Emiratos Árabes Unidos",
       "coordinates": null,
       "configuration": null,
-      "length_km": null,
+      "length_km": 5.281,
       "race_laps": null,
       "race_distance_km": null,
       "direction": null,
@@ -1007,8 +1082,11 @@
         "first_f1_race_year": null
       },
       "notes": [],
-      "sources": [],
-      "verificationStatus": "pending"
+      "sources": [
+        "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026), páginas 2-10"
+      ],
+      "verificationStatus": "partial"
     }
   ]
 }
