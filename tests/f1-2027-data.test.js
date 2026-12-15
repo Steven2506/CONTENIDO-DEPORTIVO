@@ -31,7 +31,7 @@ test("las fichas de circuito cubren las 24 rondas sin inventar datos técnicos",
     assert.equal(circuit.turns.right,null);
     assert.equal(circuit.turns.left,null);
     if(circuit.lap_records.official_race!==null){
-      assert.match(circuit.lap_records.official_race.time,/^\\d:\\d{2}\\.\\d{3}$/);
+      assert.match(circuit.lap_records.official_race.time,/^\d:\d{2}\.\d{3}$/);
       assert.ok(circuit.lap_records.official_race.driver);
       assert.ok(circuit.lap_records.official_race.year>=1950);
     }
