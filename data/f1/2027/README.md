@@ -8,7 +8,7 @@ Esta carpeta es la fuente de datos estructurada de la temporada 2027. Se mantien
 - `calendar.json`: 24 Grandes Premios, fechas oficiales de fin de semana y fines de semana Sprint.
 - `teams.json`: fichas de las 11 escuderías de la parrilla 2027, con datos pendientes identificados y fuentes asociadas.
 - `drivers.json`: fichas de los 22 pilotos de la parrilla 2027, con estadísticas y datos biográficos sujetos a su nivel de verificación.
-- `circuits.json`: ficha técnica prevista para cada trazado. Los datos no confirmados son `null`; no se estiman curvas, récords ni zonas de adelantamiento.
+- `circuits.json`: ficha técnica de los 24 trazados. Se han incorporado países y longitudes contrastadas con la lista FIA de circuitos licenciados (04-11-2026), páginas oficiales de F1 y el documento de referencia aportado. Las discrepancias permanecen en `null`; las fichas siguen en verificación parcial. No se estiman curvas, récords ni zonas de adelantamiento.
 - `standings.json`: clasificación de pilotos y constructores, con espacio para snapshots por ronda.
 - `results.json`: resultados por Gran Premio y sesión.
 
@@ -32,3 +32,12 @@ Esta carpeta es la fuente de datos estructurada de la temporada 2027. Se mantien
 - FIA: https://www.fia.com/news/2027-fia-formula-one-world-championship-calendar-announced
 
 La lista de fechas y los fines de semana Sprint se han estructurado a partir de las fuentes oficiales. Los horarios de sesiones se incorporarán únicamente cuando se validen con la programación oficial completa.
+
+## Verificación inicial de circuitos (15-12-2026)
+
+- Países: 24/24 completados a partir del calendario FIA/F1.
+- Longitudes: 21/24 incorporadas; Jeddah, Red Bull Ring y Lusail permanecen pendientes por diferencias entre referencias.
+- Curvas totales: solo se incorporan los valores con corroboración suficiente; el resto permanece en `null`.
+- Récords de vuelta, zonas DRS/adelantamiento, sectores, coordenadas y elevación siguen pendientes de verificación individual.
+- `verificationStatus: partial` significa que hay datos de la ficha contrastados, pero no que toda la ficha esté completa.
+- La lista FIA de circuitos licenciados se utiliza como referencia técnica; la homologación específica de Istanbul Park para 2027 sigue siendo una condición señalada por la FIA.
