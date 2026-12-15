@@ -2,7 +2,7 @@
   "season": 2027,
   "source": "Formula 1 / FIA",
   "sourceUrl": "https://www.formula1.com/en/racing/2027",
-  "verifiedAt": "2026-12-14",
+  "verifiedAt": "2026-12-15",
   "events": [
     {
       "round": 1,
@@ -10,7 +10,7 @@
       "name": "GP de Baréin",
       "circuit": "Bahrain International Circuit",
       "location": "Sakhir",
-      "country": null,
+      "country": "Bahréin",
       "weekend": {
         "start": "2027-03-12",
         "end": "2027-03-14"
@@ -25,7 +25,7 @@
       "name": "GP de Arabia Saudí",
       "circuit": "Jeddah Corniche Circuit",
       "location": "Yeda",
-      "country": null,
+      "country": "Arabia Saudí",
       "weekend": {
         "start": "2027-03-19",
         "end": "2027-03-21"
@@ -40,7 +40,7 @@
       "name": "GP de Australia",
       "circuit": "Albert Park Grand Prix Circuit",
       "location": "Melbourne",
-      "country": null,
+      "country": "Australia",
       "weekend": {
         "start": "2027-04-02",
         "end": "2027-04-04"
@@ -55,7 +55,7 @@
       "name": "GP de Japón",
       "circuit": "Suzuka International Racing Course",
       "location": "Suzuka",
-      "country": null,
+      "country": "Japón",
       "weekend": {
         "start": "2027-04-09",
         "end": "2027-04-11"
@@ -70,7 +70,7 @@
       "name": "GP de China",
       "circuit": "Shanghai International Circuit",
       "location": "Shanghái",
-      "country": null,
+      "country": "China",
       "weekend": {
         "start": "2027-04-16",
         "end": "2027-04-18"
@@ -85,7 +85,7 @@
       "name": "GP de Miami",
       "circuit": "Miami International Autodrome",
       "location": "Miami Gardens",
-      "country": null,
+      "country": "Estados Unidos",
       "weekend": {
         "start": "2027-04-30",
         "end": "2027-05-02"
@@ -100,7 +100,7 @@
       "name": "GP de Canadá",
       "circuit": "Circuit Gilles-Villeneuve",
       "location": "Montreal",
-      "country": null,
+      "country": "Canadá",
       "weekend": {
         "start": "2027-05-21",
         "end": "2027-05-23"
@@ -115,7 +115,7 @@
       "name": "GP de Mónaco",
       "circuit": "Circuit de Monaco",
       "location": "Montecarlo",
-      "country": null,
+      "country": "Mónaco",
       "weekend": {
         "start": "2027-06-04",
         "end": "2027-06-06"
@@ -130,7 +130,7 @@
       "name": "GP de Portugal",
       "circuit": "Autódromo Internacional do Algarve",
       "location": "Portimão",
-      "country": null,
+      "country": "Portugal",
       "weekend": {
         "start": "2027-06-18",
         "end": "2027-06-20"
@@ -145,7 +145,7 @@
       "name": "GP de Gran Bretaña",
       "circuit": "Silverstone Circuit",
       "location": "Silverstone",
-      "country": null,
+      "country": "Reino Unido",
       "weekend": {
         "start": "2027-07-02",
         "end": "2027-07-04"
@@ -160,7 +160,7 @@
       "name": "GP de Austria",
       "circuit": "Red Bull Ring",
       "location": "Spielberg",
-      "country": null,
+      "country": "Austria",
       "weekend": {
         "start": "2027-07-09",
         "end": "2027-07-11"
@@ -175,7 +175,7 @@
       "name": "GP de Bélgica",
       "circuit": "Circuit de Spa-Francorchamps",
       "location": "Stavelot",
-      "country": null,
+      "country": "Bélgica",
       "weekend": {
         "start": "2027-07-23",
         "end": "2027-07-25"
@@ -190,7 +190,7 @@
       "name": "GP de Hungría",
       "circuit": "Hungaroring",
       "location": "Mogyoród",
-      "country": null,
+      "country": "Hungría",
       "weekend": {
         "start": "2027-07-30",
         "end": "2027-08-01"
@@ -205,7 +205,7 @@
       "name": "GP de Italia",
       "circuit": "Autodromo Nazionale Monza",
       "location": "Monza",
-      "country": null,
+      "country": "Italia",
       "weekend": {
         "start": "2027-09-03",
         "end": "2027-09-05"
@@ -220,7 +220,7 @@
       "name": "GP de España",
       "circuit": "Madring",
       "location": "Madrid",
-      "country": null,
+      "country": "España",
       "weekend": {
         "start": "2027-09-10",
         "end": "2027-09-12"
@@ -235,7 +235,7 @@
       "name": "GP de Azerbaiyán",
       "circuit": "Baku City Circuit",
       "location": "Bakú",
-      "country": null,
+      "country": "Azerbaiyán",
       "weekend": {
         "start": "2027-09-24",
         "end": "2027-09-26"
@@ -250,7 +250,7 @@
       "name": "GP de Türkiye",
       "circuit": "Istanbul Park",
       "location": "Estambul",
-      "country": null,
+      "country": "Türkiye",
       "weekend": {
         "start": "2027-10-01",
         "end": "2027-10-03"
@@ -265,7 +265,7 @@
       "name": "GP de Singapur",
       "circuit": "Marina Bay Street Circuit",
       "location": "Singapur",
-      "country": null,
+      "country": "Singapur",
       "weekend": {
         "start": "2027-10-08",
         "end": "2027-10-10"
@@ -280,7 +280,7 @@
       "name": "GP de Estados Unidos",
       "circuit": "Circuit of The Americas",
       "location": "Austin",
-      "country": null,
+      "country": "Estados Unidos",
       "weekend": {
         "start": "2027-10-22",
         "end": "2027-10-24"
@@ -295,7 +295,7 @@
       "name": "GP de Ciudad de México",
       "circuit": "Autódromo Hermanos Rodríguez",
       "location": "Ciudad de México",
-      "country": null,
+      "country": "México",
       "weekend": {
         "start": "2027-10-29",
         "end": "2027-10-31"
@@ -310,7 +310,7 @@
       "name": "GP de São Paulo",
       "circuit": "Autódromo José Carlos Pace",
       "location": "São Paulo",
-      "country": null,
+      "country": "Brasil",
       "weekend": {
         "start": "2027-11-05",
         "end": "2027-11-07"
@@ -325,7 +325,7 @@
       "name": "GP de Las Vegas",
       "circuit": "Las Vegas Strip Circuit",
       "location": "Las Vegas",
-      "country": null,
+      "country": "Estados Unidos",
       "weekend": {
         "start": "2027-11-18",
         "end": "2027-11-20"
@@ -340,7 +340,7 @@
       "name": "GP de Qatar",
       "circuit": "Lusail International Circuit",
       "location": "Lusail",
-      "country": null,
+      "country": "Catar",
       "weekend": {
         "start": "2027-12-03",
         "end": "2027-12-05"
@@ -355,7 +355,7 @@
       "name": "GP de Abu Dabi",
       "circuit": "Yas Marina Circuit",
       "location": "Abu Dabi",
-      "country": null,
+      "country": "Emiratos Árabes Unidos",
       "weekend": {
         "start": "2027-12-10",
         "end": "2027-12-12"
@@ -364,5 +364,6 @@
       "sessions": [],
       "status": "scheduled"
     }
-  ]
+  ],
+  "countrySource": "FIA 2027 calendar and official Formula 1 2027 calendar"
 }
