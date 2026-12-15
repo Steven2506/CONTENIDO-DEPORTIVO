@@ -31,7 +31,11 @@ test("las fichas de circuito cubren las 24 rondas sin inventar datos técnicos",
     assert.equal(circuit.turns.left,null);
     assert.equal(circuit.lap_records.official_race,null);
     assert.equal(circuit.lap_records.absolute,null);
-    assert.equal(circuit.verificationStatus,"pending");
+    assert.ok(["pending","partial","verified"].includes(circuit.verificationStatus));
+    if(circuit.length_km!==null){
+      assert.ok(circuit.length_km>0);
+      assert.ok(circuit.sources.length>=1);
+    }
   }
 });
 
