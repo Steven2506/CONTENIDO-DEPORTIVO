@@ -8,7 +8,7 @@ Esta carpeta es la fuente de datos estructurada de la temporada 2027. Se mantien
 - `calendar.json`: 24 Grandes Premios, fechas oficiales de fin de semana y fines de semana Sprint.
 - `teams.json`: fichas de las 11 escuderías de la parrilla 2027, con datos pendientes identificados y fuentes asociadas.
 - `drivers.json`: fichas de los 22 pilotos de la parrilla 2027, con estadísticas y datos biográficos sujetos a su nivel de verificación.
-- `circuits.json`: ficha técnica de los 24 trazados. Se han incorporado países y longitudes contrastadas con la lista FIA de circuitos licenciados (04-11-2026), páginas oficiales de F1 y el documento de referencia aportado. Las discrepancias permanecen en `null`; las fichas siguen en verificación parcial. No se estiman curvas, récords ni zonas de adelantamiento.
+- `circuits.json`: ficha técnica de los 24 trazados, con mapas oficiales F1 2027 enlazados, clasificación del tipo de circuito, descripción técnica resumida, estadísticas históricas y fuentes. Los mapas se referencian desde media.formula1.com y no se copian al repositorio; comprobar los términos de uso antes de alojar copias locales. Las cifras no corroboradas siguen en `null`.
 - `standings.json`: clasificación de pilotos y constructores, con espacio para snapshots por ronda.
 - `results.json`: resultados por Gran Premio y sesión.
 
@@ -36,13 +36,15 @@ La lista de fechas y los fines de semana Sprint se han estructurado a partir de 
 ## Verificación inicial de circuitos (15-12-2026)
 
 - Países: 24/24 completados a partir del calendario FIA/F1.
-- Longitudes: 23/24 incorporadas; Jeddah permanece en `null` por discrepancias entre las fichas oficiales de F1 y la lista FIA. Portimão y Türkiye conservan la longitud de referencia técnica disponible, pero requieren validación específica de la configuración de regreso. Red Bull Ring se fija en 4.326 km y Lusail en 5.419 km según la guía oficial de F1.
-- Vueltas y distancias oficiales de carrera: incorporadas en 24/24 fichas, usando los datos oficiales de F1 para el trazado de competición; la longitud de Jeddah sigue en `null` por discrepancias entre referencias.
+- Longitudes: 24/24 incorporadas desde las páginas oficiales de F1 2027. Las fichas oficiales fijan Jeddah en 6.175 km, Portimão en 4.653 km e Istanbul Park en 5.338 km; prevalecen para esta base frente a referencias técnicas o históricas previas.
+- Vueltas y distancias de carrera: disponibles como referencia de la última edición disputada en 24/24 fichas. Las páginas F1 2027 consultadas aún no muestran el número de vueltas ni la distancia de carrera para 2027; cada ficha identifica el año de referencia (`race_statistics_reference_year`).
 - Récords oficiales de vuelta en carrera: incorporados en 23 fichas, incluyendo la referencia temporal del piloto y año; Madring queda sin récord previo por ser un trazado nuevo en F1.
 - Curvas totales: incorporadas en 22/24 fichas; Portimão y Türkiye siguen pendientes de corroboración en una fuente oficial que indique expresamente el número de curvas.
 - Año del primer Gran Premio de F1 en el circuito: disponible en 24/24 fichas, con Madrid fijado en su debut de 2026.
 - Zonas DRS clásicas no se trasladan automáticamente a 2027: el reglamento técnico 2026 introdujo Straight Mode y Overtake Mode en sustitución del DRS. Las zonas y puntos de activación deben documentarse según la información oficial específica de cada evento.
-- Sectores, coordenadas, elevación y configuración/dirección exactas siguen pendientes de verificación individual.
-- Las estadísticas de carrera y récords reflejan la última guía oficial F1 disponible a diciembre de 2026; no son resultados de 2027. Se deben revisar si F1/FIA publica una actualización o cambia la configuración.
+- Mapas oficiales del trazado: 24/24 enlazados desde las páginas de F1 2027. No se han descargado ni re-alojado en el repositorio.
+- Perfil técnico resumido: 24/24 completado mediante paráfrasis de la sección “What’s the circuit like?” de las páginas oficiales de F1 2027.
+- Sectores, coordenadas, elevación absoluta y dirección exacta siguen pendientes de verificación individual.
+- Las estadísticas de vueltas/distancia son referencias históricas, no datos confirmados de la prueba de 2027. Los récords se extraen de las fichas oficiales F1 2027. Revisar cuando F1 publique los datos definitivos de cada fin de semana.
 - `verificationStatus: partial` significa que hay datos de la ficha contrastados, pero no que toda la ficha esté completa.
 - La lista FIA de circuitos licenciados se utiliza como referencia técnica; la homologación específica de Istanbul Park para 2027 sigue siendo una condición señalada por la FIA.
