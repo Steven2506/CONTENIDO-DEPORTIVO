@@ -30,7 +30,11 @@ test("las fichas de circuito cubren las 24 rondas sin inventar datos técnicos",
     assert.equal(circuit.country,event.country);
     assert.equal(circuit.turns.right,null);
     assert.equal(circuit.turns.left,null);
-    assert.equal(circuit.lap_records.official_race,null);
+    if(circuit.lap_records.official_race!==null){
+      assert.match(circuit.lap_records.official_race.time,/^\\d:\\d{2}\\.\\d{3}$/);
+      assert.ok(circuit.lap_records.official_race.driver);
+      assert.ok(circuit.lap_records.official_race.year>=1950);
+    }
     assert.equal(circuit.lap_records.absolute,null);
     assert.ok(["pending","partial","verified"].includes(circuit.verificationStatus));
     if(circuit.length_km!==null){
@@ -38,6 +42,9 @@ test("las fichas de circuito cubren las 24 rondas sin inventar datos técnicos",
       assert.ok(circuit.sources.length>=1);
     }
   }
+  assert.ok(circuits.items.filter(c=>c.race_laps!==null).length>=20);
+  assert.ok(circuits.items.filter(c=>c.race_distance_km!==null).length>=20);
+  assert.ok(circuits.items.filter(c=>c.lap_records.official_race!==null).length>=20);
 });
 
 test("la parrilla conserva los 22 pilotos y las 11 escuderías",()=>{
