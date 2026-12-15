@@ -5,6 +5,7 @@ const path=require("node:path");
 const test=require("node:test");
 const root=path.join(__dirname,"..","data","f1","2027");
 const read=name=>JSON.parse(fs.readFileSync(path.join(root,name),"utf8"));
+
 test("la base F1 2027 contiene 24 rondas y 10 fines de semana Sprint",()=>{
   const season=read("season.json"),calendar=read("calendar.json");
   assert.equal(season.season,2027);
@@ -12,13 +13,19 @@ test("la base F1 2027 contiene 24 rondas y 10 fines de semana Sprint",()=>{
   assert.deepEqual(calendar.events.map(e=>e.round),Array.from({length:24},(_,i)=>i+1));
   assert.equal(calendar.events.filter(e=>e.sprint).length,10);
   assert.equal(new Set(calendar.events.map(e=>e.id)).size,24);
+  for(const event of calendar.events){
+    assert.match(event.weekend.start,/^2027-\d{2}-\d{2}$/);
+    assert.match(event.weekend.end,/^2027-\d{2}-\d{2}$/);
+    assert.ok(event.name && event.circuit && event.location);
+  }
 });
-test("las fichas de circuito incluyen todas las rondas sin inventar datos técnicos",()=>{
+
+test("las fichas de circuito cubren las 24 rondas sin inventar datos técnicos",()=>{
   const calendar=read("calendar.json"),circuits=read("circuits.json");
   assert.equal(circuits.items.length,24);
   for(const event of calendar.events){
     const circuit=circuits.items.find(item=>item.id===event.id);
-    assert(circuit, "Falta ficha de "+event.id);
+    assert.ok(circuit,"Falta ficha de "+event.id);
     assert.equal(circuit.round,event.round);
     assert.equal(circuit.turns.right,null);
     assert.equal(circuit.turns.left,null);
@@ -27,10 +34,32 @@ test("las fichas de circuito incluyen todas las rondas sin inventar datos técni
     assert.equal(circuit.verificationStatus,"pending");
   }
 });
-test("los datos de pilotos, equipos, resultados y clasificación empiezan vacíos",()=>{
-  assert.deepEqual(read("drivers.json").items,[]);
-  assert.deepEqual(read("teams.json").items,[]);
-  assert.deepEqual(read("standings.json").drivers,[]);
-  assert.deepEqual(read("standings.json").constructors,[]);
-  assert.deepEqual(read("results.json").events,[]);
+
+test("la parrilla conserva los 22 pilotos y las 11 escuderías",()=>{
+  const drivers=read("drivers.json"),teams=read("teams.json");
+  assert.equal(drivers.items.length,22);
+  assert.equal(teams.items.length,11);
+  const driverIds=drivers.items.map(d=>d.id);
+  const teamIds=teams.items.map(t=>t.id);
+  assert.equal(new Set(driverIds).size,22);
+  assert.equal(new Set(teamIds).size,11);
+  for(const driver of drivers.items){
+    assert.ok(teamIds.includes(driver.teamId),"Escudería inexistente para "+driver.id);
+  }
+  for(const team of teams.items){
+    assert.equal(team.drivers.length,2,"La escudería debe tener dos pilotos: "+team.id);
+    for(const id of team.drivers){
+      assert.ok(driverIds.includes(id),"Piloto inexistente "+id+" en "+team.id);
+      assert.equal(drivers.items.find(d=>d.id===id).teamId,team.id);
+    }
+  }
+  assert.equal(new Set(teams.items.flatMap(t=>t.drivers)).size,22);
+  assert.ok(!JSON.stringify(teams).includes("polеPositions"),"Se ha detectado una clave con letra cirílica");
+});
+
+test("resultados y clasificaciones admiten comenzar vacíos antes de la temporada",()=>{
+  const standings=read("standings.json"),results=read("results.json");
+  assert.deepEqual(standings.drivers,[]);
+  assert.deepEqual(standings.constructors,[]);
+  assert.deepEqual(results.events,[]);
 });
