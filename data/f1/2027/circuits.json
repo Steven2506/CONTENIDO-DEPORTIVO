@@ -421,8 +421,8 @@
       "coordinates": null,
       "configuration": null,
       "length_km": 4.653,
-      "race_laps": null,
-      "race_distance_km": null,
+      "race_laps": 66,
+      "race_distance_km": 306.826,
       "direction": null,
       "turns": {
         "total": null,
@@ -437,7 +437,12 @@
         "max_m": null
       },
       "lap_records": {
-        "official_race": null,
+        "official_race": {
+          "time": "1:18.750",
+          "driver": "Lewis Hamilton",
+          "year": 2020,
+          "recordType": "F1 race lap record"
+        },
         "absolute": null
       },
       "images": {
@@ -448,12 +453,13 @@
       },
       "history": {
         "opened_year": null,
-        "first_f1_race_year": null
+        "first_f1_race_year": 2020
       },
       "notes": [],
       "sources": [
         "https://www.formula1.com/en/racing/2027/portugal",
-        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)"
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
+        "https://www.formula1.com/en/racing/2021/portugal"
       ],
       "verificationStatus": "partial"
     },
@@ -750,7 +756,7 @@
       },
       "history": {
         "opened_year": null,
-        "first_f1_race_year": null
+        "first_f1_race_year": 2026
       },
       "notes": [],
       "sources": [
@@ -820,8 +826,8 @@
       "coordinates": null,
       "configuration": null,
       "length_km": 5.338,
-      "race_laps": null,
-      "race_distance_km": null,
+      "race_laps": 58,
+      "race_distance_km": 309.396,
       "direction": null,
       "turns": {
         "total": null,
@@ -836,7 +842,12 @@
         "max_m": null
       },
       "lap_records": {
-        "official_race": null,
+        "official_race": {
+          "time": "1:24.770",
+          "driver": "Juan Pablo Montoya",
+          "year": 2005,
+          "recordType": "F1 race lap record"
+        },
         "absolute": null
       },
       "images": {
@@ -847,12 +858,13 @@
       },
       "history": {
         "opened_year": null,
-        "first_f1_race_year": null
+        "first_f1_race_year": 2005
       },
       "notes": [],
       "sources": [
         "https://www.formula1.com/en/racing/2027/turkey",
-        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)"
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
+        "https://www.formula1.com/en/racing/2021/turkey"
       ],
       "verificationStatus": "partial"
     },
