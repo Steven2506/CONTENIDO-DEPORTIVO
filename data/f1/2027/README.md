@@ -36,11 +36,12 @@ La lista de fechas y los fines de semana Sprint se han estructurado a partir de 
 ## Verificación inicial de circuitos (15-12-2026)
 
 - Países: 24/24 completados a partir del calendario FIA/F1.
-- Longitudes: 21/24 incorporadas; Jeddah, Portimão y Türkiye permanecen en `null` por discrepancias entre referencias. Red Bull Ring se fija en 4.326 km y Lusail en 5.419 km según la guía oficial de F1.
-- Vueltas y distancias oficiales de carrera: incorporadas en 21/24 fichas cuando la guía oficial de F1 ofrece el dato; Portugal, Jeddah y Türkiye requieren completar/confirmar el dato específico.
+- Longitudes: 23/24 incorporadas; Jeddah permanece en `null` por discrepancias entre las fichas oficiales de F1 y la lista FIA. Portimão y Türkiye conservan la longitud de referencia técnica disponible, pero requieren validación específica de la configuración de regreso. Red Bull Ring se fija en 4.326 km y Lusail en 5.419 km según la guía oficial de F1.
+- Vueltas y distancias oficiales de carrera: incorporadas en 21/24 fichas cuando la guía oficial de F1 ofrece el dato; Portimão, Jeddah y Türkiye requieren completar/confirmar el dato específico.
 - Récords oficiales de vuelta en carrera: incorporados en 21 fichas, incluyendo la referencia temporal del piloto y año; Madring queda sin récord previo y Portugal/Türkiye pendientes.
 - Curvas totales: incorporadas en 21/24 fichas según guías oficiales F1 o documentación contrastada; Türkiye sigue pendiente.
-- Zonas DRS/adelantamiento, sectores, coordenadas, elevación y configuración/dirección exactas siguen pendientes de verificación individual.
+- Zonas DRS clásicas no se trasladan automáticamente a 2027: el reglamento técnico 2026 introdujo Straight Mode y Overtake Mode en sustitución del DRS. Las zonas y puntos de activación deben documentarse según la información oficial específica de cada evento.
+- Sectores, coordenadas, elevación y configuración/dirección exactas siguen pendientes de verificación individual.
 - Las estadísticas de carrera y récords reflejan la última guía oficial F1 disponible a diciembre de 2026; no son resultados de 2027. Se deben revisar si F1/FIA publica una actualización o cambia la configuración.
 - `verificationStatus: partial` significa que hay datos de la ficha contrastados, pero no que toda la ficha esté completa.
 - La lista FIA de circuitos licenciados se utiliza como referencia técnica; la homologación específica de Istanbul Park para 2027 sigue siendo una condición señalada por la FIA.
