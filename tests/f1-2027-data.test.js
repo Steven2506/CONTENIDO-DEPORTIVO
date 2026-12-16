@@ -60,7 +60,16 @@ test("las fichas de circuito cubren las 24 rondas sin inventar datos técnicos",
   assert.equal(circuits.items.filter(c=>c.history.first_f1_race_year!==null).length,24);
   assert.equal(circuits.items.filter(c=>c.images.track_map!==null).length,24);
   assert.equal(circuits.items.filter(c=>c.technical_profile?.highlights?.length).length,24);
-  assert.equal(circuits.items.filter(c=>c.sectors.length===3).length,5);
+  assert.equal(circuits.items.filter(c=>c.sectors.length===3).length,10);
+  assert.equal(circuits.items.filter(c=>c.coordinates!==null).length,20);
+  for(const circuit of circuits.items){
+    if(circuit.coordinates!==null){
+      assert.ok(Number.isFinite(circuit.coordinates.latitude) && circuit.coordinates.latitude>=-90 && circuit.coordinates.latitude<=90);
+      assert.ok(Number.isFinite(circuit.coordinates.longitude) && circuit.coordinates.longitude>=-180 && circuit.coordinates.longitude<=180);
+      assert.equal(circuit.coordinates.precision,"approximate_circuit_centre");
+      assert.ok(circuit.coordinates.source);
+    }
+  }
 });
 
 test("la parrilla conserva los 22 pilotos y las 11 escuderías",()=>{
