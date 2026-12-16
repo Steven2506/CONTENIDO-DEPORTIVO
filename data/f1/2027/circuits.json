@@ -135,7 +135,13 @@
       "name": "Albert Park Grand Prix Circuit",
       "location": "Melbourne",
       "country": "Australia",
-      "coordinates": null,
+      "coordinates": {
+        "latitude": -37.846,
+        "longitude": 144.97,
+        "precision": "approximate_circuit_centre",
+        "reference_season": 2026,
+        "source": "https://github.com/bacinger/f1-circuits/blob/master/championships/f1-locations-2026.json"
+      },
       "configuration": "Circuito urbano temporal sobre vías del parque",
       "length_km": 5.278,
       "race_laps": 58,
@@ -223,7 +229,13 @@
       "name": "Suzuka International Racing Course",
       "location": "Suzuka",
       "country": "Japón",
-      "coordinates": null,
+      "coordinates": {
+        "latitude": 34.844,
+        "longitude": 136.534,
+        "precision": "approximate_circuit_centre",
+        "reference_season": 2026,
+        "source": "https://github.com/bacinger/f1-circuits/blob/master/championships/f1-locations-2026.json"
+      },
       "configuration": "Circuito permanente",
       "length_km": 5.807,
       "race_laps": 53,
@@ -236,7 +248,32 @@
       },
       "drs_zones": [],
       "overtaking_zones": [],
-      "sectors": [],
+      "sectors": [
+        {
+          "number": 1,
+          "length_km": 2.184,
+          "start_marker": "Línea de meta",
+          "end_marker": "S1 (110m antes de T8)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_japanese_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_battery_containment_area_and_red_zone.pdf"
+        },
+        {
+          "number": 2,
+          "length_km": 2.526,
+          "start_marker": "S1 (110m antes de T8)",
+          "end_marker": "S2 (270m antes de T15)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_japanese_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_battery_containment_area_and_red_zone.pdf"
+        },
+        {
+          "number": 3,
+          "length_km": 1.097,
+          "start_marker": "S2 (270m antes de T15)",
+          "end_marker": "Línea de meta",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_japanese_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_battery_containment_area_and_red_zone.pdf"
+        }
+      ],
       "elevation": {
         "min_m": null,
         "max_m": null
@@ -265,7 +302,8 @@
         "https://www.formula1.com/en/racing/2027/japan",
         "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
         "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-suzuka-circuit.2BbgsRdkeux78UBGbmYiZV",
-        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027tracksuzukadetailed.webp"
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027tracksuzukadetailed.webp",
+        "https://www.fia.com/system/files/decision-document/2026_japanese_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_battery_containment_area_and_red_zone.pdf"
       ],
       "verificationStatus": "partial",
       "technical_profile": {
@@ -285,7 +323,13 @@
       "name": "Shanghai International Circuit",
       "location": "Shanghái",
       "country": "China",
-      "coordinates": null,
+      "coordinates": {
+        "latitude": 31.34,
+        "longitude": 121.221,
+        "precision": "approximate_circuit_centre",
+        "reference_season": 2026,
+        "source": "https://github.com/bacinger/f1-circuits/blob/master/championships/f1-locations-2026.json"
+      },
       "configuration": "Circuito permanente",
       "length_km": 5.451,
       "race_laps": 56,
@@ -374,7 +418,13 @@
       "name": "Miami International Autodrome",
       "location": "Miami Gardens",
       "country": "Estados Unidos",
-      "coordinates": null,
+      "coordinates": {
+        "latitude": 25.958,
+        "longitude": -80.239,
+        "precision": "approximate_circuit_centre",
+        "reference_season": 2026,
+        "source": "https://github.com/bacinger/f1-circuits/blob/master/championships/f1-locations-2026.json"
+      },
       "configuration": "Circuito temporal alrededor del Hard Rock Stadium",
       "length_km": 5.412,
       "race_laps": 57,
@@ -463,7 +513,13 @@
       "name": "Circuit Gilles-Villeneuve",
       "location": "Montreal",
       "country": "Canadá",
-      "coordinates": null,
+      "coordinates": {
+        "latitude": 45.506,
+        "longitude": -73.525,
+        "precision": "approximate_circuit_centre",
+        "reference_season": 2026,
+        "source": "https://github.com/bacinger/f1-circuits/blob/master/championships/f1-locations-2026.json"
+      },
       "configuration": "Circuito semipermanente sobre vías de Île Notre-Dame",
       "length_km": 4.361,
       "race_laps": 70,
@@ -476,7 +532,32 @@
       },
       "drs_zones": [],
       "overtaking_zones": [],
-      "sectors": [],
+      "sectors": [
+        {
+          "number": 1,
+          "length_km": 1.092,
+          "start_marker": "Línea de meta",
+          "end_marker": "S1 (150m antes de T6)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_canadian_grand_prix_-_competition_notes_-_circuit_map_v2.pdf"
+        },
+        {
+          "number": 2,
+          "length_km": 1.396,
+          "start_marker": "S1 (150m antes de T6)",
+          "end_marker": "S2 (190m antes de T10)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_canadian_grand_prix_-_competition_notes_-_circuit_map_v2.pdf"
+        },
+        {
+          "number": 3,
+          "length_km": 1.873,
+          "start_marker": "S2 (190m antes de T10)",
+          "end_marker": "Línea de meta",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_canadian_grand_prix_-_competition_notes_-_circuit_map_v2.pdf"
+        }
+      ],
       "elevation": {
         "min_m": null,
         "max_m": null
@@ -506,7 +587,8 @@
         "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
         "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-circuit-gilles-villeneuve.5RUqO9YE80jmCiuODWNX9g",
         "https://www.formula1.com/en/racing/2027/canada",
-        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackmontrealdetailed.webp"
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackmontrealdetailed.webp",
+        "https://www.fia.com/system/files/decision-document/2026_canadian_grand_prix_-_competition_notes_-_circuit_map_v2.pdf"
       ],
       "verificationStatus": "partial",
       "technical_profile": {
@@ -526,7 +608,13 @@
       "name": "Circuit de Monaco",
       "location": "Montecarlo",
       "country": "Mónaco",
-      "coordinates": null,
+      "coordinates": {
+        "latitude": 43.737,
+        "longitude": 7.429,
+        "precision": "approximate_circuit_centre",
+        "reference_season": 2026,
+        "source": "https://github.com/bacinger/f1-circuits/blob/master/championships/f1-locations-2026.json"
+      },
       "configuration": "Circuito urbano",
       "length_km": 3.337,
       "race_laps": 78,
@@ -650,7 +738,13 @@
       "name": "Silverstone Circuit",
       "location": "Silverstone",
       "country": "Reino Unido",
-      "coordinates": null,
+      "coordinates": {
+        "latitude": 52.072,
+        "longitude": -1.017,
+        "precision": "approximate_circuit_centre",
+        "reference_season": 2026,
+        "source": "https://github.com/bacinger/f1-circuits/blob/master/championships/f1-locations-2026.json"
+      },
       "configuration": "Circuito permanente",
       "length_km": 5.891,
       "race_laps": 52,
@@ -713,7 +807,13 @@
       "name": "Red Bull Ring",
       "location": "Spielberg",
       "country": "Austria",
-      "coordinates": null,
+      "coordinates": {
+        "latitude": 47.223,
+        "longitude": 14.761,
+        "precision": "approximate_circuit_centre",
+        "reference_season": 2026,
+        "source": "https://github.com/bacinger/f1-circuits/blob/master/championships/f1-locations-2026.json"
+      },
       "configuration": "Circuito permanente",
       "length_km": 4.326,
       "race_laps": 71,
@@ -778,7 +878,13 @@
       "name": "Circuit de Spa-Francorchamps",
       "location": "Stavelot",
       "country": "Bélgica",
-      "coordinates": null,
+      "coordinates": {
+        "latitude": 50.436,
+        "longitude": 5.971,
+        "precision": "approximate_circuit_centre",
+        "reference_season": 2026,
+        "source": "https://github.com/bacinger/f1-circuits/blob/master/championships/f1-locations-2026.json"
+      },
       "configuration": "Circuito permanente",
       "length_km": 7.004,
       "race_laps": 44,
@@ -841,7 +947,13 @@
       "name": "Hungaroring",
       "location": "Mogyoród",
       "country": "Hungría",
-      "coordinates": null,
+      "coordinates": {
+        "latitude": 47.583,
+        "longitude": 19.25,
+        "precision": "approximate_circuit_centre",
+        "reference_season": 2026,
+        "source": "https://github.com/bacinger/f1-circuits/blob/master/championships/f1-locations-2026.json"
+      },
       "configuration": "Circuito permanente",
       "length_km": 4.381,
       "race_laps": 70,
@@ -904,7 +1016,13 @@
       "name": "Autodromo Nazionale Monza",
       "location": "Monza",
       "country": "Italia",
-      "coordinates": null,
+      "coordinates": {
+        "latitude": 45.621,
+        "longitude": 9.29,
+        "precision": "approximate_circuit_centre",
+        "reference_season": 2026,
+        "source": "https://github.com/bacinger/f1-circuits/blob/master/championships/f1-locations-2026.json"
+      },
       "configuration": "Circuito permanente",
       "length_km": 5.793,
       "race_laps": 53,
@@ -967,7 +1085,13 @@
       "name": "Madring",
       "location": "Madrid",
       "country": "España",
-      "coordinates": null,
+      "coordinates": {
+        "latitude": 40.471,
+        "longitude": -3.62,
+        "precision": "approximate_circuit_centre",
+        "reference_season": 2026,
+        "source": "https://github.com/bacinger/f1-circuits/blob/master/championships/f1-locations-2026.json"
+      },
       "configuration": "Circuito híbrido: secciones urbanas y trazado permanente",
       "length_km": 5.414,
       "race_laps": 57,
@@ -980,7 +1104,32 @@
       },
       "drs_zones": [],
       "overtaking_zones": [],
-      "sectors": [],
+      "sectors": [
+        {
+          "number": 1,
+          "length_km": 1.839,
+          "start_marker": "Línea de meta",
+          "end_marker": "S1 (85m antes de T7)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_madrid_event_-_circuit_map_-_madrid_2026.pdf"
+        },
+        {
+          "number": 2,
+          "length_km": 2.049,
+          "start_marker": "S1 (85m antes de T7)",
+          "end_marker": "S2 (40m antes de T16)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_madrid_event_-_circuit_map_-_madrid_2026.pdf"
+        },
+        {
+          "number": 3,
+          "length_km": 1.526,
+          "start_marker": "S2 (40m antes de T16)",
+          "end_marker": "Línea de meta",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_madrid_event_-_circuit_map_-_madrid_2026.pdf"
+        }
+      ],
       "elevation": {
         "min_m": null,
         "max_m": null
@@ -1005,7 +1154,8 @@
         "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
         "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-madring.NF7Mh3iag3w9GUPlihwJA",
         "https://www.formula1.com/en/racing/2027/spain",
-        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackmadringdetailed.webp"
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackmadringdetailed.webp",
+        "https://www.fia.com/system/files/decision-document/2026_madrid_event_-_circuit_map_-_madrid_2026.pdf"
       ],
       "verificationStatus": "partial",
       "technical_profile": {
@@ -1025,7 +1175,13 @@
       "name": "Baku City Circuit",
       "location": "Bakú",
       "country": "Azerbaiyán",
-      "coordinates": null,
+      "coordinates": {
+        "latitude": 40.369,
+        "longitude": 49.842,
+        "precision": "approximate_circuit_centre",
+        "reference_season": 2026,
+        "source": "https://github.com/bacinger/f1-circuits/blob/master/championships/f1-locations-2026.json"
+      },
       "configuration": "Circuito urbano",
       "length_km": 6.003,
       "race_laps": 51,
@@ -1150,7 +1306,13 @@
       "name": "Marina Bay Street Circuit",
       "location": "Singapur",
       "country": "Singapur",
-      "coordinates": null,
+      "coordinates": {
+        "latitude": 1.291,
+        "longitude": 103.859,
+        "precision": "approximate_circuit_centre",
+        "reference_season": 2026,
+        "source": "https://github.com/bacinger/f1-circuits/blob/master/championships/f1-locations-2026.json"
+      },
       "configuration": "Circuito urbano",
       "length_km": 4.927,
       "race_laps": 62,
@@ -1213,7 +1375,13 @@
       "name": "Circuit of The Americas",
       "location": "Austin",
       "country": "Estados Unidos",
-      "coordinates": null,
+      "coordinates": {
+        "latitude": 30.135,
+        "longitude": -97.633,
+        "precision": "approximate_circuit_centre",
+        "reference_season": 2026,
+        "source": "https://github.com/bacinger/f1-circuits/blob/master/championships/f1-locations-2026.json"
+      },
       "configuration": "Circuito permanente",
       "length_km": 5.513,
       "race_laps": 56,
@@ -1276,7 +1444,13 @@
       "name": "Autódromo Hermanos Rodríguez",
       "location": "Ciudad de México",
       "country": "México",
-      "coordinates": null,
+      "coordinates": {
+        "latitude": 19.402,
+        "longitude": -99.091,
+        "precision": "approximate_circuit_centre",
+        "reference_season": 2026,
+        "source": "https://github.com/bacinger/f1-circuits/blob/master/championships/f1-locations-2026.json"
+      },
       "configuration": "Circuito permanente",
       "length_km": 4.304,
       "race_laps": 71,
@@ -1339,7 +1513,13 @@
       "name": "Autódromo José Carlos Pace",
       "location": "São Paulo",
       "country": "Brasil",
-      "coordinates": null,
+      "coordinates": {
+        "latitude": -23.702,
+        "longitude": -46.698,
+        "precision": "approximate_circuit_centre",
+        "reference_season": 2026,
+        "source": "https://github.com/bacinger/f1-circuits/blob/master/championships/f1-locations-2026.json"
+      },
       "configuration": "Circuito permanente",
       "length_km": 4.309,
       "race_laps": 71,
@@ -1352,7 +1532,32 @@
       },
       "drs_zones": [],
       "overtaking_zones": [],
-      "sectors": [],
+      "sectors": [
+        {
+          "number": 1,
+          "length_km": 1.236,
+          "start_marker": "Línea de meta",
+          "end_marker": "S1 (170m antes de T4)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_sao_paulo_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
+        },
+        {
+          "number": 2,
+          "length_km": 1.943,
+          "start_marker": "S1 (170m antes de T4)",
+          "end_marker": "S2 (85m antes de T12)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_sao_paulo_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
+        },
+        {
+          "number": 3,
+          "length_km": 1.13,
+          "start_marker": "S2 (85m antes de T12)",
+          "end_marker": "Línea de meta",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_sao_paulo_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
+        }
+      ],
       "elevation": {
         "min_m": null,
         "max_m": null
@@ -1382,7 +1587,8 @@
         "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
         "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-autodromo-jose-carlos-pace.409YTahcP9tBxfYEkjAeoD",
         "https://www.formula1.com/en/racing/2027/brazil",
-        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackinterlagosdetailed.webp"
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackinterlagosdetailed.webp",
+        "https://www.fia.com/system/files/decision-document/2026_sao_paulo_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
       ],
       "verificationStatus": "partial",
       "technical_profile": {
@@ -1402,7 +1608,13 @@
       "name": "Las Vegas Strip Circuit",
       "location": "Las Vegas",
       "country": "Estados Unidos",
-      "coordinates": null,
+      "coordinates": {
+        "latitude": 36.116,
+        "longitude": -115.168,
+        "precision": "approximate_circuit_centre",
+        "reference_season": 2026,
+        "source": "https://github.com/bacinger/f1-circuits/blob/master/championships/f1-locations-2026.json"
+      },
       "configuration": "Circuito urbano",
       "length_km": 6.201,
       "race_laps": 50,
@@ -1415,7 +1627,32 @@
       },
       "drs_zones": [],
       "overtaking_zones": [],
-      "sectors": [],
+      "sectors": [
+        {
+          "number": 1,
+          "length_km": 1.693,
+          "start_marker": "Línea de meta",
+          "end_marker": "S1 (90m después de T5)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_las_vegas_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
+        },
+        {
+          "number": 2,
+          "length_km": 1.735,
+          "start_marker": "S1 (90m después de T5)",
+          "end_marker": "S2 (170m después de T12)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_las_vegas_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
+        },
+        {
+          "number": 3,
+          "length_km": 2.773,
+          "start_marker": "S2 (170m después de T12)",
+          "end_marker": "Línea de meta",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_las_vegas_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
+        }
+      ],
       "elevation": {
         "min_m": null,
         "max_m": null
@@ -1445,7 +1682,8 @@
         "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
         "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-las-vegas-strip-circuit.1W9ULMy0aEkvfsJ9tRzItg",
         "https://www.formula1.com/en/racing/2027/las-vegas",
-        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027tracklasvegasdetailed.webp"
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027tracklasvegasdetailed.webp",
+        "https://www.fia.com/system/files/decision-document/2026_las_vegas_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
       ],
       "verificationStatus": "partial",
       "technical_profile": {
@@ -1465,7 +1703,13 @@
       "name": "Lusail International Circuit",
       "location": "Lusail",
       "country": "Catar",
-      "coordinates": null,
+      "coordinates": {
+        "latitude": 25.49,
+        "longitude": 51.454,
+        "precision": "approximate_circuit_centre",
+        "reference_season": 2026,
+        "source": "https://github.com/bacinger/f1-circuits/blob/master/championships/f1-locations-2026.json"
+      },
       "configuration": "Circuito permanente",
       "length_km": 5.419,
       "race_laps": 57,
@@ -1478,7 +1722,32 @@
       },
       "drs_zones": [],
       "overtaking_zones": [],
-      "sectors": [],
+      "sectors": [
+        {
+          "number": 1,
+          "length_km": 2.073,
+          "start_marker": "Línea de meta",
+          "end_marker": "S1 (80m antes de T6)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_circuit_map_-_lusail_2026.pdf"
+        },
+        {
+          "number": 2,
+          "length_km": 1.594,
+          "start_marker": "S1 (80m antes de T6)",
+          "end_marker": "S2 (80m antes de T12)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_circuit_map_-_lusail_2026.pdf"
+        },
+        {
+          "number": 3,
+          "length_km": 1.752,
+          "start_marker": "S2 (80m antes de T12)",
+          "end_marker": "Línea de meta",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_circuit_map_-_lusail_2026.pdf"
+        }
+      ],
       "elevation": {
         "min_m": null,
         "max_m": null
@@ -1510,7 +1779,8 @@
         "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
         "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-lusail-international-circuit.5QWk6JkgFRrObe3OR2mROI",
         "https://www.formula1.com/en/racing/2027/qatar",
-        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027tracklusaildetailed.webp"
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027tracklusaildetailed.webp",
+        "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_circuit_map_-_lusail_2026.pdf"
       ],
       "verificationStatus": "partial",
       "technical_profile": {
@@ -1530,7 +1800,13 @@
       "name": "Yas Marina Circuit",
       "location": "Abu Dabi",
       "country": "Emiratos Árabes Unidos",
-      "coordinates": null,
+      "coordinates": {
+        "latitude": 24.471,
+        "longitude": 54.601,
+        "precision": "approximate_circuit_centre",
+        "reference_season": 2026,
+        "source": "https://github.com/bacinger/f1-circuits/blob/master/championships/f1-locations-2026.json"
+      },
       "configuration": "Circuito permanente",
       "length_km": 5.281,
       "race_laps": 58,
