@@ -1,0 +1,1893 @@
+{
+  "season": 2027,
+  "sourcePolicy": "Circuit facts must be checked against FIA, circuit/promoter or Formula 1 sources. Unknown values stay null.",
+  "items": [
+    {
+      "id": "bahrain",
+      "round": 1,
+      "name": "Bahrain International Circuit",
+      "location": "Sakhir",
+      "country": "Bahréin",
+      "coordinates": null,
+      "configuration": "Circuito permanente",
+      "length_km": 5.412,
+      "race_laps": 57,
+      "race_distance_km": 308.238,
+      "direction": null,
+      "turns": {
+        "total": 15,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": {
+          "time": "1:31.447",
+          "driver": "Pedro de la Rosa",
+          "year": 2005,
+          "recordType": "F1 race lap record"
+        },
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027tracksakhirdetailed.webp",
+        "track_map_source": "https://www.formula1.com/en/racing/2027/bahrain",
+        "alt": "Plano oficial del trazado de Bahrain International Circuit publicado por Formula 1 para 2027."
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": 2004
+      },
+      "notes": [],
+      "sources": [
+        "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
+        "https://www.formula1.com/en/racing/2027/bahrain",
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027tracksakhirdetailed.webp"
+      ],
+      "verificationStatus": "partial",
+      "technical_profile": {
+        "reference_season": 2027,
+        "highlights": [
+          "El trazado combina frenadas fuertes y oportunidades de adelantamiento en un entorno desértico con carreras nocturnas.",
+          "La curva 10 es una horquilla a izquierdas en bajada y con peralte negativo; la curva 12 es uno de los puntos rápidos más destacados."
+        ],
+        "source": "https://www.formula1.com/en/racing/2027/bahrain"
+      },
+      "race_statistics_basis": "Referencia de la última edición de F1 disponible para el trazado; las vueltas y la distancia de 2027 no aparecen todavía en la ficha oficial de F1.",
+      "race_statistics_reference_year": 2026
+    },
+    {
+      "id": "saudi-arabia",
+      "round": 2,
+      "name": "Jeddah Corniche Circuit",
+      "location": "Yeda",
+      "country": "Arabia Saudí",
+      "coordinates": null,
+      "configuration": "Circuito urbano temporal con secciones permanentes",
+      "length_km": 6.175,
+      "race_laps": 50,
+      "race_distance_km": 308.45,
+      "direction": null,
+      "turns": {
+        "total": 27,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": {
+          "time": "1:30.734",
+          "driver": "Lewis Hamilton",
+          "year": 2021,
+          "recordType": "F1 race lap record"
+        },
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackjeddahdetailed.webp",
+        "track_map_source": "https://www.formula1.com/en/racing/2027/saudi-arabia",
+        "alt": "Plano oficial del trazado de Jeddah Corniche Circuit publicado por Formula 1 para 2027."
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": 2021
+      },
+      "notes": [
+        "La ficha oficial de Formula 1 para 2027 fija la longitud en 6.175 km; se adopta ese valor frente a referencias históricas con pequeñas diferencias."
+      ],
+      "sources": [
+        "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
+        "https://www.formula1.com/en/racing/2027/saudi-arabia",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
+        "https://www.formula1.com/en/racing/2021/saudi-arabia",
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackjeddahdetailed.webp"
+      ],
+      "verificationStatus": "partial",
+      "technical_profile": {
+        "reference_season": 2027,
+        "highlights": [
+          "Trazado urbano muy rápido junto al litoral de Yeda, con velocidades medias cercanas a 250 km/h según F1.",
+          "Sus 27 curvas rápidas y enlazadas lo convierten en el circuito urbano con más curvas del calendario y en uno de los más veloces."
+        ],
+        "source": "https://www.formula1.com/en/racing/2027/saudi-arabia"
+      },
+      "race_statistics_basis": "Referencia de la última edición de F1 disponible para el trazado; las vueltas y la distancia de 2027 no aparecen todavía en la ficha oficial de F1.",
+      "race_statistics_reference_year": 2026
+    },
+    {
+      "id": "australia",
+      "round": 3,
+      "name": "Albert Park Grand Prix Circuit",
+      "location": "Melbourne",
+      "country": "Australia",
+      "coordinates": {
+        "latitude": -37.846,
+        "longitude": 144.97,
+        "precision": "approximate_circuit_centre",
+        "reference_season": 2026,
+        "source": "https://github.com/bacinger/f1-circuits/blob/master/championships/f1-locations-2026.json"
+      },
+      "configuration": "Circuito urbano temporal sobre vías del parque",
+      "length_km": 5.278,
+      "race_laps": 58,
+      "race_distance_km": 306.124,
+      "direction": null,
+      "turns": {
+        "total": 14,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [
+        {
+          "number": 1,
+          "length_km": 1.753,
+          "start_marker": "Línea de meta",
+          "end_marker": "S1",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_melbourne_event_-_circuit_map_-_melbourne_2026_0.pdf"
+        },
+        {
+          "number": 2,
+          "length_km": 1.413,
+          "start_marker": "S1",
+          "end_marker": "S2",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_melbourne_event_-_circuit_map_-_melbourne_2026_0.pdf"
+        },
+        {
+          "number": 3,
+          "length_km": 2.112,
+          "start_marker": "S2",
+          "end_marker": "Línea de meta",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_melbourne_event_-_circuit_map_-_melbourne_2026_0.pdf"
+        }
+      ],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": {
+          "time": "1:19.813",
+          "driver": "Charles Leclerc",
+          "year": 2024,
+          "recordType": "F1 race lap record"
+        },
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackmelbournedetailed.webp",
+        "track_map_source": "https://www.formula1.com/en/racing/2027/australia",
+        "alt": "Plano oficial del trazado de Albert Park Grand Prix Circuit publicado por Formula 1 para 2027."
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": 1996
+      },
+      "notes": [],
+      "sources": [
+        "https://www.formula1.com/en/racing/2027/australia",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
+        "https://www.formula1.com/en/latest/article/circuit-guide-2026-australian-grand-prix-albert-park.19zPlhKhMbTaVNFIPKAAMa",
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackmelbournedetailed.webp",
+        "https://www.fia.com/system/files/decision-document/2026_melbourne_event_-_circuit_map_-_melbourne_2026_0.pdf"
+      ],
+      "verificationStatus": "partial",
+      "technical_profile": {
+        "reference_season": 2027,
+        "highlights": [
+          "Utiliza carreteras del entorno de Albert Park, por lo que la pista suele estar resbaladiza al inicio del fin de semana y gana agarre con el paso de las sesiones.",
+          "Es un trazado relativamente rápido y bacheado que exige un tren delantero preciso y un chasis bien equilibrado."
+        ],
+        "source": "https://www.formula1.com/en/racing/2027/australia"
+      },
+      "race_statistics_basis": "Referencia de la última edición de F1 disponible para el trazado; las vueltas y la distancia de 2027 no aparecen todavía en la ficha oficial de F1.",
+      "race_statistics_reference_year": 2026
+    },
+    {
+      "id": "japan",
+      "round": 4,
+      "name": "Suzuka International Racing Course",
+      "location": "Suzuka",
+      "country": "Japón",
+      "coordinates": {
+        "latitude": 34.844,
+        "longitude": 136.534,
+        "precision": "approximate_circuit_centre",
+        "reference_season": 2026,
+        "source": "https://github.com/bacinger/f1-circuits/blob/master/championships/f1-locations-2026.json"
+      },
+      "configuration": "Circuito permanente",
+      "length_km": 5.807,
+      "race_laps": 53,
+      "race_distance_km": 307.471,
+      "direction": null,
+      "turns": {
+        "total": 18,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [
+        {
+          "number": 1,
+          "length_km": 2.184,
+          "start_marker": "Línea de meta",
+          "end_marker": "S1 (110m antes de T8)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_japanese_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_battery_containment_area_and_red_zone.pdf"
+        },
+        {
+          "number": 2,
+          "length_km": 2.526,
+          "start_marker": "S1 (110m antes de T8)",
+          "end_marker": "S2 (270m antes de T15)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_japanese_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_battery_containment_area_and_red_zone.pdf"
+        },
+        {
+          "number": 3,
+          "length_km": 1.097,
+          "start_marker": "S2 (270m antes de T15)",
+          "end_marker": "Línea de meta",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_japanese_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_battery_containment_area_and_red_zone.pdf"
+        }
+      ],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": {
+          "time": "1:30.965",
+          "driver": "Kimi Antonelli",
+          "year": 2025,
+          "recordType": "F1 race lap record"
+        },
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027tracksuzukadetailed.webp",
+        "track_map_source": "https://www.formula1.com/en/racing/2027/japan",
+        "alt": "Plano oficial del trazado de Suzuka International Racing Course publicado por Formula 1 para 2027."
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": 1987
+      },
+      "notes": [],
+      "sources": [
+        "https://www.formula1.com/en/racing/2027/japan",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
+        "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-suzuka-circuit.2BbgsRdkeux78UBGbmYiZV",
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027tracksuzukadetailed.webp",
+        "https://www.fia.com/system/files/decision-document/2026_japanese_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_battery_containment_area_and_red_zone.pdf"
+      ],
+      "verificationStatus": "partial",
+      "technical_profile": {
+        "reference_season": 2027,
+        "highlights": [
+          "Suzuka destaca por su trazado en forma de ocho y por sus curvas enlazadas de alta velocidad.",
+          "Las eses iniciales, las dos Degner y la curva 130R son referencias técnicas que exigen precisión y compromiso."
+        ],
+        "source": "https://www.formula1.com/en/racing/2027/japan"
+      },
+      "race_statistics_basis": "Referencia de la última edición de F1 disponible para el trazado; las vueltas y la distancia de 2027 no aparecen todavía en la ficha oficial de F1.",
+      "race_statistics_reference_year": 2026
+    },
+    {
+      "id": "china",
+      "round": 5,
+      "name": "Shanghai International Circuit",
+      "location": "Shanghái",
+      "country": "China",
+      "coordinates": {
+        "latitude": 31.34,
+        "longitude": 121.221,
+        "precision": "approximate_circuit_centre",
+        "reference_season": 2026,
+        "source": "https://github.com/bacinger/f1-circuits/blob/master/championships/f1-locations-2026.json"
+      },
+      "configuration": "Circuito permanente",
+      "length_km": 5.451,
+      "race_laps": 56,
+      "race_distance_km": 305.066,
+      "direction": null,
+      "turns": {
+        "total": 16,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [
+        {
+          "number": 1,
+          "length_km": 1.43,
+          "start_marker": "Línea de meta",
+          "end_marker": "S1 (150 m antes de T6)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_chinese_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_battery_containment_area_and_red_zone.pdf"
+        },
+        {
+          "number": 2,
+          "length_km": 1.569,
+          "start_marker": "S1 (150 m antes de T6)",
+          "end_marker": "S2 (145 m antes de T11)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_chinese_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_battery_containment_area_and_red_zone.pdf"
+        },
+        {
+          "number": 3,
+          "length_km": 2.452,
+          "start_marker": "S2 (145 m antes de T11)",
+          "end_marker": "Línea de meta",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_chinese_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_battery_containment_area_and_red_zone.pdf"
+        }
+      ],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": {
+          "time": "1:32.238",
+          "driver": "Michael Schumacher",
+          "year": 2004,
+          "recordType": "F1 race lap record"
+        },
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackshanghaidetailed.webp",
+        "track_map_source": "https://www.formula1.com/en/racing/2027/china",
+        "alt": "Plano oficial del trazado de Shanghai International Circuit publicado por Formula 1 para 2027."
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": 2004
+      },
+      "notes": [],
+      "sources": [
+        "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
+        "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-shanghai-international.1b0f0ghbsPMRsHJoHTt6eB",
+        "https://www.formula1.com/en/racing/2027/china",
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackshanghaidetailed.webp",
+        "https://www.fia.com/system/files/decision-document/2026_chinese_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_battery_containment_area_and_red_zone.pdf"
+      ],
+      "verificationStatus": "partial",
+      "technical_profile": {
+        "reference_season": 2027,
+        "highlights": [
+          "El trazado visto desde el aire recuerda al carácter chino shang.",
+          "La vuelta comienza con las curvas 1 y 2, que se cierran progresivamente; las curvas 7 y 8 generan grandes fuerzas laterales y la recta entre 13 y 14 supera el kilómetro."
+        ],
+        "source": "https://www.formula1.com/en/racing/2027/china"
+      },
+      "race_statistics_basis": "Referencia de la última edición de F1 disponible para el trazado; las vueltas y la distancia de 2027 no aparecen todavía en la ficha oficial de F1.",
+      "race_statistics_reference_year": 2026
+    },
+    {
+      "id": "miami",
+      "round": 6,
+      "name": "Miami International Autodrome",
+      "location": "Miami Gardens",
+      "country": "Estados Unidos",
+      "coordinates": {
+        "latitude": 25.958,
+        "longitude": -80.239,
+        "precision": "approximate_circuit_centre",
+        "reference_season": 2026,
+        "source": "https://github.com/bacinger/f1-circuits/blob/master/championships/f1-locations-2026.json"
+      },
+      "configuration": "Circuito temporal alrededor del Hard Rock Stadium",
+      "length_km": 5.412,
+      "race_laps": 57,
+      "race_distance_km": 308.326,
+      "direction": null,
+      "turns": {
+        "total": 19,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [
+        {
+          "number": 1,
+          "length_km": 1.866,
+          "start_marker": "Línea de meta",
+          "end_marker": "S1 (110 m después de T8)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_miami_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
+        },
+        {
+          "number": 2,
+          "length_km": 1.73,
+          "start_marker": "S1 (110 m después de T8)",
+          "end_marker": "S2 (70 m después de T16)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_miami_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
+        },
+        {
+          "number": 3,
+          "length_km": 1.816,
+          "start_marker": "S2 (70 m después de T16)",
+          "end_marker": "Línea de meta",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_miami_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
+        }
+      ],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": {
+          "time": "1:29.708",
+          "driver": "Max Verstappen",
+          "year": 2023,
+          "recordType": "F1 race lap record"
+        },
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackmiamidetailed.webp",
+        "track_map_source": "https://www.formula1.com/en/racing/2027/miami",
+        "alt": "Plano oficial del trazado de Miami International Autodrome publicado por Formula 1 para 2027."
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": 2022
+      },
+      "notes": [],
+      "sources": [
+        "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
+        "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-miami-international-autodrome.zMEQ1nU4xZKuvc9EsGXDr",
+        "https://www.formula1.com/en/racing/2027/miami",
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackmiamidetailed.webp",
+        "https://www.fia.com/system/files/decision-document/2026_miami_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
+      ],
+      "verificationStatus": "partial",
+      "technical_profile": {
+        "reference_season": 2027,
+        "highlights": [
+          "Diseñado para ofrecer sensaciones de circuito urbano aunque se construye dentro del complejo del estadio.",
+          "Combina tres rectas largas con una chicane en subida y bajada entre las curvas 14 y 15; hay cambios de elevación entre las curvas 13 y 16."
+        ],
+        "source": "https://www.formula1.com/en/racing/2027/miami"
+      },
+      "race_statistics_basis": "Referencia de la última edición de F1 disponible para el trazado; las vueltas y la distancia de 2027 no aparecen todavía en la ficha oficial de F1.",
+      "race_statistics_reference_year": 2026
+    },
+    {
+      "id": "canada",
+      "round": 7,
+      "name": "Circuit Gilles-Villeneuve",
+      "location": "Montreal",
+      "country": "Canadá",
+      "coordinates": {
+        "latitude": 45.506,
+        "longitude": -73.525,
+        "precision": "approximate_circuit_centre",
+        "reference_season": 2026,
+        "source": "https://github.com/bacinger/f1-circuits/blob/master/championships/f1-locations-2026.json"
+      },
+      "configuration": "Circuito semipermanente sobre vías de Île Notre-Dame",
+      "length_km": 4.361,
+      "race_laps": 70,
+      "race_distance_km": 305.27,
+      "direction": null,
+      "turns": {
+        "total": 14,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [
+        {
+          "number": 1,
+          "length_km": 1.092,
+          "start_marker": "Línea de meta",
+          "end_marker": "S1 (150m antes de T6)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_canadian_grand_prix_-_competition_notes_-_circuit_map_v2.pdf"
+        },
+        {
+          "number": 2,
+          "length_km": 1.396,
+          "start_marker": "S1 (150m antes de T6)",
+          "end_marker": "S2 (190m antes de T10)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_canadian_grand_prix_-_competition_notes_-_circuit_map_v2.pdf"
+        },
+        {
+          "number": 3,
+          "length_km": 1.873,
+          "start_marker": "S2 (190m antes de T10)",
+          "end_marker": "Línea de meta",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_canadian_grand_prix_-_competition_notes_-_circuit_map_v2.pdf"
+        }
+      ],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": {
+          "time": "1:13.078",
+          "driver": "Valtteri Bottas",
+          "year": 2019,
+          "recordType": "F1 race lap record"
+        },
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackmontrealdetailed.webp",
+        "track_map_source": "https://www.formula1.com/en/racing/2027/canada",
+        "alt": "Plano oficial del trazado de Circuit Gilles-Villeneuve publicado por Formula 1 para 2027."
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": 1978
+      },
+      "notes": [],
+      "sources": [
+        "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
+        "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-circuit-gilles-villeneuve.5RUqO9YE80jmCiuODWNX9g",
+        "https://www.formula1.com/en/racing/2027/canada",
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackmontrealdetailed.webp",
+        "https://www.fia.com/system/files/decision-document/2026_canadian_grand_prix_-_competition_notes_-_circuit_map_v2.pdf"
+      ],
+      "verificationStatus": "partial",
+      "technical_profile": {
+        "reference_season": 2027,
+        "highlights": [
+          "Trazado rápido de baja carga aerodinámica, con secuencias de aceleración y frenada y varias chicanes exigentes.",
+          "La horquilla y el Muro de los Campeones son dos de sus referencias más conocidas."
+        ],
+        "source": "https://www.formula1.com/en/racing/2027/canada"
+      },
+      "race_statistics_basis": "Referencia de la última edición de F1 disponible para el trazado; las vueltas y la distancia de 2027 no aparecen todavía en la ficha oficial de F1.",
+      "race_statistics_reference_year": 2026
+    },
+    {
+      "id": "monaco",
+      "round": 8,
+      "name": "Circuit de Monaco",
+      "location": "Montecarlo",
+      "country": "Mónaco",
+      "coordinates": {
+        "latitude": 43.737,
+        "longitude": 7.429,
+        "precision": "approximate_circuit_centre",
+        "reference_season": 2026,
+        "source": "https://github.com/bacinger/f1-circuits/blob/master/championships/f1-locations-2026.json"
+      },
+      "configuration": "Circuito urbano",
+      "length_km": 3.337,
+      "race_laps": 78,
+      "race_distance_km": 260.286,
+      "direction": null,
+      "turns": {
+        "total": 19,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": {
+          "time": "1:12.909",
+          "driver": "Lewis Hamilton",
+          "year": 2021,
+          "recordType": "F1 race lap record"
+        },
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackmontecarlodetailed.webp",
+        "track_map_source": "https://www.formula1.com/en/racing/2027/monaco",
+        "alt": "Plano oficial del trazado de Circuit de Monaco publicado por Formula 1 para 2027."
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": 1950
+      },
+      "notes": [],
+      "sources": [
+        "https://www.formula1.com/en/racing/2027/monaco",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
+        "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-circuit-de-monaco.vFsmfGHr6RWyLFtxi58wi",
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackmontecarlodetailed.webp"
+      ],
+      "verificationStatus": "partial",
+      "technical_profile": {
+        "reference_season": 2027,
+        "highlights": [
+          "Calles muy estrechas y precisión milimétrica: el margen de error es mínimo.",
+          "El trazado urbano dificulta los adelantamientos y premia la colocación del coche y la clasificación."
+        ],
+        "source": "https://www.formula1.com/en/racing/2027/monaco"
+      },
+      "race_statistics_basis": "Referencia de la última edición de F1 disponible para el trazado; las vueltas y la distancia de 2027 no aparecen todavía en la ficha oficial de F1.",
+      "race_statistics_reference_year": 2026
+    },
+    {
+      "id": "portugal",
+      "round": 9,
+      "name": "Autódromo Internacional do Algarve",
+      "location": "Portimão",
+      "country": "Portugal",
+      "coordinates": null,
+      "configuration": "Circuito permanente",
+      "length_km": 4.653,
+      "race_laps": 66,
+      "race_distance_km": 306.826,
+      "direction": null,
+      "turns": {
+        "total": null,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": {
+          "time": "1:18.750",
+          "driver": "Lewis Hamilton",
+          "year": 2020,
+          "recordType": "F1 race lap record"
+        },
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackalgarveinternationalcircuitdetailed.webp",
+        "track_map_source": "https://www.formula1.com/en/racing/2027/portugal",
+        "alt": "Plano oficial del trazado de Autódromo Internacional do Algarve publicado por Formula 1 para 2027."
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": 2020
+      },
+      "notes": [],
+      "sources": [
+        "https://www.formula1.com/en/racing/2027/portugal",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
+        "https://www.formula1.com/en/racing/2021/portugal",
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackalgarveinternationalcircuitdetailed.webp"
+      ],
+      "verificationStatus": "partial",
+      "technical_profile": {
+        "reference_season": 2027,
+        "highlights": [
+          "Portimão es un trazado moderno con importantes cambios de elevación, subidas y bajadas pronunciadas.",
+          "La vuelta culmina con una bajada hacia la última curva a derechas antes de regresar a la recta de meta; la curva 1 es un punto de adelantamiento."
+        ],
+        "source": "https://www.formula1.com/en/racing/2027/portugal"
+      },
+      "race_statistics_basis": "Referencia de la última edición de F1 disponible para el trazado; las vueltas y la distancia de 2027 no aparecen todavía en la ficha oficial de F1.",
+      "race_statistics_reference_year": 2021
+    },
+    {
+      "id": "great-britain",
+      "round": 10,
+      "name": "Silverstone Circuit",
+      "location": "Silverstone",
+      "country": "Reino Unido",
+      "coordinates": {
+        "latitude": 52.072,
+        "longitude": -1.017,
+        "precision": "approximate_circuit_centre",
+        "reference_season": 2026,
+        "source": "https://github.com/bacinger/f1-circuits/blob/master/championships/f1-locations-2026.json"
+      },
+      "configuration": "Circuito permanente",
+      "length_km": 5.891,
+      "race_laps": 52,
+      "race_distance_km": 306.198,
+      "direction": null,
+      "turns": {
+        "total": 18,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": {
+          "time": "1:27.097",
+          "driver": "Max Verstappen",
+          "year": 2020,
+          "recordType": "F1 race lap record"
+        },
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027tracksilverstonedetailed.webp",
+        "track_map_source": "https://www.formula1.com/en/racing/2027/great-britain",
+        "alt": "Plano oficial del trazado de Silverstone Circuit publicado por Formula 1 para 2027."
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": 1950
+      },
+      "notes": [],
+      "sources": [
+        "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
+        "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-silverstone-2026.5Sl0O8g393enBWVIkjRzOr",
+        "https://www.formula1.com/en/racing/2027/great-britain",
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027tracksilverstonedetailed.webp"
+      ],
+      "verificationStatus": "partial",
+      "technical_profile": {
+        "reference_season": 2027,
+        "highlights": [
+          "Silverstone mantiene un carácter de alta velocidad pese a sus numerosos cambios de configuración a lo largo de los años.",
+          "Maggotts, Becketts y Abbey forman parte de sus secuencias más exigentes."
+        ],
+        "source": "https://www.formula1.com/en/racing/2027/great-britain"
+      },
+      "race_statistics_basis": "Referencia de la última edición de F1 disponible para el trazado; las vueltas y la distancia de 2027 no aparecen todavía en la ficha oficial de F1.",
+      "race_statistics_reference_year": 2026
+    },
+    {
+      "id": "austria",
+      "round": 11,
+      "name": "Red Bull Ring",
+      "location": "Spielberg",
+      "country": "Austria",
+      "coordinates": {
+        "latitude": 47.223,
+        "longitude": 14.761,
+        "precision": "approximate_circuit_centre",
+        "reference_season": 2026,
+        "source": "https://github.com/bacinger/f1-circuits/blob/master/championships/f1-locations-2026.json"
+      },
+      "configuration": "Circuito permanente",
+      "length_km": 4.326,
+      "race_laps": 71,
+      "race_distance_km": 307.018,
+      "direction": null,
+      "turns": {
+        "total": 10,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": {
+          "time": "1:07.924",
+          "driver": "Oscar Piastri",
+          "year": 2025,
+          "recordType": "F1 race lap record"
+        },
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackspielbergdetailed.webp",
+        "track_map_source": "https://www.formula1.com/en/racing/2027/austria",
+        "alt": "Plano oficial del trazado de Red Bull Ring publicado por Formula 1 para 2027."
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": 1970
+      },
+      "notes": [
+        "El PDF aportado indica aproximadamente 4.318 km; la guía oficial de F1 para el Gran Premio de 2026 fija la configuración de F1 en 4.326 km, valor adoptado para esta ficha."
+      ],
+      "sources": [
+        "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
+        "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-red-bull-ring.76j6twpa7Be26Prj6fO90F",
+        "https://www.formula1.com/en/racing/2027/austria",
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackspielbergdetailed.webp"
+      ],
+      "verificationStatus": "partial",
+      "technical_profile": {
+        "reference_season": 2027,
+        "highlights": [
+          "La primera mitad de la vuelta favorece la potencia, con tres rectas separadas por dos curvas a derechas en subida.",
+          "La segunda mitad desciende hacia una secuencia de curvas rápidas, incluida la curva Rindt."
+        ],
+        "source": "https://www.formula1.com/en/racing/2027/austria"
+      },
+      "race_statistics_basis": "Referencia de la última edición de F1 disponible para el trazado; las vueltas y la distancia de 2027 no aparecen todavía en la ficha oficial de F1.",
+      "race_statistics_reference_year": 2026
+    },
+    {
+      "id": "belgium",
+      "round": 12,
+      "name": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "country": "Bélgica",
+      "coordinates": {
+        "latitude": 50.436,
+        "longitude": 5.971,
+        "precision": "approximate_circuit_centre",
+        "reference_season": 2026,
+        "source": "https://github.com/bacinger/f1-circuits/blob/master/championships/f1-locations-2026.json"
+      },
+      "configuration": "Circuito permanente",
+      "length_km": 7.004,
+      "race_laps": 44,
+      "race_distance_km": 308.052,
+      "direction": null,
+      "turns": {
+        "total": 19,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": {
+          "time": "1:44.701",
+          "driver": "Sergio Perez",
+          "year": 2024,
+          "recordType": "F1 race lap record"
+        },
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackspafrancorchampsdetailed.webp",
+        "track_map_source": "https://www.formula1.com/en/racing/2027/belgium",
+        "alt": "Plano oficial del trazado de Circuit de Spa-Francorchamps publicado por Formula 1 para 2027."
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": 1950
+      },
+      "notes": [],
+      "sources": [
+        "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
+        "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-circuit-de-spa-francorchamps.pC5N3J3W9LEj8REFvU6FX",
+        "https://www.formula1.com/en/racing/2027/belgium",
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackspafrancorchampsdetailed.webp"
+      ],
+      "verificationStatus": "partial",
+      "technical_profile": {
+        "reference_season": 2027,
+        "highlights": [
+          "Spa-Francorchamps combina rectas largas y curvas rápidas en un entorno de bosque y colinas.",
+          "El clima de las Ardenas puede variar entre sectores, provocando diferencias de agarre dentro de una misma vuelta."
+        ],
+        "source": "https://www.formula1.com/en/racing/2027/belgium"
+      },
+      "race_statistics_basis": "Referencia de la última edición de F1 disponible para el trazado; las vueltas y la distancia de 2027 no aparecen todavía en la ficha oficial de F1.",
+      "race_statistics_reference_year": 2026
+    },
+    {
+      "id": "hungary",
+      "round": 13,
+      "name": "Hungaroring",
+      "location": "Mogyoród",
+      "country": "Hungría",
+      "coordinates": {
+        "latitude": 47.583,
+        "longitude": 19.25,
+        "precision": "approximate_circuit_centre",
+        "reference_season": 2026,
+        "source": "https://github.com/bacinger/f1-circuits/blob/master/championships/f1-locations-2026.json"
+      },
+      "configuration": "Circuito permanente",
+      "length_km": 4.381,
+      "race_laps": 70,
+      "race_distance_km": 306.63,
+      "direction": null,
+      "turns": {
+        "total": 14,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": {
+          "time": "1:16.627",
+          "driver": "Lewis Hamilton",
+          "year": 2020,
+          "recordType": "F1 race lap record"
+        },
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackhungaroringdetailed.webp",
+        "track_map_source": "https://www.formula1.com/en/racing/2027/hungary",
+        "alt": "Plano oficial del trazado de Hungaroring publicado por Formula 1 para 2027."
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": 1986
+      },
+      "notes": [],
+      "sources": [
+        "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
+        "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-hungaroring.4ddtLbzLWLRjli7Y793jqh",
+        "https://www.formula1.com/en/racing/2027/hungary",
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackhungaroringdetailed.webp"
+      ],
+      "verificationStatus": "partial",
+      "technical_profile": {
+        "reference_season": 2027,
+        "highlights": [
+          "La escasez de rectas hace que el Hungaroring se compare con un circuito de karting.",
+          "Las secuencias de curvas enlazadas y la necesidad de mantener el ritmo favorecen un chasis equilibrado y alta carga aerodinámica."
+        ],
+        "source": "https://www.formula1.com/en/racing/2027/hungary"
+      },
+      "race_statistics_basis": "Referencia de la última edición de F1 disponible para el trazado; las vueltas y la distancia de 2027 no aparecen todavía en la ficha oficial de F1.",
+      "race_statistics_reference_year": 2026
+    },
+    {
+      "id": "italy",
+      "round": 14,
+      "name": "Autodromo Nazionale Monza",
+      "location": "Monza",
+      "country": "Italia",
+      "coordinates": {
+        "latitude": 45.621,
+        "longitude": 9.29,
+        "precision": "approximate_circuit_centre",
+        "reference_season": 2026,
+        "source": "https://github.com/bacinger/f1-circuits/blob/master/championships/f1-locations-2026.json"
+      },
+      "configuration": "Circuito permanente",
+      "length_km": 5.793,
+      "race_laps": 53,
+      "race_distance_km": 306.72,
+      "direction": null,
+      "turns": {
+        "total": 11,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": {
+          "time": "1:20.901",
+          "driver": "Lando Norris",
+          "year": 2025,
+          "recordType": "F1 race lap record"
+        },
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackmonzadetailed.webp",
+        "track_map_source": "https://www.formula1.com/en/racing/2027/italy",
+        "alt": "Plano oficial del trazado de Autodromo Nazionale Monza publicado por Formula 1 para 2027."
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": 1950
+      },
+      "notes": [],
+      "sources": [
+        "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
+        "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-autodromo-nazionale-monza.51PKqBRlxNs0fzLWQzsnd0",
+        "https://www.formula1.com/en/racing/2027/italy",
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackmonzadetailed.webp"
+      ],
+      "verificationStatus": "partial",
+      "technical_profile": {
+        "reference_season": 2027,
+        "highlights": [
+          "Monza es un trazado de altísima velocidad, con una recta principal de aproximadamente 1,1 km y largos periodos a fondo.",
+          "Las frenadas fuertes hacia las chicanes del parque histórico son puntos clave para los adelantamientos."
+        ],
+        "source": "https://www.formula1.com/en/racing/2027/italy"
+      },
+      "race_statistics_basis": "Referencia de la última edición de F1 disponible para el trazado; las vueltas y la distancia de 2027 no aparecen todavía en la ficha oficial de F1.",
+      "race_statistics_reference_year": 2026
+    },
+    {
+      "id": "spain",
+      "round": 15,
+      "name": "Madring",
+      "location": "Madrid",
+      "country": "España",
+      "coordinates": {
+        "latitude": 40.471,
+        "longitude": -3.62,
+        "precision": "approximate_circuit_centre",
+        "reference_season": 2026,
+        "source": "https://github.com/bacinger/f1-circuits/blob/master/championships/f1-locations-2026.json"
+      },
+      "configuration": "Circuito híbrido: secciones urbanas y trazado permanente",
+      "length_km": 5.414,
+      "race_laps": 57,
+      "race_distance_km": 308.399,
+      "direction": null,
+      "turns": {
+        "total": 22,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [
+        {
+          "number": 1,
+          "length_km": 1.839,
+          "start_marker": "Línea de meta",
+          "end_marker": "S1 (85m antes de T7)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_madrid_event_-_circuit_map_-_madrid_2026.pdf"
+        },
+        {
+          "number": 2,
+          "length_km": 2.049,
+          "start_marker": "S1 (85m antes de T7)",
+          "end_marker": "S2 (40m antes de T16)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_madrid_event_-_circuit_map_-_madrid_2026.pdf"
+        },
+        {
+          "number": 3,
+          "length_km": 1.526,
+          "start_marker": "S2 (40m antes de T16)",
+          "end_marker": "Línea de meta",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_madrid_event_-_circuit_map_-_madrid_2026.pdf"
+        }
+      ],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": null,
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackmadringdetailed.webp",
+        "track_map_source": "https://www.formula1.com/en/racing/2027/spain",
+        "alt": "Plano oficial del trazado de Madring publicado por Formula 1 para 2027."
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": 2026
+      },
+      "notes": [],
+      "sources": [
+        "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
+        "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-madring.NF7Mh3iag3w9GUPlihwJA",
+        "https://www.formula1.com/en/racing/2027/spain",
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackmadringdetailed.webp",
+        "https://www.fia.com/system/files/decision-document/2026_madrid_event_-_circuit_map_-_madrid_2026.pdf"
+      ],
+      "verificationStatus": "partial",
+      "technical_profile": {
+        "reference_season": 2027,
+        "highlights": [
+          "Madring combina vías públicas y terrenos privados en un trazado híbrido al noreste de Madrid.",
+          "La curva peraltada La Monumental (curva 12) mide unos 500–550 m y presenta un peralte del 24%; F1 destaca también cambios de elevación y velocidades de hasta 340 km/h."
+        ],
+        "source": "https://www.formula1.com/en/racing/2027/spain"
+      },
+      "race_statistics_basis": "Referencia de la última edición de F1 disponible para el trazado; las vueltas y la distancia de 2027 no aparecen todavía en la ficha oficial de F1.",
+      "race_statistics_reference_year": 2026
+    },
+    {
+      "id": "azerbaijan",
+      "round": 16,
+      "name": "Baku City Circuit",
+      "location": "Bakú",
+      "country": "Azerbaiyán",
+      "coordinates": {
+        "latitude": 40.369,
+        "longitude": 49.842,
+        "precision": "approximate_circuit_centre",
+        "reference_season": 2026,
+        "source": "https://github.com/bacinger/f1-circuits/blob/master/championships/f1-locations-2026.json"
+      },
+      "configuration": "Circuito urbano",
+      "length_km": 6.003,
+      "race_laps": 51,
+      "race_distance_km": 306.049,
+      "direction": null,
+      "turns": {
+        "total": 20,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": {
+          "time": "1:43.009",
+          "driver": "Charles Leclerc",
+          "year": 2019,
+          "recordType": "F1 race lap record"
+        },
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackbakudetailed.webp",
+        "track_map_source": "https://www.formula1.com/en/racing/2027/azerbaijan",
+        "alt": "Plano oficial del trazado de Baku City Circuit publicado por Formula 1 para 2027."
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": 2016
+      },
+      "notes": [],
+      "sources": [
+        "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
+        "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-baku-city-circuit.320UGBNQu2ALdgAtax1gRn",
+        "https://www.formula1.com/en/racing/2027/azerbaijan",
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackbakudetailed.webp"
+      ],
+      "verificationStatus": "partial",
+      "technical_profile": {
+        "reference_season": 2027,
+        "highlights": [
+          "Baku combina una recta principal muy larga junto al litoral con un sector antiguo estrecho y revirado.",
+          "El paso por la ciudad vieja y sus murallas contrasta con las zonas anchas y rápidas del circuito."
+        ],
+        "source": "https://www.formula1.com/en/racing/2027/azerbaijan"
+      },
+      "race_statistics_basis": "Referencia de la última edición de F1 disponible para el trazado; las vueltas y la distancia de 2027 no aparecen todavía en la ficha oficial de F1.",
+      "race_statistics_reference_year": 2026
+    },
+    {
+      "id": "turkiye",
+      "round": 17,
+      "name": "Istanbul Park",
+      "location": "Estambul",
+      "country": "Türkiye",
+      "coordinates": null,
+      "configuration": "Circuito permanente",
+      "length_km": 5.338,
+      "race_laps": 58,
+      "race_distance_km": 309.396,
+      "direction": null,
+      "turns": {
+        "total": null,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": {
+          "time": "1:24.770",
+          "driver": "Juan Pablo Montoya",
+          "year": 2005,
+          "recordType": "F1 race lap record"
+        },
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackistanbuldetailed.webp",
+        "track_map_source": "https://www.formula1.com/en/racing/2027/turkey",
+        "alt": "Plano oficial del trazado de Istanbul Park publicado por Formula 1 para 2027."
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": 2005
+      },
+      "notes": [],
+      "sources": [
+        "https://www.formula1.com/en/racing/2027/turkey",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
+        "https://www.formula1.com/en/racing/2021/turkey",
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackistanbuldetailed.webp"
+      ],
+      "verificationStatus": "partial",
+      "technical_profile": {
+        "reference_season": 2027,
+        "highlights": [
+          "Istanbul Park es conocido por sus cambios de elevación y curvas de alta exigencia.",
+          "La curva 8 es su referencia más característica: una curva larga, rápida, descendente, bacheada y de varios ápices."
+        ],
+        "source": "https://www.formula1.com/en/racing/2027/turkey"
+      },
+      "race_statistics_basis": "Referencia de la última edición de F1 disponible para el trazado; las vueltas y la distancia de 2027 no aparecen todavía en la ficha oficial de F1.",
+      "race_statistics_reference_year": 2021
+    },
+    {
+      "id": "singapore",
+      "round": 18,
+      "name": "Marina Bay Street Circuit",
+      "location": "Singapur",
+      "country": "Singapur",
+      "coordinates": {
+        "latitude": 1.291,
+        "longitude": 103.859,
+        "precision": "approximate_circuit_centre",
+        "reference_season": 2026,
+        "source": "https://github.com/bacinger/f1-circuits/blob/master/championships/f1-locations-2026.json"
+      },
+      "configuration": "Circuito urbano",
+      "length_km": 4.927,
+      "race_laps": 62,
+      "race_distance_km": 305.337,
+      "direction": null,
+      "turns": {
+        "total": 19,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": {
+          "time": "1:33.808",
+          "driver": "Lewis Hamilton",
+          "year": 2025,
+          "recordType": "F1 race lap record"
+        },
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027tracksingaporedetailed.webp",
+        "track_map_source": "https://www.formula1.com/en/racing/2027/singapore",
+        "alt": "Plano oficial del trazado de Marina Bay Street Circuit publicado por Formula 1 para 2027."
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": 2008
+      },
+      "notes": [],
+      "sources": [
+        "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
+        "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-marina-bay-street-circuit.3d9yfiqIKoQhcMnRLESWbz",
+        "https://www.formula1.com/en/racing/2027/singapore",
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027tracksingaporedetailed.webp"
+      ],
+      "verificationStatus": "partial",
+      "technical_profile": {
+        "reference_season": 2027,
+        "highlights": [
+          "Marina Bay es uno de los trazados más exigentes físicamente, por su superficie urbana bacheada y la humedad.",
+          "La configuración actual redujo de 23 a 19 curvas en 2023, manteniendo una vuelta rápida y físicamente intensa."
+        ],
+        "source": "https://www.formula1.com/en/racing/2027/singapore"
+      },
+      "race_statistics_basis": "Referencia de la última edición de F1 disponible para el trazado; las vueltas y la distancia de 2027 no aparecen todavía en la ficha oficial de F1.",
+      "race_statistics_reference_year": 2026
+    },
+    {
+      "id": "united-states",
+      "round": 19,
+      "name": "Circuit of The Americas",
+      "location": "Austin",
+      "country": "Estados Unidos",
+      "coordinates": {
+        "latitude": 30.135,
+        "longitude": -97.633,
+        "precision": "approximate_circuit_centre",
+        "reference_season": 2026,
+        "source": "https://github.com/bacinger/f1-circuits/blob/master/championships/f1-locations-2026.json"
+      },
+      "configuration": "Circuito permanente",
+      "length_km": 5.513,
+      "race_laps": 56,
+      "race_distance_km": 308.432,
+      "direction": null,
+      "turns": {
+        "total": 20,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": {
+          "time": "1:36.169",
+          "driver": "Charles Leclerc",
+          "year": 2019,
+          "recordType": "F1 race lap record"
+        },
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackaustindetailed.webp",
+        "track_map_source": "https://www.formula1.com/en/racing/2027/united-states",
+        "alt": "Plano oficial del trazado de Circuit of The Americas publicado por Formula 1 para 2027."
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": 2012
+      },
+      "notes": [],
+      "sources": [
+        "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
+        "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-circuit-of-the-americas.3OjhBbugiQRmN4FnlpBtBc",
+        "https://www.formula1.com/en/racing/2027/united-states",
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackaustindetailed.webp"
+      ],
+      "verificationStatus": "partial",
+      "technical_profile": {
+        "reference_season": 2027,
+        "highlights": [
+          "COTA combina secuencias inspiradas en curvas famosas de otros circuitos, como las eses de alta velocidad entre las curvas 3 y 6.",
+          "La subida hacia la amplia curva 1 es una de sus señas de identidad y un punto destacado para los adelantamientos."
+        ],
+        "source": "https://www.formula1.com/en/racing/2027/united-states"
+      },
+      "race_statistics_basis": "Referencia de la última edición de F1 disponible para el trazado; las vueltas y la distancia de 2027 no aparecen todavía en la ficha oficial de F1.",
+      "race_statistics_reference_year": 2026
+    },
+    {
+      "id": "mexico",
+      "round": 20,
+      "name": "Autódromo Hermanos Rodríguez",
+      "location": "Ciudad de México",
+      "country": "México",
+      "coordinates": {
+        "latitude": 19.402,
+        "longitude": -99.091,
+        "precision": "approximate_circuit_centre",
+        "reference_season": 2026,
+        "source": "https://github.com/bacinger/f1-circuits/blob/master/championships/f1-locations-2026.json"
+      },
+      "configuration": "Circuito permanente",
+      "length_km": 4.304,
+      "race_laps": 71,
+      "race_distance_km": 305.354,
+      "direction": null,
+      "turns": {
+        "total": 17,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": {
+          "time": "1:17.774",
+          "driver": "Valtteri Bottas",
+          "year": 2021,
+          "recordType": "F1 race lap record"
+        },
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackmexicocitydetailed.webp",
+        "track_map_source": "https://www.formula1.com/en/racing/2027/mexico",
+        "alt": "Plano oficial del trazado de Autódromo Hermanos Rodríguez publicado por Formula 1 para 2027."
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": 1963
+      },
+      "notes": [],
+      "sources": [
+        "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
+        "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-autodromo-hermanos-rodriguez.4D4Jzu2UDBia3HHmFa50zv",
+        "https://www.formula1.com/en/racing/2027/mexico",
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackmexicocitydetailed.webp"
+      ],
+      "verificationStatus": "partial",
+      "technical_profile": {
+        "reference_season": 2027,
+        "highlights": [
+          "El Autódromo se encuentra a más de 2.000 m sobre el nivel del mar, lo que condiciona la densidad del aire y el comportamiento aerodinámico.",
+          "La antigua Peraltada quedó dividida por el paso por el estadio de béisbol, uno de los sectores más singulares del calendario."
+        ],
+        "source": "https://www.formula1.com/en/racing/2027/mexico"
+      },
+      "race_statistics_basis": "Referencia de la última edición de F1 disponible para el trazado; las vueltas y la distancia de 2027 no aparecen todavía en la ficha oficial de F1.",
+      "race_statistics_reference_year": 2026
+    },
+    {
+      "id": "sao-paulo",
+      "round": 21,
+      "name": "Autódromo José Carlos Pace",
+      "location": "São Paulo",
+      "country": "Brasil",
+      "coordinates": {
+        "latitude": -23.702,
+        "longitude": -46.698,
+        "precision": "approximate_circuit_centre",
+        "reference_season": 2026,
+        "source": "https://github.com/bacinger/f1-circuits/blob/master/championships/f1-locations-2026.json"
+      },
+      "configuration": "Circuito permanente",
+      "length_km": 4.309,
+      "race_laps": 71,
+      "race_distance_km": 305.879,
+      "direction": null,
+      "turns": {
+        "total": 15,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [
+        {
+          "number": 1,
+          "length_km": 1.236,
+          "start_marker": "Línea de meta",
+          "end_marker": "S1 (170m antes de T4)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_sao_paulo_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
+        },
+        {
+          "number": 2,
+          "length_km": 1.943,
+          "start_marker": "S1 (170m antes de T4)",
+          "end_marker": "S2 (85m antes de T12)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_sao_paulo_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
+        },
+        {
+          "number": 3,
+          "length_km": 1.13,
+          "start_marker": "S2 (85m antes de T12)",
+          "end_marker": "Línea de meta",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_sao_paulo_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
+        }
+      ],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": {
+          "time": "1:10.540",
+          "driver": "Valtteri Bottas",
+          "year": 2018,
+          "recordType": "F1 race lap record"
+        },
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackinterlagosdetailed.webp",
+        "track_map_source": "https://www.formula1.com/en/racing/2027/brazil",
+        "alt": "Plano oficial del trazado de Autódromo José Carlos Pace publicado por Formula 1 para 2027."
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": 1973
+      },
+      "notes": [],
+      "sources": [
+        "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
+        "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-autodromo-jose-carlos-pace.409YTahcP9tBxfYEkjAeoD",
+        "https://www.formula1.com/en/racing/2027/brazil",
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackinterlagosdetailed.webp",
+        "https://www.fia.com/system/files/decision-document/2026_sao_paulo_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
+      ],
+      "verificationStatus": "partial",
+      "technical_profile": {
+        "reference_season": 2027,
+        "highlights": [
+          "Interlagos combina curvas peraltadas, cambios de inclinación y una sección interior sinuosa.",
+          "La vuelta pasa por la Senna S, desciende hacia la curva 4 y vuelve a subir hasta la curva final peraltada."
+        ],
+        "source": "https://www.formula1.com/en/racing/2027/brazil"
+      },
+      "race_statistics_basis": "Referencia de la última edición de F1 disponible para el trazado; las vueltas y la distancia de 2027 no aparecen todavía en la ficha oficial de F1.",
+      "race_statistics_reference_year": 2026
+    },
+    {
+      "id": "las-vegas",
+      "round": 22,
+      "name": "Las Vegas Strip Circuit",
+      "location": "Las Vegas",
+      "country": "Estados Unidos",
+      "coordinates": {
+        "latitude": 36.116,
+        "longitude": -115.168,
+        "precision": "approximate_circuit_centre",
+        "reference_season": 2026,
+        "source": "https://github.com/bacinger/f1-circuits/blob/master/championships/f1-locations-2026.json"
+      },
+      "configuration": "Circuito urbano",
+      "length_km": 6.201,
+      "race_laps": 50,
+      "race_distance_km": 309.958,
+      "direction": null,
+      "turns": {
+        "total": 17,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [
+        {
+          "number": 1,
+          "length_km": 1.693,
+          "start_marker": "Línea de meta",
+          "end_marker": "S1 (90m después de T5)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_las_vegas_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
+        },
+        {
+          "number": 2,
+          "length_km": 1.735,
+          "start_marker": "S1 (90m después de T5)",
+          "end_marker": "S2 (170m después de T12)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_las_vegas_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
+        },
+        {
+          "number": 3,
+          "length_km": 2.773,
+          "start_marker": "S2 (170m después de T12)",
+          "end_marker": "Línea de meta",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_las_vegas_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
+        }
+      ],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": {
+          "time": "1:33.365",
+          "driver": "Max Verstappen",
+          "year": 2025,
+          "recordType": "F1 race lap record"
+        },
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027tracklasvegasdetailed.webp",
+        "track_map_source": "https://www.formula1.com/en/racing/2027/las-vegas",
+        "alt": "Plano oficial del trazado de Las Vegas Strip Circuit publicado por Formula 1 para 2027."
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": 2023
+      },
+      "notes": [],
+      "sources": [
+        "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
+        "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-las-vegas-strip-circuit.1W9ULMy0aEkvfsJ9tRzItg",
+        "https://www.formula1.com/en/racing/2027/las-vegas",
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027tracklasvegasdetailed.webp",
+        "https://www.fia.com/system/files/decision-document/2026_las_vegas_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
+      ],
+      "verificationStatus": "partial",
+      "technical_profile": {
+        "reference_season": 2027,
+        "highlights": [
+          "El trazado urbano recorre el corazón de Las Vegas y pasa junto a Caesars Palace, Bellagio y The Venetian.",
+          "Con 6,2 km y 17 curvas, ofrece velocidades medias comparables a Monza y varias oportunidades de adelantamiento."
+        ],
+        "source": "https://www.formula1.com/en/racing/2027/las-vegas"
+      },
+      "race_statistics_basis": "Referencia de la última edición de F1 disponible para el trazado; las vueltas y la distancia de 2027 no aparecen todavía en la ficha oficial de F1.",
+      "race_statistics_reference_year": 2026
+    },
+    {
+      "id": "qatar",
+      "round": 23,
+      "name": "Lusail International Circuit",
+      "location": "Lusail",
+      "country": "Catar",
+      "coordinates": {
+        "latitude": 25.49,
+        "longitude": 51.454,
+        "precision": "approximate_circuit_centre",
+        "reference_season": 2026,
+        "source": "https://github.com/bacinger/f1-circuits/blob/master/championships/f1-locations-2026.json"
+      },
+      "configuration": "Circuito permanente",
+      "length_km": 5.419,
+      "race_laps": 57,
+      "race_distance_km": 308.611,
+      "direction": null,
+      "turns": {
+        "total": 16,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [
+        {
+          "number": 1,
+          "length_km": 2.073,
+          "start_marker": "Línea de meta",
+          "end_marker": "S1 (80m antes de T6)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_circuit_map_-_lusail_2026.pdf"
+        },
+        {
+          "number": 2,
+          "length_km": 1.594,
+          "start_marker": "S1 (80m antes de T6)",
+          "end_marker": "S2 (80m antes de T12)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_circuit_map_-_lusail_2026.pdf"
+        },
+        {
+          "number": 3,
+          "length_km": 1.752,
+          "start_marker": "S2 (80m antes de T12)",
+          "end_marker": "Línea de meta",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_circuit_map_-_lusail_2026.pdf"
+        }
+      ],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": {
+          "time": "1:22.384",
+          "driver": "Lando Norris",
+          "year": 2024,
+          "recordType": "F1 race lap record"
+        },
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027tracklusaildetailed.webp",
+        "track_map_source": "https://www.formula1.com/en/racing/2027/qatar",
+        "alt": "Plano oficial del trazado de Lusail International Circuit publicado por Formula 1 para 2027."
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": 2021
+      },
+      "notes": [
+        "La guía oficial de F1 para el Gran Premio de 2026 fija la longitud en 5.419 km. Algunas referencias técnicas publican 5.418 km; se adopta el valor publicado por F1 para la configuración de competición."
+      ],
+      "sources": [
+        "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
+        "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-lusail-international-circuit.5QWk6JkgFRrObe3OR2mROI",
+        "https://www.formula1.com/en/racing/2027/qatar",
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027tracklusaildetailed.webp",
+        "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_circuit_map_-_lusail_2026.pdf"
+      ],
+      "verificationStatus": "partial",
+      "technical_profile": {
+        "reference_season": 2027,
+        "highlights": [
+          "Lusail fue concebido principalmente para motociclismo y presenta un trazado fluido con predominio de curvas medias y rápidas.",
+          "La recta principal supera el kilómetro y permite ataques en la frenada de la curva 1."
+        ],
+        "source": "https://www.formula1.com/en/racing/2027/qatar"
+      },
+      "race_statistics_basis": "Referencia de la última edición de F1 disponible para el trazado; las vueltas y la distancia de 2027 no aparecen todavía en la ficha oficial de F1.",
+      "race_statistics_reference_year": 2026
+    },
+    {
+      "id": "abu-dhabi",
+      "round": 24,
+      "name": "Yas Marina Circuit",
+      "location": "Abu Dabi",
+      "country": "Emiratos Árabes Unidos",
+      "coordinates": {
+        "latitude": 24.471,
+        "longitude": 54.601,
+        "precision": "approximate_circuit_centre",
+        "reference_season": 2026,
+        "source": "https://github.com/bacinger/f1-circuits/blob/master/championships/f1-locations-2026.json"
+      },
+      "configuration": "Circuito permanente",
+      "length_km": 5.281,
+      "race_laps": 58,
+      "race_distance_km": 306.188,
+      "direction": null,
+      "turns": {
+        "total": 16,
+        "right": null,
+        "left": null
+      },
+      "drs_zones": [],
+      "overtaking_zones": [],
+      "sectors": [
+        {
+          "number": 1,
+          "length_km": 1.203,
+          "start_marker": "Línea de meta",
+          "end_marker": "S1 (205 m antes de T5)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
+        },
+        {
+          "number": 2,
+          "length_km": 2.349,
+          "start_marker": "S1 (205 m antes de T5)",
+          "end_marker": "S2 (100 m antes de T9)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
+        },
+        {
+          "number": 3,
+          "length_km": 1.729,
+          "start_marker": "S2 (100 m antes de T9)",
+          "end_marker": "Línea de meta",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
+        }
+      ],
+      "elevation": {
+        "min_m": null,
+        "max_m": null
+      },
+      "lap_records": {
+        "official_race": {
+          "time": "1:25.637",
+          "driver": "Kevin Magnussen",
+          "year": 2024,
+          "recordType": "F1 race lap record"
+        },
+        "absolute": null
+      },
+      "images": {
+        "hero": null,
+        "track_map": "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackyasmarinadetailed.webp",
+        "track_map_source": "https://www.formula1.com/en/racing/2027/united-arab-emirates",
+        "alt": "Plano oficial del trazado de Yas Marina Circuit publicado por Formula 1 para 2027."
+      },
+      "history": {
+        "opened_year": null,
+        "first_f1_race_year": 2009
+      },
+      "notes": [],
+      "sources": [
+        "https://www.fia.com/sites/default/files/circuits_fia20261104.pdf",
+        "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
+        "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-yas-marina-circuit.1aaIXECMvzP6cSYaC79vaf",
+        "https://www.formula1.com/en/racing/2027/united-arab-emirates",
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackyasmarinadetailed.webp",
+        "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
+      ],
+      "verificationStatus": "partial",
+      "technical_profile": {
+        "reference_season": 2027,
+        "highlights": [
+          "Yas Marina está dominado por una recta de unos 1,2 km entre las curvas 5 y 6, con frenadas fuertes en sus extremos.",
+          "La secuencia de curvas 10, 11 y 12 exige frenar con una carga lateral elevada; el trazado fue modificado antes de 2021 y acortado."
+        ],
+        "source": "https://www.formula1.com/en/racing/2027/united-arab-emirates"
+      },
+      "race_statistics_basis": "Referencia de la última edición de F1 disponible para el trazado; las vueltas y la distancia de 2027 no aparecen todavía en la ficha oficial de F1.",
+      "race_statistics_reference_year": 2026
+    }
+  ]
+}
