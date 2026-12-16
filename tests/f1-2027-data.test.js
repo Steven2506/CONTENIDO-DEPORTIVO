@@ -41,6 +41,13 @@ test("las fichas de circuito cubren las 24 rondas sin inventar datos técnicos",
     assert.ok(circuit.technical_profile.highlights.length>=1);
     assert.ok(circuit.technical_profile.source);
     assert.ok(circuit.race_statistics_reference_year>=2020);
+    if(circuit.sectors.length){
+      assert.equal(circuit.sectors.length,3);
+      assert.deepEqual(circuit.sectors.map(s=>s.number),[1,2,3]);
+      assert.ok(circuit.sectors.every(s=>s.length_km>0 && s.reference_season>=2020 && s.source));
+      const sectorTotal=circuit.sectors.reduce((sum,s)=>sum+s.length_km,0);
+      assert.ok(Math.abs(sectorTotal-circuit.length_km)<0.02,"La suma de sectores debe aproximarse a la longitud FIA: "+circuit.id);
+    }
     if(circuit.length_km!==null){
       assert.ok(circuit.length_km>0);
       assert.ok(circuit.sources.length>=1);
@@ -53,6 +60,7 @@ test("las fichas de circuito cubren las 24 rondas sin inventar datos técnicos",
   assert.equal(circuits.items.filter(c=>c.history.first_f1_race_year!==null).length,24);
   assert.equal(circuits.items.filter(c=>c.images.track_map!==null).length,24);
   assert.equal(circuits.items.filter(c=>c.technical_profile?.highlights?.length).length,24);
+  assert.equal(circuits.items.filter(c=>c.sectors.length===3).length,5);
 });
 
 test("la parrilla conserva los 22 pilotos y las 11 escuderías",()=>{
