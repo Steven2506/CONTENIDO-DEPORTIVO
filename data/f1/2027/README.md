@@ -44,7 +44,7 @@ La lista de fechas y los fines de semana Sprint se han estructurado a partir de 
 - Zonas DRS clásicas no se trasladan automáticamente a 2027: el reglamento técnico 2026 introdujo Straight Mode y Overtake Mode en sustitución del DRS. Las zonas y puntos de activación deben documentarse según la información oficial específica de cada evento.
 - Mapas oficiales del trazado: 24/24 enlazados desde las páginas de F1 2027. No se han descargado ni re-alojado en el repositorio.
 - Perfil técnico resumido: 24/24 completado mediante paráfrasis de la sección “What’s the circuit like?” de las páginas oficiales de F1 2027.
-- Sectores, coordenadas, elevación absoluta y dirección exacta siguen pendientes de verificación individual.
+- Sectores: incorporados con longitudes y referencias de los puntos S1/S2 en 5/24 circuitos a partir de mapas FIA 2026 (Melbourne, Shanghái, Miami, Monza y Yas Marina). Se guardan con `reference_season: 2026`; no se extrapolan automáticamente a 2027. Los 19 restantes siguen pendientes de un mapa FIA/evento equivalente. Coordenadas geográficas, elevación absoluta y dirección exacta siguen pendientes: los mapas FIA consultados no publican pares de latitud/longitud.
 - Las estadísticas de vueltas/distancia son referencias históricas, no datos confirmados de la prueba de 2027. Los récords se extraen de las fichas oficiales F1 2027. Revisar cuando F1 publique los datos definitivos de cada fin de semana.
 - `verificationStatus: partial` significa que hay datos de la ficha contrastados, pero no que toda la ficha esté completa.
 - La lista FIA de circuitos licenciados se utiliza como referencia técnica; la homologación específica de Istanbul Park para 2027 sigue siendo una condición señalada por la FIA.
