@@ -148,7 +148,32 @@
       },
       "drs_zones": [],
       "overtaking_zones": [],
-      "sectors": [],
+      "sectors": [
+        {
+          "number": 1,
+          "length_km": 1.753,
+          "start_marker": "Línea de meta",
+          "end_marker": "S1",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_melbourne_event_-_circuit_map_-_melbourne_2026_0.pdf"
+        },
+        {
+          "number": 2,
+          "length_km": 1.413,
+          "start_marker": "S1",
+          "end_marker": "S2",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_melbourne_event_-_circuit_map_-_melbourne_2026_0.pdf"
+        },
+        {
+          "number": 3,
+          "length_km": 2.112,
+          "start_marker": "S2",
+          "end_marker": "Línea de meta",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_melbourne_event_-_circuit_map_-_melbourne_2026_0.pdf"
+        }
+      ],
       "elevation": {
         "min_m": null,
         "max_m": null
@@ -177,7 +202,8 @@
         "https://www.formula1.com/en/racing/2027/australia",
         "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
         "https://www.formula1.com/en/latest/article/circuit-guide-2026-australian-grand-prix-albert-park.19zPlhKhMbTaVNFIPKAAMa",
-        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackmelbournedetailed.webp"
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackmelbournedetailed.webp",
+        "https://www.fia.com/system/files/decision-document/2026_melbourne_event_-_circuit_map_-_melbourne_2026_0.pdf"
       ],
       "verificationStatus": "partial",
       "technical_profile": {
@@ -272,7 +298,32 @@
       },
       "drs_zones": [],
       "overtaking_zones": [],
-      "sectors": [],
+      "sectors": [
+        {
+          "number": 1,
+          "length_km": 1.43,
+          "start_marker": "Línea de meta",
+          "end_marker": "S1 (150 m antes de T6)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_chinese_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_battery_containment_area_and_red_zone.pdf"
+        },
+        {
+          "number": 2,
+          "length_km": 1.569,
+          "start_marker": "S1 (150 m antes de T6)",
+          "end_marker": "S2 (145 m antes de T11)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_chinese_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_battery_containment_area_and_red_zone.pdf"
+        },
+        {
+          "number": 3,
+          "length_km": 2.452,
+          "start_marker": "S2 (145 m antes de T11)",
+          "end_marker": "Línea de meta",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_chinese_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_battery_containment_area_and_red_zone.pdf"
+        }
+      ],
       "elevation": {
         "min_m": null,
         "max_m": null
@@ -302,7 +353,8 @@
         "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
         "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-shanghai-international.1b0f0ghbsPMRsHJoHTt6eB",
         "https://www.formula1.com/en/racing/2027/china",
-        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackshanghaidetailed.webp"
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackshanghaidetailed.webp",
+        "https://www.fia.com/system/files/decision-document/2026_chinese_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_battery_containment_area_and_red_zone.pdf"
       ],
       "verificationStatus": "partial",
       "technical_profile": {
@@ -335,7 +387,32 @@
       },
       "drs_zones": [],
       "overtaking_zones": [],
-      "sectors": [],
+      "sectors": [
+        {
+          "number": 1,
+          "length_km": 1.866,
+          "start_marker": "Línea de meta",
+          "end_marker": "S1 (110 m después de T8)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_miami_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
+        },
+        {
+          "number": 2,
+          "length_km": 1.73,
+          "start_marker": "S1 (110 m después de T8)",
+          "end_marker": "S2 (70 m después de T16)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_miami_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
+        },
+        {
+          "number": 3,
+          "length_km": 1.816,
+          "start_marker": "S2 (70 m después de T16)",
+          "end_marker": "Línea de meta",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_miami_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
+        }
+      ],
       "elevation": {
         "min_m": null,
         "max_m": null
@@ -365,7 +442,8 @@
         "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
         "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-miami-international-autodrome.zMEQ1nU4xZKuvc9EsGXDr",
         "https://www.formula1.com/en/racing/2027/miami",
-        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackmiamidetailed.webp"
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackmiamidetailed.webp",
+        "https://www.fia.com/system/files/decision-document/2026_miami_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
       ],
       "verificationStatus": "partial",
       "technical_profile": {
@@ -1465,7 +1543,32 @@
       },
       "drs_zones": [],
       "overtaking_zones": [],
-      "sectors": [],
+      "sectors": [
+        {
+          "number": 1,
+          "length_km": 1.203,
+          "start_marker": "Línea de meta",
+          "end_marker": "S1 (205 m antes de T5)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
+        },
+        {
+          "number": 2,
+          "length_km": 2.349,
+          "start_marker": "S1 (205 m antes de T5)",
+          "end_marker": "S2 (100 m antes de T9)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
+        },
+        {
+          "number": 3,
+          "length_km": 1.729,
+          "start_marker": "S2 (100 m antes de T9)",
+          "end_marker": "Línea de meta",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
+        }
+      ],
       "elevation": {
         "min_m": null,
         "max_m": null
@@ -1495,7 +1598,8 @@
         "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
         "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-yas-marina-circuit.1aaIXECMvzP6cSYaC79vaf",
         "https://www.formula1.com/en/racing/2027/united-arab-emirates",
-        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackyasmarinadetailed.webp"
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackyasmarinadetailed.webp",
+        "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
       ],
       "verificationStatus": "partial",
       "technical_profile": {
