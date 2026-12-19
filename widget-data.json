@@ -1,11 +1,11 @@
 {
-  "headline": "Próximas citas",
+  "headline": "1 en directo",
   "headlineDetail": "Fútbol, F1 y MotoGP · hora peninsular española",
-  "item1Title": "Sevilla FC – R. Racing Club",
-  "item1Detail": "LALIGA · sáb, 19 dic, 14:00",
-  "item2Title": "Valencia CF – RCD Espanyol de Barcelona",
-  "item2Detail": "LALIGA · sáb, 19 dic, 16:15",
-  "item3Title": "CA Osasuna – Villarreal CF",
-  "item3Detail": "LALIGA · sáb, 19 dic, 18:30",
+  "item1Title": "Sevilla FC 1–0 R. Racing Club · 1–0",
+  "item1Detail": "LALIGA · EN DIRECTO",
+  "item2Title": "CA Osasuna – Villarreal CF",
+  "item2Detail": "LALIGA · sáb, 19 dic, 18:30",
+  "item3Title": "FC Barcelona – Real Sociedad",
+  "item3Detail": "LALIGA · sáb, 19 dic, 21:00",
   "url": "https://steven2506.github.io/CONTENIDO-DEPORTIVO/deportes.html"
 }
