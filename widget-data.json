@@ -1,11 +1,11 @@
 {
-  "headline": "1 en directo",
+  "headline": "Próximas citas",
   "headlineDetail": "Fútbol, F1 y MotoGP · hora peninsular española",
-  "item1Title": "FC Barcelona 2–0 Real Sociedad · 2–0",
-  "item1Detail": "LALIGA · EN DIRECTO",
-  "item2Title": "Rayo Vallecano – Málaga CF",
-  "item2Detail": "LALIGA · dom, 20 dic, 14:00",
-  "item3Title": "Celta – Atlético de Madrid",
-  "item3Detail": "LALIGA · dom, 20 dic, 16:15",
+  "item1Title": "Rayo Vallecano – Málaga CF",
+  "item1Detail": "LALIGA · dom, 20 dic, 14:00",
+  "item2Title": "Celta – Atlético de Madrid",
+  "item2Detail": "LALIGA · dom, 20 dic, 16:15",
+  "item3Title": "Deportivo Alavés – Elche CF",
+  "item3Detail": "LALIGA · dom, 20 dic, 18:30",
   "url": "https://steven2506.github.io/CONTENIDO-DEPORTIVO/deportes.html"
 }
