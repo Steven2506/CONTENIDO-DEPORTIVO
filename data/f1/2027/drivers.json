@@ -33,7 +33,8 @@
       "previousTeams": [],
       "sources": [
         "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
-        "https://www.formula1.com/en/drivers/kimi-antonelli"
+        "https://www.formula1.com/en/drivers/kimi-antonelli",
+        "https://www.fia.com/sites/default/files/2027_f1_entry_list_0.pdf"
       ],
       "verificationStatus": "partial",
       "notes": []
@@ -72,7 +73,8 @@
       ],
       "sources": [
         "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
-        "https://www.formula1.com/en/drivers/george-russell"
+        "https://www.formula1.com/en/drivers/george-russell",
+        "https://www.fia.com/sites/default/files/2027_f1_entry_list_0.pdf"
       ],
       "verificationStatus": "partial",
       "notes": []
@@ -111,7 +113,8 @@
       ],
       "sources": [
         "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
-        "https://www.formula1.com/en/drivers/charles-leclerc"
+        "https://www.formula1.com/en/drivers/charles-leclerc",
+        "https://www.fia.com/sites/default/files/2027_f1_entry_list_0.pdf"
       ],
       "verificationStatus": "partial",
       "notes": []
@@ -151,7 +154,8 @@
       ],
       "sources": [
         "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
-        "https://www.formula1.com/en/drivers/lewis-hamilton"
+        "https://www.formula1.com/en/drivers/lewis-hamilton",
+        "https://www.fia.com/sites/default/files/2027_f1_entry_list_0.pdf"
       ],
       "verificationStatus": "partial",
       "notes": [
@@ -192,7 +196,8 @@
       ],
       "sources": [
         "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
-        "https://www.formula1.com/en/drivers/max-verstappen"
+        "https://www.formula1.com/en/drivers/max-verstappen",
+        "https://www.fia.com/sites/default/files/2027_f1_entry_list_0.pdf"
       ],
       "verificationStatus": "partial",
       "notes": []
@@ -231,14 +236,15 @@
       ],
       "sources": [
         "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
-        "https://www.formula1.com/en/drivers/isack-hadjar"
+        "https://www.formula1.com/en/drivers/isack-hadjar",
+        "https://www.fia.com/sites/default/files/2027_f1_entry_list_0.pdf"
       ],
       "verificationStatus": "partial",
       "notes": []
     },
     {
       "id": "lando-norris",
-      "number": null,
+      "number": 4,
       "firstName": "Lando",
       "lastName": "Norris",
       "fullName": "Lando Norris",
@@ -268,12 +274,11 @@
       "previousTeams": [],
       "sources": [
         "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
-        "https://www.formula1.com/en/drivers/lando-norris"
+        "https://www.formula1.com/en/drivers/lando-norris",
+        "https://www.fia.com/sites/default/files/2027_f1_entry_list_0.pdf"
       ],
       "verificationStatus": "partial",
-      "notes": [
-        "Dorsal 2027 pendiente de confirmación oficial: el perfil actual de F1 refleja el #1 usado en 2026; no se fija #4 sin fuente específica para 2027."
-      ]
+      "notes": []
     },
     {
       "id": "oscar-piastri",
@@ -307,7 +312,8 @@
       "previousTeams": [],
       "sources": [
         "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
-        "https://www.formula1.com/en/drivers/oscar-piastri"
+        "https://www.formula1.com/en/drivers/oscar-piastri",
+        "https://www.fia.com/sites/default/files/2027_f1_entry_list_0.pdf"
       ],
       "verificationStatus": "partial",
       "notes": []
@@ -350,7 +356,8 @@
       ],
       "sources": [
         "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
-        "https://www.formula1.com/en/drivers/fernando-alonso"
+        "https://www.formula1.com/en/drivers/fernando-alonso",
+        "https://www.fia.com/sites/default/files/2027_f1_entry_list_0.pdf"
       ],
       "verificationStatus": "partial",
       "notes": []
@@ -390,7 +397,8 @@
       ],
       "sources": [
         "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
-        "https://www.formula1.com/en/drivers/lance-stroll"
+        "https://www.formula1.com/en/drivers/lance-stroll",
+        "https://www.fia.com/sites/default/files/2027_f1_entry_list_0.pdf"
       ],
       "verificationStatus": "partial",
       "notes": []
@@ -430,7 +438,8 @@
       ],
       "sources": [
         "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
-        "https://www.formula1.com/en/drivers/alexander-albon"
+        "https://www.formula1.com/en/drivers/alexander-albon",
+        "https://www.fia.com/sites/default/files/2027_f1_entry_list_0.pdf"
       ],
       "verificationStatus": "partial",
       "notes": [
@@ -474,7 +483,8 @@
       ],
       "sources": [
         "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
-        "https://www.formula1.com/en/drivers/carlos-sainz"
+        "https://www.formula1.com/en/drivers/carlos-sainz",
+        "https://www.fia.com/sites/default/files/2027_f1_entry_list_0.pdf"
       ],
       "verificationStatus": "partial",
       "notes": []
@@ -514,7 +524,8 @@
       ],
       "sources": [
         "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
-        "https://www.formula1.com/en/drivers/pierre-gasly"
+        "https://www.formula1.com/en/drivers/pierre-gasly",
+        "https://www.fia.com/sites/default/files/2027_f1_entry_list_0.pdf"
       ],
       "verificationStatus": "partial",
       "notes": [
@@ -555,7 +566,8 @@
       ],
       "sources": [
         "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
-        "https://www.formula1.com/en/drivers/franco-colapinto"
+        "https://www.formula1.com/en/drivers/franco-colapinto",
+        "https://www.fia.com/sites/default/files/2027_f1_entry_list_0.pdf"
       ],
       "verificationStatus": "partial",
       "notes": []
@@ -594,7 +606,8 @@
       ],
       "sources": [
         "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
-        "https://www.formula1.com/en/drivers/gabriel-bortoleto"
+        "https://www.formula1.com/en/drivers/gabriel-bortoleto",
+        "https://www.fia.com/sites/default/files/2027_f1_entry_list_0.pdf"
       ],
       "verificationStatus": "partial",
       "notes": []
@@ -637,7 +650,8 @@
       ],
       "sources": [
         "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
-        "https://www.formula1.com/en/drivers/nico-hulkenberg"
+        "https://www.formula1.com/en/drivers/nico-hulkenberg",
+        "https://www.fia.com/sites/default/files/2027_f1_entry_list_0.pdf"
       ],
       "verificationStatus": "partial",
       "notes": [
@@ -678,7 +692,8 @@
       ],
       "sources": [
         "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
-        "https://www.formula1.com/en/drivers/oliver-bearman"
+        "https://www.formula1.com/en/drivers/oliver-bearman",
+        "https://www.fia.com/sites/default/files/2027_f1_entry_list_0.pdf"
       ],
       "verificationStatus": "partial",
       "notes": []
@@ -715,7 +730,8 @@
       "previousTeams": [],
       "sources": [
         "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
-        "https://www.formula1.com/en/drivers/rafael-camara"
+        "https://www.formula1.com/en/drivers/rafael-camara",
+        "https://www.fia.com/sites/default/files/2027_f1_entry_list_0.pdf"
       ],
       "verificationStatus": "partial",
       "notes": [
@@ -758,7 +774,8 @@
       ],
       "sources": [
         "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
-        "https://www.formula1.com/en/drivers/liam-lawson"
+        "https://www.formula1.com/en/drivers/liam-lawson",
+        "https://www.fia.com/sites/default/files/2027_f1_entry_list_0.pdf"
       ],
       "verificationStatus": "partial",
       "notes": []
@@ -795,7 +812,8 @@
       "previousTeams": [],
       "sources": [
         "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
-        "https://www.formula1.com/en/drivers/arvid-lindblad"
+        "https://www.formula1.com/en/drivers/arvid-lindblad",
+        "https://www.fia.com/sites/default/files/2027_f1_entry_list_0.pdf"
       ],
       "verificationStatus": "partial",
       "notes": []
@@ -838,7 +856,8 @@
       ],
       "sources": [
         "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
-        "https://www.formula1.com/en/drivers/sergio-perez"
+        "https://www.formula1.com/en/drivers/sergio-perez",
+        "https://www.fia.com/sites/default/files/2027_f1_entry_list_0.pdf"
       ],
       "verificationStatus": "partial",
       "notes": [
@@ -882,7 +901,8 @@
       ],
       "sources": [
         "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
-        "https://www.formula1.com/en/drivers/valtteri-bottas"
+        "https://www.formula1.com/en/drivers/valtteri-bottas",
+        "https://www.fia.com/sites/default/files/2027_f1_entry_list_0.pdf"
       ],
       "verificationStatus": "partial",
       "notes": [
