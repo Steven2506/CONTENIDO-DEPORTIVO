@@ -627,7 +627,32 @@
       },
       "drs_zones": [],
       "overtaking_zones": [],
-      "sectors": [],
+      "sectors": [
+        {
+          "number": 1,
+          "length_km": 1.051,
+          "start_marker": "Línea de meta",
+          "end_marker": "S1 (60m antes de T5)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_monaco_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
+        },
+        {
+          "number": 2,
+          "length_km": 1.419,
+          "start_marker": "S1 (60m antes de T5)",
+          "end_marker": "S2 (70m antes de T13)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_monaco_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
+        },
+        {
+          "number": 3,
+          "length_km": 0.867,
+          "start_marker": "S2 (70m antes de T13)",
+          "end_marker": "Línea de meta",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_monaco_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
+        }
+      ],
       "elevation": {
         "min_m": null,
         "max_m": null
@@ -656,7 +681,8 @@
         "https://www.formula1.com/en/racing/2027/monaco",
         "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
         "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-circuit-de-monaco.vFsmfGHr6RWyLFtxi58wi",
-        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackmontecarlodetailed.webp"
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackmontecarlodetailed.webp",
+        "https://www.fia.com/system/files/decision-document/2026_monaco_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
       ],
       "verificationStatus": "partial",
       "technical_profile": {
@@ -757,7 +783,32 @@
       },
       "drs_zones": [],
       "overtaking_zones": [],
-      "sectors": [],
+      "sectors": [
+        {
+          "number": 1,
+          "length_km": 1.823,
+          "start_marker": "Línea de meta",
+          "end_marker": "S1 (110m antes de T6)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_british_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
+        },
+        {
+          "number": 2,
+          "length_km": 2.464,
+          "start_marker": "S1 (110m antes de T6)",
+          "end_marker": "S2 (50m después de T14)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_british_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
+        },
+        {
+          "number": 3,
+          "length_km": 1.604,
+          "start_marker": "S2 (50m después de T14)",
+          "end_marker": "Línea de meta",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_british_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
+        }
+      ],
       "elevation": {
         "min_m": null,
         "max_m": null
@@ -787,7 +838,8 @@
         "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
         "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-silverstone-2026.5Sl0O8g393enBWVIkjRzOr",
         "https://www.formula1.com/en/racing/2027/great-britain",
-        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027tracksilverstonedetailed.webp"
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027tracksilverstonedetailed.webp",
+        "https://www.fia.com/system/files/decision-document/2026_british_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
       ],
       "verificationStatus": "partial",
       "technical_profile": {
@@ -897,7 +949,32 @@
       },
       "drs_zones": [],
       "overtaking_zones": [],
-      "sectors": [],
+      "sectors": [
+        {
+          "number": 1,
+          "length_km": 2.254,
+          "start_marker": "Línea de meta",
+          "end_marker": "S1 (Punto S1 indicado en mapa FIA)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_belgian_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
+        },
+        {
+          "number": 2,
+          "length_km": 2.82,
+          "start_marker": "S1 (Punto S1 indicado en mapa FIA)",
+          "end_marker": "S2 (Punto S2 indicado en mapa FIA)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_belgian_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
+        },
+        {
+          "number": 3,
+          "length_km": 1.93,
+          "start_marker": "S2 (Punto S2 indicado en mapa FIA)",
+          "end_marker": "Línea de meta",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_belgian_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
+        }
+      ],
       "elevation": {
         "min_m": null,
         "max_m": null
@@ -927,7 +1004,8 @@
         "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
         "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-circuit-de-spa-francorchamps.pC5N3J3W9LEj8REFvU6FX",
         "https://www.formula1.com/en/racing/2027/belgium",
-        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackspafrancorchampsdetailed.webp"
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackspafrancorchampsdetailed.webp",
+        "https://www.fia.com/system/files/decision-document/2026_belgian_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
       ],
       "verificationStatus": "partial",
       "technical_profile": {
@@ -966,7 +1044,32 @@
       },
       "drs_zones": [],
       "overtaking_zones": [],
-      "sectors": [],
+      "sectors": [
+        {
+          "number": 1,
+          "length_km": 1.736,
+          "start_marker": "Línea de meta",
+          "end_marker": "S1 (85m antes de T4)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/documents/doc_23_-_2026_budapest_event_-_circuit_map_-_budapest_v3_-_2026.pdf"
+        },
+        {
+          "number": 2,
+          "length_km": 1.542,
+          "start_marker": "S1 (85m antes de T4)",
+          "end_marker": "S2 (100m después de T11)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/documents/doc_23_-_2026_budapest_event_-_circuit_map_-_budapest_v3_-_2026.pdf"
+        },
+        {
+          "number": 3,
+          "length_km": 1.103,
+          "start_marker": "S2 (100m después de T11)",
+          "end_marker": "Línea de meta",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/documents/doc_23_-_2026_budapest_event_-_circuit_map_-_budapest_v3_-_2026.pdf"
+        }
+      ],
       "elevation": {
         "min_m": null,
         "max_m": null
@@ -996,7 +1099,8 @@
         "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
         "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-hungaroring.4ddtLbzLWLRjli7Y793jqh",
         "https://www.formula1.com/en/racing/2027/hungary",
-        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackhungaroringdetailed.webp"
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackhungaroringdetailed.webp",
+        "https://www.fia.com/system/files/documents/doc_23_-_2026_budapest_event_-_circuit_map_-_budapest_v3_-_2026.pdf"
       ],
       "verificationStatus": "partial",
       "technical_profile": {
@@ -1035,7 +1139,32 @@
       },
       "drs_zones": [],
       "overtaking_zones": [],
-      "sectors": [],
+      "sectors": [
+        {
+          "number": 1,
+          "length_km": 1.909,
+          "start_marker": "Línea de meta",
+          "end_marker": "S1 (230m antes de T4)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/documents/doc_3_-_2026_monza_event_-_circuit_map_-_monza_2026.pdf"
+        },
+        {
+          "number": 2,
+          "length_km": 1.823,
+          "start_marker": "S1 (230m antes de T4)",
+          "end_marker": "S2 (210m antes de T8)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/documents/doc_3_-_2026_monza_event_-_circuit_map_-_monza_2026.pdf"
+        },
+        {
+          "number": 3,
+          "length_km": 2.061,
+          "start_marker": "S2 (210m antes de T8)",
+          "end_marker": "Línea de meta",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/documents/doc_3_-_2026_monza_event_-_circuit_map_-_monza_2026.pdf"
+        }
+      ],
       "elevation": {
         "min_m": null,
         "max_m": null
@@ -1065,7 +1194,8 @@
         "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
         "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-autodromo-nazionale-monza.51PKqBRlxNs0fzLWQzsnd0",
         "https://www.formula1.com/en/racing/2027/italy",
-        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackmonzadetailed.webp"
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackmonzadetailed.webp",
+        "https://www.fia.com/system/files/documents/doc_3_-_2026_monza_event_-_circuit_map_-_monza_2026.pdf"
       ],
       "verificationStatus": "partial",
       "technical_profile": {
@@ -1325,7 +1455,32 @@
       },
       "drs_zones": [],
       "overtaking_zones": [],
-      "sectors": [],
+      "sectors": [
+        {
+          "number": 1,
+          "length_km": 1.639,
+          "start_marker": "Línea de meta",
+          "end_marker": "S1 (150m antes de T7)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_singapore_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_and_emergency_exits_map.pdf"
+        },
+        {
+          "number": 2,
+          "length_km": 1.782,
+          "start_marker": "S1 (150m antes de T7)",
+          "end_marker": "S2 (140m antes de T14)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_singapore_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_and_emergency_exits_map.pdf"
+        },
+        {
+          "number": 3,
+          "length_km": 1.506,
+          "start_marker": "S2 (140m antes de T14)",
+          "end_marker": "Línea de meta",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_singapore_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_and_emergency_exits_map.pdf"
+        }
+      ],
       "elevation": {
         "min_m": null,
         "max_m": null
@@ -1355,7 +1510,8 @@
         "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
         "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-marina-bay-street-circuit.3d9yfiqIKoQhcMnRLESWbz",
         "https://www.formula1.com/en/racing/2027/singapore",
-        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027tracksingaporedetailed.webp"
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027tracksingaporedetailed.webp",
+        "https://www.fia.com/system/files/decision-document/2026_singapore_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_and_emergency_exits_map.pdf"
       ],
       "verificationStatus": "partial",
       "technical_profile": {
@@ -1394,7 +1550,32 @@
       },
       "drs_zones": [],
       "overtaking_zones": [],
-      "sectors": [],
+      "sectors": [
+        {
+          "number": 1,
+          "length_km": 1.658,
+          "start_marker": "Línea de meta",
+          "end_marker": "S1 (65m antes de T7)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_united_states_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_and_emergency_exits_map.pdf"
+        },
+        {
+          "number": 2,
+          "length_km": 1.941,
+          "start_marker": "S1 (65m antes de T7)",
+          "end_marker": "S2 (65m antes de T13)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_united_states_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_and_emergency_exits_map.pdf"
+        },
+        {
+          "number": 3,
+          "length_km": 1.914,
+          "start_marker": "S2 (65m antes de T13)",
+          "end_marker": "Línea de meta",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_united_states_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_and_emergency_exits_map.pdf"
+        }
+      ],
       "elevation": {
         "min_m": null,
         "max_m": null
@@ -1424,7 +1605,8 @@
         "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
         "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-circuit-of-the-americas.3OjhBbugiQRmN4FnlpBtBc",
         "https://www.formula1.com/en/racing/2027/united-states",
-        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackaustindetailed.webp"
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackaustindetailed.webp",
+        "https://www.fia.com/system/files/decision-document/2026_united_states_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_and_emergency_exits_map.pdf"
       ],
       "verificationStatus": "partial",
       "technical_profile": {
@@ -1463,7 +1645,32 @@
       },
       "drs_zones": [],
       "overtaking_zones": [],
-      "sectors": [],
+      "sectors": [
+        {
+          "number": 1,
+          "length_km": 1.914,
+          "start_marker": "Línea de meta",
+          "end_marker": "S1 (135m antes de T4)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_mexico_city_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_and_emergency_exits_map.pdf"
+        },
+        {
+          "number": 2,
+          "length_km": 1.494,
+          "start_marker": "S1 (135m antes de T4)",
+          "end_marker": "S2 (240m antes de T12)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_mexico_city_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_and_emergency_exits_map.pdf"
+        },
+        {
+          "number": 3,
+          "length_km": 0.896,
+          "start_marker": "S2 (240m antes de T12)",
+          "end_marker": "Línea de meta",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_mexico_city_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_and_emergency_exits_map.pdf"
+        }
+      ],
       "elevation": {
         "min_m": null,
         "max_m": null
@@ -1493,7 +1700,8 @@
         "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
         "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-autodromo-hermanos-rodriguez.4D4Jzu2UDBia3HHmFa50zv",
         "https://www.formula1.com/en/racing/2027/mexico",
-        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackmexicocitydetailed.webp"
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackmexicocitydetailed.webp",
+        "https://www.fia.com/system/files/decision-document/2026_mexico_city_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_and_emergency_exits_map.pdf"
       ],
       "verificationStatus": "partial",
       "technical_profile": {
