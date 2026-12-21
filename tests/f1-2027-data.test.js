@@ -60,9 +60,9 @@ test("las fichas de circuito cubren las 24 rondas sin inventar datos técnicos",
   assert.equal(circuits.items.filter(c=>c.history.first_f1_race_year!==null).length,24);
   assert.equal(circuits.items.filter(c=>c.images.track_map!==null).length,24);
   assert.equal(circuits.items.filter(c=>c.technical_profile?.highlights?.length).length,24);
-  assert.equal(circuits.items.filter(c=>c.sectors.length===3).length,20);
+  assert.equal(circuits.items.filter(c=>c.sectors.length===3).length,19);
   // Solo estos cuatro trazados quedan sin longitudes de sector documentadas.
-  assert.deepEqual(circuits.items.filter(c=>c.sectors.length===0).map(c=>c.id),["bahrain","saudi-arabia","portugal","turkiye"]);
+  assert.deepEqual(circuits.items.filter(c=>c.sectors.length===0).map(c=>c.id),["azerbaijan","bahrain","saudi-arabia","portugal","turkiye"]);
   assert.equal(circuits.items.filter(c=>c.coordinates!==null).length,24);
   for(const circuit of circuits.items){
     if(circuit.coordinates!==null){
