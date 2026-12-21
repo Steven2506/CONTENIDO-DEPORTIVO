@@ -8,7 +8,13 @@
       "name": "Bahrain International Circuit",
       "location": "Sakhir",
       "country": "Bahréin",
-      "coordinates": null,
+      "coordinates": {
+        "latitude": 26.0325,
+        "longitude": 50.51056,
+        "precision": "approximate_circuit_centre",
+        "reference_season": 2026,
+        "source": "https://www.geonames.org/8394007/bahrain-international-circuit.html"
+      },
       "configuration": "Circuito permanente",
       "length_km": 5.412,
       "race_laps": 57,
@@ -70,7 +76,13 @@
       "name": "Jeddah Corniche Circuit",
       "location": "Yeda",
       "country": "Arabia Saudí",
-      "coordinates": null,
+      "coordinates": {
+        "latitude": 21.631944,
+        "longitude": 39.104444,
+        "precision": "approximate_circuit_centre",
+        "reference_season": 2026,
+        "source": "https://app.myracingcareer.com/en/track/jcc/"
+      },
       "configuration": "Circuito urbano temporal con secciones permanentes",
       "length_km": 6.175,
       "race_laps": 50,
@@ -702,7 +714,13 @@
       "name": "Autódromo Internacional do Algarve",
       "location": "Portimão",
       "country": "Portugal",
-      "coordinates": null,
+      "coordinates": {
+        "latitude": 37.23076,
+        "longitude": -8.62852,
+        "precision": "approximate_circuit_centre",
+        "reference_season": 2026,
+        "source": "https://www.geonames.org/11749667/autodromo-internacional-do-algarve.html"
+      },
       "configuration": "Circuito permanente",
       "length_km": 4.653,
       "race_laps": 66,
@@ -878,7 +896,32 @@
       },
       "drs_zones": [],
       "overtaking_zones": [],
-      "sectors": [],
+      "sectors": [
+        {
+          "number": 1,
+          "length_km": 1.215,
+          "start_marker": "Línea de meta",
+          "end_marker": "S1 (170m antes de T3)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_austrian_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
+        },
+        {
+          "number": 2,
+          "length_km": 1.697,
+          "start_marker": "S1 (170m antes de T3)",
+          "end_marker": "S2 (60m antes de T7)",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_austrian_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
+        },
+        {
+          "number": 3,
+          "length_km": 1.414,
+          "start_marker": "S2 (60m antes de T7)",
+          "end_marker": "Línea de meta",
+          "reference_season": 2026,
+          "source": "https://www.fia.com/system/files/decision-document/2026_austrian_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
+        }
+      ],
       "elevation": {
         "min_m": null,
         "max_m": null
@@ -910,7 +953,8 @@
         "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
         "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-red-bull-ring.76j6twpa7Be26Prj6fO90F",
         "https://www.formula1.com/en/racing/2027/austria",
-        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackspielbergdetailed.webp"
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackspielbergdetailed.webp",
+        "https://www.fia.com/system/files/decision-document/2026_austrian_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf"
       ],
       "verificationStatus": "partial",
       "technical_profile": {
@@ -1374,7 +1418,13 @@
       "name": "Istanbul Park",
       "location": "Estambul",
       "country": "Türkiye",
-      "coordinates": null,
+      "coordinates": {
+        "latitude": 40.9567,
+        "longitude": 29.4108,
+        "precision": "approximate_circuit_centre",
+        "reference_season": 2026,
+        "source": "https://www.geonames.org/8394021/istanbul-park.html"
+      },
       "configuration": "Circuito permanente",
       "length_km": 5.338,
       "race_laps": 58,
