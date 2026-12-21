@@ -56,11 +56,11 @@ test("las fichas de circuito cubren las 24 rondas sin inventar datos técnicos",
   assert.equal(circuits.items.filter(c=>c.race_laps!==null).length,24);
   assert.equal(circuits.items.filter(c=>c.race_distance_km!==null).length,24);
   assert.equal(circuits.items.filter(c=>c.lap_records.official_race!==null).length,23);
-  assert.equal(circuits.items.filter(c=>c.turns.total!==null).length,22);
+  assert.equal(circuits.items.filter(c=>c.turns.total!==null).length,24);
   assert.equal(circuits.items.filter(c=>c.history.first_f1_race_year!==null).length,24);
   assert.equal(circuits.items.filter(c=>c.images.track_map!==null).length,24);
   assert.equal(circuits.items.filter(c=>c.technical_profile?.highlights?.length).length,24);
-  assert.equal(circuits.items.filter(c=>c.sectors.length===3).length,19);
+  assert.equal(circuits.items.filter(c=>c.sectors.length===3).length,20);
   assert.equal(circuits.items.filter(c=>c.coordinates!==null).length,24);
   for(const circuit of circuits.items){
     if(circuit.coordinates!==null){
