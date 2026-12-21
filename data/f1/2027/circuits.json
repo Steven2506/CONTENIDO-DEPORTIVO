@@ -727,7 +727,7 @@
       "race_distance_km": 306.826,
       "direction": null,
       "turns": {
-        "total": null,
+        "total": 15,
         "right": null,
         "left": null
       },
@@ -762,7 +762,8 @@
         "https://www.formula1.com/en/racing/2027/portugal",
         "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
         "https://www.formula1.com/en/racing/2021/portugal",
-        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackalgarveinternationalcircuitdetailed.webp"
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackalgarveinternationalcircuitdetailed.webp",
+        "https://www.fia.com/sites/default/files/doc_1_-_2021_portuguese_grand_prix_-_circuit_map_1.pdf"
       ],
       "verificationStatus": "partial",
       "technical_profile": {
@@ -1368,7 +1369,32 @@
       },
       "drs_zones": [],
       "overtaking_zones": [],
-      "sectors": [],
+      "sectors": [
+        {
+          "number": 1,
+          "length_km": 2.033,
+          "start_marker": "Línea de meta",
+          "end_marker": "S1 (45 m antes de T5)",
+          "reference_season": 2026,
+          "source": "https://cdn.jsdelivr.net/gh/TracingInsights/DDocs@746448e2462f2e3b606dd20d7b31cfa6e93da722/documents/2026/azerbaijan-grand-prix/competition-notes-circuit-map-pit-lane-drawing-emergency-exits-map-and-red-zone.pdf"
+        },
+        {
+          "number": 2,
+          "length_km": 2.025,
+          "start_marker": "S1 (45 m antes de T5)",
+          "end_marker": "S2 (55 m antes de T16)",
+          "reference_season": 2026,
+          "source": "https://cdn.jsdelivr.net/gh/TracingInsights/DDocs@746448e2462f2e3b606dd20d7b31cfa6e93da722/documents/2026/azerbaijan-grand-prix/competition-notes-circuit-map-pit-lane-drawing-emergency-exits-map-and-red-zone.pdf"
+        },
+        {
+          "number": 3,
+          "length_km": 1.945,
+          "start_marker": "S2 (55 m antes de T16)",
+          "end_marker": "Línea de meta",
+          "reference_season": 2026,
+          "source": "https://cdn.jsdelivr.net/gh/TracingInsights/DDocs@746448e2462f2e3b606dd20d7b31cfa6e93da722/documents/2026/azerbaijan-grand-prix/competition-notes-circuit-map-pit-lane-drawing-emergency-exits-map-and-red-zone.pdf"
+        }
+      ],
       "elevation": {
         "min_m": null,
         "max_m": null
@@ -1398,7 +1424,8 @@
         "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
         "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-baku-city-circuit.320UGBNQu2ALdgAtax1gRn",
         "https://www.formula1.com/en/racing/2027/azerbaijan",
-        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackbakudetailed.webp"
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackbakudetailed.webp",
+        "https://cdn.jsdelivr.net/gh/TracingInsights/DDocs@746448e2462f2e3b606dd20d7b31cfa6e93da722/documents/2026/azerbaijan-grand-prix/competition-notes-circuit-map-pit-lane-drawing-emergency-exits-map-and-red-zone.pdf"
       ],
       "verificationStatus": "partial",
       "technical_profile": {
@@ -1431,7 +1458,7 @@
       "race_distance_km": 309.396,
       "direction": null,
       "turns": {
-        "total": null,
+        "total": 14,
         "right": null,
         "left": null
       },
@@ -1466,7 +1493,8 @@
         "https://www.formula1.com/en/racing/2027/turkey",
         "PDF aportado por el usuario: DOC-20261215-WA0005.pdf (15-12-2026)",
         "https://www.formula1.com/en/racing/2021/turkey",
-        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackistanbuldetailed.webp"
+        "https://media.formula1.com/image/upload/c_fit%2Ch_704/q_auto/v1740000001/common/f1/2027/track/2027trackistanbuldetailed.webp",
+        "https://www.fia.com/sites/default/files/doc_1_-_2021_turkish_grand_prix_-_circuit_map.pdf"
       ],
       "verificationStatus": "partial",
       "technical_profile": {
