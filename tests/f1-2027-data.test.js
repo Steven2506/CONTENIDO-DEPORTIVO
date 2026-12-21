@@ -82,6 +82,9 @@ test("la parrilla conserva los 22 pilotos y las 11 escuderías",()=>{
   const teamIds=teams.items.map(t=>t.id);
   assert.equal(new Set(driverIds).size,22);
   assert.equal(new Set(teamIds).size,11);
+  assert.equal(new Set(drivers.items.map(d=>d.number)).size,22);
+  assert.ok(drivers.items.every(d=>Number.isInteger(d.number) && d.number>0));
+  assert.ok(teams.items.every(t=>typeof t.powerUnit==="string" && t.powerUnit.length>0));
   for(const driver of drivers.items){
     assert.ok(teamIds.includes(driver.teamId),"Escudería inexistente para "+driver.id);
   }
