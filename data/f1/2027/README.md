@@ -36,6 +36,7 @@ La lista de fechas y los fines de semana Sprint se han estructurado a partir de 
 ## Verificación inicial de circuitos (15-12-2026)
 
 - Países: 24/24 completados a partir del calendario FIA/F1.
+- Parrilla: los 22 dorsales, nombres de equipo y fabricantes de unidades de potencia se contrastan con la lista de inscritos FIA 2027 publicada el 18-12-2026; los datos históricos de carrera mantienen su propio estado de verificación.
 - Longitudes: 24/24 incorporadas desde las páginas oficiales de F1 2027. Las fichas oficiales fijan Jeddah en 6.175 km, Portimão en 4.653 km e Istanbul Park en 5.338 km; prevalecen para esta base frente a referencias técnicas o históricas previas.
 - Vueltas y distancias de carrera: disponibles como referencia de la última edición disputada en 24/24 fichas. Las páginas F1 2027 consultadas aún no muestran el número de vueltas ni la distancia de carrera para 2027; cada ficha identifica el año de referencia (`race_statistics_reference_year`).
 - Récords oficiales de vuelta en carrera: incorporados en 23 fichas, incluyendo la referencia temporal del piloto y año; Madring queda sin récord previo por ser un trazado nuevo en F1.
