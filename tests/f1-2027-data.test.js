@@ -61,7 +61,7 @@ test("las fichas de circuito cubren las 24 rondas sin inventar datos técnicos",
   assert.equal(circuits.items.filter(c=>c.images.track_map!==null).length,24);
   assert.equal(circuits.items.filter(c=>c.technical_profile?.highlights?.length).length,24);
   assert.equal(circuits.items.filter(c=>c.sectors.length===3).length,18);
-  assert.equal(circuits.items.filter(c=>c.coordinates!==null).length,20);
+  assert.equal(circuits.items.filter(c=>c.coordinates!==null).length,24);
   for(const circuit of circuits.items){
     if(circuit.coordinates!==null){
       assert.ok(Number.isFinite(circuit.coordinates.latitude) && circuit.coordinates.latitude>=-90 && circuit.coordinates.latitude<=90);
