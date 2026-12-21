@@ -3,13 +3,13 @@
   "items": [
     {
       "id": "mercedes",
-      "name": "Mercedes-AMG Petronas Formula One Team",
+      "name": "Mercedes-AMG PETRONAS Formula One Team",
       "shortName": "Mercedes",
       "nationality": null,
       "base": null,
       "teamPrincipal": null,
       "technicalDirector": null,
-      "powerUnit": null,
+      "powerUnit": "Mercedes",
       "logo": null,
       "carImage": null,
       "drivers": [
@@ -23,7 +23,8 @@
         "polePositions": null
       },
       "sources": [
-        "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX"
+        "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
+        "https://www.fia.com/sites/default/files/2027_f1_entry_list_0.pdf"
       ],
       "verificationStatus": "partial"
     },
@@ -35,7 +36,7 @@
       "base": null,
       "teamPrincipal": null,
       "technicalDirector": null,
-      "powerUnit": null,
+      "powerUnit": "Ferrari",
       "logo": null,
       "carImage": null,
       "drivers": [
@@ -49,7 +50,8 @@
         "polePositions": null
       },
       "sources": [
-        "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX"
+        "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
+        "https://www.fia.com/sites/default/files/2027_f1_entry_list_0.pdf"
       ],
       "verificationStatus": "partial"
     },
@@ -61,7 +63,7 @@
       "base": null,
       "teamPrincipal": null,
       "technicalDirector": null,
-      "powerUnit": null,
+      "powerUnit": "Red Bull Ford",
       "logo": null,
       "carImage": null,
       "drivers": [
@@ -75,19 +77,20 @@
         "polePositions": null
       },
       "sources": [
-        "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX"
+        "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
+        "https://www.fia.com/sites/default/files/2027_f1_entry_list_0.pdf"
       ],
       "verificationStatus": "partial"
     },
     {
       "id": "mclaren",
-      "name": "McLaren Mastercard Formula 1 Team",
+      "name": "McLaren Mastercard F1 Team",
       "shortName": "McLaren",
       "nationality": null,
       "base": null,
       "teamPrincipal": null,
       "technicalDirector": null,
-      "powerUnit": null,
+      "powerUnit": "Mercedes",
       "logo": null,
       "carImage": null,
       "drivers": [
@@ -101,7 +104,8 @@
         "polePositions": null
       },
       "sources": [
-        "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX"
+        "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
+        "https://www.fia.com/sites/default/files/2027_f1_entry_list_0.pdf"
       ],
       "verificationStatus": "partial"
     },
@@ -113,7 +117,7 @@
       "base": null,
       "teamPrincipal": null,
       "technicalDirector": null,
-      "powerUnit": null,
+      "powerUnit": "Honda",
       "logo": null,
       "carImage": null,
       "drivers": [
@@ -127,19 +131,20 @@
         "polePositions": null
       },
       "sources": [
-        "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX"
+        "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
+        "https://www.fia.com/sites/default/files/2027_f1_entry_list_0.pdf"
       ],
       "verificationStatus": "partial"
     },
     {
       "id": "williams",
-      "name": "Atlassian Williams Racing",
+      "name": "Atlassian Williams F1 Team",
       "shortName": "Williams",
       "nationality": null,
       "base": null,
       "teamPrincipal": null,
       "technicalDirector": null,
-      "powerUnit": null,
+      "powerUnit": "Mercedes",
       "logo": null,
       "carImage": null,
       "drivers": [
@@ -153,19 +158,20 @@
         "polePositions": null
       },
       "sources": [
-        "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX"
+        "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
+        "https://www.fia.com/sites/default/files/2027_f1_entry_list_0.pdf"
       ],
       "verificationStatus": "partial"
     },
     {
       "id": "alpine",
-      "name": "BWT Alpine Formula One Team",
+      "name": "Gucci Racing Alpine Formula One Team",
       "shortName": "Alpine",
       "nationality": null,
       "base": null,
       "teamPrincipal": null,
       "technicalDirector": null,
-      "powerUnit": null,
+      "powerUnit": "Mercedes",
       "logo": null,
       "carImage": null,
       "drivers": [
@@ -179,7 +185,8 @@
         "polePositions": null
       },
       "sources": [
-        "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX"
+        "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
+        "https://www.fia.com/sites/default/files/2027_f1_entry_list_0.pdf"
       ],
       "verificationStatus": "partial"
     },
@@ -191,7 +198,7 @@
       "base": null,
       "teamPrincipal": null,
       "technicalDirector": null,
-      "powerUnit": null,
+      "powerUnit": "Audi",
       "logo": null,
       "carImage": null,
       "drivers": [
@@ -205,7 +212,8 @@
         "polePositions": null
       },
       "sources": [
-        "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX"
+        "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
+        "https://www.fia.com/sites/default/files/2027_f1_entry_list_0.pdf"
       ],
       "verificationStatus": "partial"
     },
@@ -217,7 +225,7 @@
       "base": null,
       "teamPrincipal": null,
       "technicalDirector": null,
-      "powerUnit": null,
+      "powerUnit": "Ferrari",
       "logo": null,
       "carImage": null,
       "drivers": [
@@ -231,7 +239,8 @@
         "polePositions": null
       },
       "sources": [
-        "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX"
+        "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
+        "https://www.fia.com/sites/default/files/2027_f1_entry_list_0.pdf"
       ],
       "verificationStatus": "partial"
     },
@@ -243,7 +252,7 @@
       "base": null,
       "teamPrincipal": null,
       "technicalDirector": null,
-      "powerUnit": null,
+      "powerUnit": "Red Bull Ford",
       "logo": null,
       "carImage": null,
       "drivers": [
@@ -257,7 +266,8 @@
         "polePositions": null
       },
       "sources": [
-        "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX"
+        "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
+        "https://www.fia.com/sites/default/files/2027_f1_entry_list_0.pdf"
       ],
       "verificationStatus": "partial"
     },
@@ -269,7 +279,7 @@
       "base": null,
       "teamPrincipal": null,
       "technicalDirector": null,
-      "powerUnit": null,
+      "powerUnit": "Ferrari",
       "logo": null,
       "carImage": null,
       "drivers": [
@@ -283,7 +293,8 @@
         "polePositions": null
       },
       "sources": [
-        "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX"
+        "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX",
+        "https://www.fia.com/sites/default/files/2027_f1_entry_list_0.pdf"
       ],
       "verificationStatus": "partial"
     }

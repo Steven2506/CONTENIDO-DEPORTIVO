@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "competition": "F1",
+  "season": 2027,
+  "status": "preseason",
+  "timezone": "Europe/Madrid",
+  "calendarSource": "https://www.formula1.com/en/racing/2027",
+  "calendarStatus": "official-calendar-published",
+  "teamsFile": "teams.json",
+  "driversFile": "drivers.json",
+  "calendarFile": "calendar.json",
+  "circuitsFile": "circuits.json",
+  "standingsFile": "standings.json",
+  "resultsFile": "results.json",
+  "lastVerified": "2026-12-14"
+}

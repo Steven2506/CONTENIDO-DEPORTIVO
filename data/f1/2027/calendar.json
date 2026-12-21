@@ -1,0 +1,369 @@
+{
+  "season": 2027,
+  "source": "Formula 1 / FIA",
+  "sourceUrl": "https://www.formula1.com/en/racing/2027",
+  "verifiedAt": "2026-12-15",
+  "events": [
+    {
+      "round": 1,
+      "id": "bahrain",
+      "name": "GP de Baréin",
+      "circuit": "Bahrain International Circuit",
+      "location": "Sakhir",
+      "country": "Bahréin",
+      "weekend": {
+        "start": "2027-03-12",
+        "end": "2027-03-14"
+      },
+      "sprint": true,
+      "sessions": [],
+      "status": "scheduled"
+    },
+    {
+      "round": 2,
+      "id": "saudi-arabia",
+      "name": "GP de Arabia Saudí",
+      "circuit": "Jeddah Corniche Circuit",
+      "location": "Yeda",
+      "country": "Arabia Saudí",
+      "weekend": {
+        "start": "2027-03-19",
+        "end": "2027-03-21"
+      },
+      "sprint": false,
+      "sessions": [],
+      "status": "scheduled"
+    },
+    {
+      "round": 3,
+      "id": "australia",
+      "name": "GP de Australia",
+      "circuit": "Albert Park Grand Prix Circuit",
+      "location": "Melbourne",
+      "country": "Australia",
+      "weekend": {
+        "start": "2027-04-02",
+        "end": "2027-04-04"
+      },
+      "sprint": true,
+      "sessions": [],
+      "status": "scheduled"
+    },
+    {
+      "round": 4,
+      "id": "japan",
+      "name": "GP de Japón",
+      "circuit": "Suzuka International Racing Course",
+      "location": "Suzuka",
+      "country": "Japón",
+      "weekend": {
+        "start": "2027-04-09",
+        "end": "2027-04-11"
+      },
+      "sprint": true,
+      "sessions": [],
+      "status": "scheduled"
+    },
+    {
+      "round": 5,
+      "id": "china",
+      "name": "GP de China",
+      "circuit": "Shanghai International Circuit",
+      "location": "Shanghái",
+      "country": "China",
+      "weekend": {
+        "start": "2027-04-16",
+        "end": "2027-04-18"
+      },
+      "sprint": false,
+      "sessions": [],
+      "status": "scheduled"
+    },
+    {
+      "round": 6,
+      "id": "miami",
+      "name": "GP de Miami",
+      "circuit": "Miami International Autodrome",
+      "location": "Miami Gardens",
+      "country": "Estados Unidos",
+      "weekend": {
+        "start": "2027-04-30",
+        "end": "2027-05-02"
+      },
+      "sprint": false,
+      "sessions": [],
+      "status": "scheduled"
+    },
+    {
+      "round": 7,
+      "id": "canada",
+      "name": "GP de Canadá",
+      "circuit": "Circuit Gilles-Villeneuve",
+      "location": "Montreal",
+      "country": "Canadá",
+      "weekend": {
+        "start": "2027-05-21",
+        "end": "2027-05-23"
+      },
+      "sprint": true,
+      "sessions": [],
+      "status": "scheduled"
+    },
+    {
+      "round": 8,
+      "id": "monaco",
+      "name": "GP de Mónaco",
+      "circuit": "Circuit de Monaco",
+      "location": "Montecarlo",
+      "country": "Mónaco",
+      "weekend": {
+        "start": "2027-06-04",
+        "end": "2027-06-06"
+      },
+      "sprint": true,
+      "sessions": [],
+      "status": "scheduled"
+    },
+    {
+      "round": 9,
+      "id": "portugal",
+      "name": "GP de Portugal",
+      "circuit": "Autódromo Internacional do Algarve",
+      "location": "Portimão",
+      "country": "Portugal",
+      "weekend": {
+        "start": "2027-06-18",
+        "end": "2027-06-20"
+      },
+      "sprint": false,
+      "sessions": [],
+      "status": "scheduled"
+    },
+    {
+      "round": 10,
+      "id": "great-britain",
+      "name": "GP de Gran Bretaña",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "country": "Reino Unido",
+      "weekend": {
+        "start": "2027-07-02",
+        "end": "2027-07-04"
+      },
+      "sprint": true,
+      "sessions": [],
+      "status": "scheduled"
+    },
+    {
+      "round": 11,
+      "id": "austria",
+      "name": "GP de Austria",
+      "circuit": "Red Bull Ring",
+      "location": "Spielberg",
+      "country": "Austria",
+      "weekend": {
+        "start": "2027-07-09",
+        "end": "2027-07-11"
+      },
+      "sprint": false,
+      "sessions": [],
+      "status": "scheduled"
+    },
+    {
+      "round": 12,
+      "id": "belgium",
+      "name": "GP de Bélgica",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "country": "Bélgica",
+      "weekend": {
+        "start": "2027-07-23",
+        "end": "2027-07-25"
+      },
+      "sprint": false,
+      "sessions": [],
+      "status": "scheduled"
+    },
+    {
+      "round": 13,
+      "id": "hungary",
+      "name": "GP de Hungría",
+      "circuit": "Hungaroring",
+      "location": "Mogyoród",
+      "country": "Hungría",
+      "weekend": {
+        "start": "2027-07-30",
+        "end": "2027-08-01"
+      },
+      "sprint": false,
+      "sessions": [],
+      "status": "scheduled"
+    },
+    {
+      "round": 14,
+      "id": "italy",
+      "name": "GP de Italia",
+      "circuit": "Autodromo Nazionale Monza",
+      "location": "Monza",
+      "country": "Italia",
+      "weekend": {
+        "start": "2027-09-03",
+        "end": "2027-09-05"
+      },
+      "sprint": true,
+      "sessions": [],
+      "status": "scheduled"
+    },
+    {
+      "round": 15,
+      "id": "spain",
+      "name": "GP de España",
+      "circuit": "Madring",
+      "location": "Madrid",
+      "country": "España",
+      "weekend": {
+        "start": "2027-09-10",
+        "end": "2027-09-12"
+      },
+      "sprint": false,
+      "sessions": [],
+      "status": "scheduled"
+    },
+    {
+      "round": 16,
+      "id": "azerbaijan",
+      "name": "GP de Azerbaiyán",
+      "circuit": "Baku City Circuit",
+      "location": "Bakú",
+      "country": "Azerbaiyán",
+      "weekend": {
+        "start": "2027-09-24",
+        "end": "2027-09-26"
+      },
+      "sprint": false,
+      "sessions": [],
+      "status": "scheduled"
+    },
+    {
+      "round": 17,
+      "id": "turkiye",
+      "name": "GP de Türkiye",
+      "circuit": "Istanbul Park",
+      "location": "Estambul",
+      "country": "Türkiye",
+      "weekend": {
+        "start": "2027-10-01",
+        "end": "2027-10-03"
+      },
+      "sprint": false,
+      "sessions": [],
+      "status": "scheduled"
+    },
+    {
+      "round": 18,
+      "id": "singapore",
+      "name": "GP de Singapur",
+      "circuit": "Marina Bay Street Circuit",
+      "location": "Singapur",
+      "country": "Singapur",
+      "weekend": {
+        "start": "2027-10-08",
+        "end": "2027-10-10"
+      },
+      "sprint": false,
+      "sessions": [],
+      "status": "scheduled"
+    },
+    {
+      "round": 19,
+      "id": "united-states",
+      "name": "GP de Estados Unidos",
+      "circuit": "Circuit of The Americas",
+      "location": "Austin",
+      "country": "Estados Unidos",
+      "weekend": {
+        "start": "2027-10-22",
+        "end": "2027-10-24"
+      },
+      "sprint": false,
+      "sessions": [],
+      "status": "scheduled"
+    },
+    {
+      "round": 20,
+      "id": "mexico",
+      "name": "GP de Ciudad de México",
+      "circuit": "Autódromo Hermanos Rodríguez",
+      "location": "Ciudad de México",
+      "country": "México",
+      "weekend": {
+        "start": "2027-10-29",
+        "end": "2027-10-31"
+      },
+      "sprint": false,
+      "sessions": [],
+      "status": "scheduled"
+    },
+    {
+      "round": 21,
+      "id": "sao-paulo",
+      "name": "GP de São Paulo",
+      "circuit": "Autódromo José Carlos Pace",
+      "location": "São Paulo",
+      "country": "Brasil",
+      "weekend": {
+        "start": "2027-11-05",
+        "end": "2027-11-07"
+      },
+      "sprint": true,
+      "sessions": [],
+      "status": "scheduled"
+    },
+    {
+      "round": 22,
+      "id": "las-vegas",
+      "name": "GP de Las Vegas",
+      "circuit": "Las Vegas Strip Circuit",
+      "location": "Las Vegas",
+      "country": "Estados Unidos",
+      "weekend": {
+        "start": "2027-11-18",
+        "end": "2027-11-20"
+      },
+      "sprint": false,
+      "sessions": [],
+      "status": "scheduled"
+    },
+    {
+      "round": 23,
+      "id": "qatar",
+      "name": "GP de Qatar",
+      "circuit": "Lusail International Circuit",
+      "location": "Lusail",
+      "country": "Catar",
+      "weekend": {
+        "start": "2027-12-03",
+        "end": "2027-12-05"
+      },
+      "sprint": true,
+      "sessions": [],
+      "status": "scheduled"
+    },
+    {
+      "round": 24,
+      "id": "abu-dhabi",
+      "name": "GP de Abu Dabi",
+      "circuit": "Yas Marina Circuit",
+      "location": "Abu Dabi",
+      "country": "Emiratos Árabes Unidos",
+      "weekend": {
+        "start": "2027-12-10",
+        "end": "2027-12-12"
+      },
+      "sprint": true,
+      "sessions": [],
+      "status": "scheduled"
+    }
+  ],
+  "countrySource": "FIA 2027 calendar and official Formula 1 2027 calendar"
+}
