@@ -85,3 +85,6 @@
 
 
 .f27-season-nav{display:flex;gap:18px;flex-wrap:wrap;margin:20px 0;padding:13px 16px;border:1px solid #303b45;border-radius:9px;background:#10171e}.f27-season-nav a{color:#b9ed6c;text-decoration:none;font-weight:700}.f27-season-nav a:last-child{color:#9caab5}
+
+/* Atribución visible de las fotografías de la parrilla. */
+.f27-photo-credit{position:absolute;z-index:3;left:8px;right:8px;bottom:7px;width:max-content;max-width:calc(100% - 16px);overflow:hidden;padding:5px 7px;border:1px solid #ffffff24;border-radius:4px;background:#05080dcc;color:#e0e5ec;font-size:.48rem;font-weight:750;letter-spacing:.025em;text-overflow:ellipsis;white-space:nowrap;backdrop-filter:blur(6px)}
