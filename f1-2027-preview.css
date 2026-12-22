@@ -88,3 +88,34 @@
 
 /* Atribución visible de las fotografías de la parrilla. */
 .f27-photo-credit{position:absolute;z-index:3;left:8px;right:8px;bottom:7px;width:max-content;max-width:calc(100% - 16px);overflow:hidden;padding:5px 7px;border:1px solid #ffffff24;border-radius:4px;background:#05080dcc;color:#e0e5ec;font-size:.48rem;font-weight:750;letter-spacing:.025em;text-overflow:ellipsis;white-space:nowrap;backdrop-filter:blur(6px)}
+
+
+/* RACING PULSE · identidad visual unificada F1 2027 */
+:root{--rp-red:#ff3b35;--rp-orange:#ff6a00;--rp-ink:#08090d;--rp-panel:#11141b;--rp-line:#ffffff1c;--rp-muted:#9ba3af;--f27-red:var(--rp-red);--f27-cyan:var(--rp-orange)}
+.f1-2027-page{background-color:var(--rp-ink);background-image:radial-gradient(ellipse at 8% 0%,#ff3b3522,transparent 34rem),radial-gradient(ellipse at 92% 18%,#ff6a0017,transparent 34rem),linear-gradient(180deg,#0b0c11,#08090d 68%,#0d0e13)}
+.f27-main{max-width:1480px}
+.f27-hero{border-color:#ff563b55;background-image:linear-gradient(90deg,#08090df5 0%,#08090de0 38%,#08090d70 68%,#08090d45 100%),linear-gradient(0deg,#08090d88,transparent 45%),url("data/f1/2027/grok_1797282059161.jpg");box-shadow:0 28px 85px #000b}
+.f27-hero:after{background:linear-gradient(90deg,transparent,var(--rp-red) 22%,var(--rp-orange) 72%,transparent)}
+.f27-kicker span{background:var(--rp-orange);box-shadow:0 0 16px var(--rp-orange)}
+.f27-season,.f27-overline{color:#ff765c}
+.f27-hero h1 em{color:var(--rp-red)}
+.f27-ring{border-color:#ff593d66;box-shadow:0 0 0 22px #ff3b350c,0 0 0 50px #ff6a0008,0 0 80px #ff3b3528}
+.f27-ring:before{border-color:#ff6a0066}
+.f27-hero-art{opacity:.5}
+.f27-toolbar h2{color:#f5f6f8}
+.f27-search:focus-within,.f27-select-label:focus-within{border-color:var(--rp-orange);box-shadow:0 0 0 3px #ff6a0025}
+.f27-team{border-color:#ffffff20;background:linear-gradient(145deg,#17191f,#0b0c11)}
+.f27-team-head{background:linear-gradient(90deg,color-mix(in srgb,var(--team-accent) 15%,transparent),#ff3b3508 55%,transparent)}
+.f27-driver{background:#0b0d12}
+.f27-driver-visual{background:radial-gradient(ellipse at 50% 80%,color-mix(in srgb,var(--team-accent) 20%,#ff3b3510),transparent 68%),linear-gradient(145deg,#25232a,#0b0d12 75%)}
+.f27-driver-open{color:#ff765c}
+.f27-note{border-color:#ff6a0033;background:linear-gradient(100deg,#ff3b3510,#ff6a0008)}
+.f27-note>span{background:#ff6a0025;color:#ff8a45}
+.f27-driver-link:focus-visible{outline-color:var(--rp-orange)}
+.f27-season-nav{border-color:#ff563b38;background:linear-gradient(100deg,#171217,#101116)}
+.f27-season-nav a{color:#ff8a45}
+.f27-season-nav a:last-child{color:#a7adb7}
+.f27-photo-credit{border-color:#ff6a0050}
+@media(max-width:850px){.f27-hero{background-position:58% center}}
+@media(max-width:560px){.f27-hero{background-position:61% center}}
+

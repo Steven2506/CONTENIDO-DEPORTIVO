@@ -27,3 +27,25 @@
 .fa-credits{display:grid;gap:8px;margin-top:22px;padding:15px 3px;border-top:1px solid #ffffff16;color:#75847b;font-size:.61rem;line-height:1.65}.fa-credits p{margin:0}.fa-credits a{color:#bce987;text-decoration:underline;text-underline-offset:2px}
 @media(max-width:850px){.fa-hero-grid{grid-template-columns:1fr .8fr;min-height:510px}.fa-portrait-wrap{min-height:510px}.fa-portrait{max-height:510px}.fa-copy{padding:35px 22px}.fa-teamline{margin-top:40px}.fa-stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.fa-season{grid-template-columns:1fr}.fa-season-metrics>div:first-child{border-left:0}}
 @media(max-width:600px){.fa-main{padding:14px 12px 48px}.fa-hero{border-radius:16px}.fa-hero-grid{display:flex;flex-direction:column;min-height:0}.fa-copy{padding:25px 20px 20px}.fa-teamline{margin-top:28px;font-size:.56rem}.fa-number{font-size:6.5rem;margin-bottom:-13px}.fa-copy h1{font-size:clamp(3.2rem,14vw,5rem)}.fa-intro{font-size:.83rem;margin:18px 0}.fa-champion{margin-top:18px}.fa-portrait-wrap{min-height:350px;height:350px;order:-1}.fa-portrait{height:350px;max-height:350px;object-position:center 24%;width:100%;object-fit:cover}.fa-orbit{width:270px;top:8%}.fa-orbit-two{width:210px;top:18%}.fa-portrait-mark{font-size:8rem;bottom:8%}.fa-photo-credit{font-size:.48rem;left:10px;bottom:9px}.fa-hero-foot{padding:11px 12px;font-size:.48rem;letter-spacing:.08em}.fa-section{margin-top:42px}.fa-section-head{align-items:flex-start;flex-direction:column;gap:8px}.fa-stats-grid{gap:8px}.fa-stat{min-height:118px;padding:15px}.fa-stat strong{font-size:2.6rem}.fa-stat small{font-size:.61rem}.fa-season{gap:18px;margin-top:34px;padding:20px}.fa-season-metrics{grid-template-columns:repeat(2,1fr)}.fa-season-metrics>div{padding:12px;border-left:1px solid #ffffff1b}.fa-season-metrics>div:nth-child(odd){border-left:0}.fa-timeline-line{left:77px}.fa-timeline article{grid-template-columns:62px 1fr;gap:30px;padding-bottom:23px}.fa-timeline article:before{left:73px}.fa-year{font-size:.65rem}.fa-bottom{align-items:flex-start;flex-direction:column;margin-top:40px}.fa-back{width:100%;text-align:center;box-sizing:border-box}.fa-credits{font-size:.58rem}}
+
+
+/* RACING PULSE · perfil de Fernando Alonso */
+:root{--rp-red:#ff3b35;--rp-orange:#ff6a00}
+.f27-driver-page{background:#08090d;color:#f5f6f8;background-image:radial-gradient(ellipse at 82% 0%,#ff6a001c,transparent 36rem),linear-gradient(180deg,#0b0c11,#08090d 55%,#0d0e13)}
+.fa-breadcrumb a{color:#ff9257}
+.fa-hero{border-color:#ff6a0050;background:linear-gradient(112deg,#191419,#0b0c11 53%,#090a0f)}
+.fa-kicker,.fa-overline{color:#ff8a45}
+.fa-kicker span{background:var(--rp-red);box-shadow:0 0 15px var(--rp-red)}
+.fa-teamline i{background:var(--rp-orange);box-shadow:0 0 16px var(--rp-orange)}
+.fa-number,.fa-champion>strong,.fa-champion b,.fa-stat-feature strong,.fa-season-metrics strong,.fa-year,.fa-highlight,.fa-current h3{color:#ff8a45}
+.fa-portrait-wrap{background:radial-gradient(ellipse at 50% 63%,#ff6a0033,transparent 55%),linear-gradient(140deg,#21191c,#090a0f 72%)}
+.fa-orbit{border-color:#ff6a0050;box-shadow:0 0 0 24px #ff3b350b,0 0 0 55px #ff6a0008}
+.fa-orbit-two{border-color:#ff6a0060}
+.fa-stat,.fa-stat-feature{border-color:#ffffff20;background:linear-gradient(145deg,#191a20,#0c0d12)}
+.fa-stat-feature{border-color:#ff6a0050}
+.fa-season{border-color:#ff6a0033;background:linear-gradient(105deg,#1b171b,#0b0c11)}
+.fa-timeline-line{background:linear-gradient(#ff6a00aa,#ff3b35 70%,transparent)}
+.fa-timeline article:before{border-color:#ff8a45;box-shadow:0 0 13px #ff6a0055}
+.fa-bottom{border-color:#ff6a0040;background:radial-gradient(ellipse at 80% 50%,#ff6a0018,transparent 55%),#111217}
+.fa-back{border-color:#ff6a0060;color:#ffb17e}
+.fa-credits a{color:#ff9a68}
