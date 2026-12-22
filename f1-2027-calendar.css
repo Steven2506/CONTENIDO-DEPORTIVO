@@ -27,3 +27,38 @@
 @media(max-width:600px){.f27-session-times{padding:10px 9px}.f27-session-heading,.f27-session-row{grid-template-columns:minmax(0,1.2fr) minmax(48px,.7fr) minmax(48px,.7fr);gap:5px}}
 
 .f27-session-note a{color:#c5f18a;text-decoration:underline;text-underline-offset:2px}
+
+
+/* RACING PULSE · calendario y tarjetas de Gran Premio */
+:root{--rp-red:#ff3b35;--rp-orange:#ff6a00;--rp-line:#ffffff1c}
+.f1-2027-calendar-page{background:#08090d;color:#f5f6f8}
+.f27-calendar-main{max-width:1320px}
+.f27-calendar-hero{border-color:#ff563b55;background:radial-gradient(ellipse at 84% 24%,#ff6a0028 0,transparent 40%),radial-gradient(ellipse at 10% 100%,#ff3b3518,transparent 45%),linear-gradient(125deg,#191318,#090a0f 68%);box-shadow:0 26px 75px #0008}
+.f27-calendar-hero:after{border-color:#ff6a0050;box-shadow:0 0 0 45px #ff3b350c,0 0 0 90px #ff6a0008}
+.f27-calendar-kicker,.f27-calendar-overline{color:#ff765c}
+.f27-calendar-hero h1 em{color:var(--rp-red)}
+.f27-calendar-stats span{border-color:#ffffff25;background:#ffffff06}
+.f27-calendar-feature{border-color:#ff6a0055;background:#0b0c11e8}
+.f27-calendar-feature span{color:#ff8a45}
+.f27-calendar-feature-line{background:linear-gradient(90deg,var(--rp-red),var(--rp-orange),transparent)}
+.f27-calendar-search:focus-within,.f27-calendar-filter:focus-within{border-color:var(--rp-orange);box-shadow:0 0 0 3px #ff6a0025}
+.f27-calendar-grid{gap:16px}
+.f27-round-card{border-color:#ffffff20;background:linear-gradient(145deg,#191a20,#0c0d12);box-shadow:0 12px 30px #0005}
+.f27-round-card:hover{border-color:#ff6a00;box-shadow:0 16px 36px #0008;transform:translateY(-3px)}
+.f27-round-number{color:#ff765c}
+.f27-round-sprint{background:#ff6a001c;color:#ff9a55;border:1px solid #ff6a0040}
+.f27-round-card h3{color:#f6f6f7}
+.f27-round-date{border-color:#ffffff18}
+.f27-round-date svg,.f27-calendar-legend i{color:var(--rp-orange);background:var(--rp-orange);box-shadow:0 0 12px #ff6a0088}
+.f27-calendar-legend i{background:var(--rp-orange)}
+.f27-calendar-footnote{border-color:#ff6a0035;background:#151116}
+.f27-calendar-footnote>span{background:var(--rp-orange);color:#160b05}
+.f27-calendar-bottom-nav a,.f27-season-nav a{color:#ff8a45}
+.f27-google-calendar{border-color:#ff6a0055;background:#ff6a0014;color:#ff9a55}
+.f27-google-calendar:hover,.f27-google-calendar:focus-visible{background:#ff6a0028;border-color:#ff6a00;color:#ffd0ad}
+.f27-google-calendar:focus-visible{outline-color:var(--rp-orange)}
+.f27-session-times{border-color:#ffffff20;background:#090a0f}
+.f27-session-row>strong:last-child,.f27-session-note a{color:#ff9a55}
+.f27-inline-note{color:#a4a9b2}
+@media(max-width:600px){.f27-calendar-main{padding-top:18px}}
+
