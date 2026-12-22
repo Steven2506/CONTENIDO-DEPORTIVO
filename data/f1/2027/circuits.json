@@ -110,7 +110,7 @@
           "https://www.bahraingp.com/blog/events/bahrain-gp-history/",
           "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
         ],
-        "quality_note": "Direcciones ajustadas a la ficha oficial del circuito (9 derechas y 6 izquierdas). Categorías de velocidad calculadas con telemetría de clasificación 2025.",
+        "quality_note": "Direcciones calculadas a partir de la curvatura de la línea central y marcadores de curva; en los circuitos con recuento publicado por el operador/FIA se prioriza esa especificación. Categorías de velocidad calculadas con telemetría de clasificación.",
         "speed_source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
         "direction_source": "https://www.bahraingp.com/blog/events/bahrain-gp-history/"
       }
@@ -225,7 +225,7 @@
           "https://www.formula1.com/en/racing/2027/saudi-arabia",
           "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
         ],
-        "quality_note": "Categorías calculadas con velocidad mínima registrada en los puntos de curva de la vuelta rápida de referencia; los umbrales son una convención analítica, no una clasificación oficial FIA.",
+        "quality_note": "Direcciones calculadas a partir de la curvatura de la línea central y marcadores de curva; en los circuitos con recuento publicado por el operador/FIA se prioriza esa especificación. Categorías de velocidad calculadas con telemetría de clasificación.",
         "speed_source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
         "direction_source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
       }
@@ -359,7 +359,7 @@
           "https://www.formula1.com/en/racing/2027/australia",
           "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
         ],
-        "quality_note": "Categorías calculadas con velocidad mínima registrada en los puntos de curva de la vuelta rápida de referencia; los umbrales son una convención analítica, no una clasificación oficial FIA.",
+        "quality_note": "Direcciones calculadas a partir de la curvatura de la línea central y marcadores de curva; en los circuitos con recuento publicado por el operador/FIA se prioriza esa especificación. Categorías de velocidad calculadas con telemetría de clasificación.",
         "speed_source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
         "direction_source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
       }
@@ -493,7 +493,7 @@
           "https://www.formula1.com/en/racing/2027/japan",
           "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
         ],
-        "quality_note": "Categorías calculadas con velocidad mínima registrada en los puntos de curva de la vuelta rápida de referencia; los umbrales son una convención analítica, no una clasificación oficial FIA.",
+        "quality_note": "Direcciones calculadas a partir de la curvatura de la línea central y marcadores de curva; en los circuitos con recuento publicado por el operador/FIA se prioriza esa especificación. Categorías de velocidad calculadas con telemetría de clasificación.",
         "speed_source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
         "direction_source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
       }
@@ -632,7 +632,7 @@
           "https://www.formula1.com/en/racing/2027/china",
           "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
         ],
-        "quality_note": "Categorías calculadas con velocidad mínima registrada en los puntos de curva de la vuelta rápida de referencia; los umbrales son una convención analítica, no una clasificación oficial FIA.",
+        "quality_note": "Direcciones calculadas a partir de la curvatura de la línea central y marcadores de curva; en los circuitos con recuento publicado por el operador/FIA se prioriza esa especificación. Categorías de velocidad calculadas con telemetría de clasificación.",
         "speed_source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
         "direction_source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
       }
@@ -771,7 +771,7 @@
           "https://www.formula1.com/en/racing/2027/miami",
           "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
         ],
-        "quality_note": "Categorías calculadas con velocidad mínima registrada en los puntos de curva de la vuelta rápida de referencia; los umbrales son una convención analítica, no una clasificación oficial FIA.",
+        "quality_note": "Direcciones calculadas a partir de la curvatura de la línea central y marcadores de curva; en los circuitos con recuento publicado por el operador/FIA se prioriza esa especificación. Categorías de velocidad calculadas con telemetría de clasificación.",
         "speed_source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
         "direction_source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
       }
@@ -906,7 +906,7 @@
           "https://www.formula1.com/en/racing/2027/canada",
           "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
         ],
-        "quality_note": "Categorías calculadas con velocidad mínima registrada en los puntos de curva de la vuelta rápida de referencia; los umbrales son una convención analítica, no una clasificación oficial FIA.",
+        "quality_note": "Direcciones calculadas a partir de la curvatura de la línea central y marcadores de curva; en los circuitos con recuento publicado por el operador/FIA se prioriza esa especificación. Categorías de velocidad calculadas con telemetría de clasificación.",
         "speed_source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
         "direction_source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
       }
@@ -1036,7 +1036,7 @@
           "https://www.formula1.com/en/racing/2027/monaco",
           "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
         ],
-        "quality_note": "Categorías calculadas con velocidad mínima registrada en los puntos de curva de la vuelta rápida de referencia; los umbrales son una convención analítica, no una clasificación oficial FIA.",
+        "quality_note": "Direcciones calculadas a partir de la curvatura de la línea central y marcadores de curva; en los circuitos con recuento publicado por el operador/FIA se prioriza esa especificación. Categorías de velocidad calculadas con telemetría de clasificación.",
         "speed_source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
         "direction_source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
       }
@@ -1172,8 +1172,8 @@
       "direction": null,
       "turns": {
         "total": 18,
-        "right": 11,
-        "left": 7
+        "right": 10,
+        "left": 8
       },
       "drs_zones": [],
       "overtaking_zones": [],
@@ -1248,8 +1248,8 @@
       "race_statistics_reference_year": 2026,
       "analysis": {
         "curve_directions": {
-          "right": 11,
-          "left": 7
+          "right": 10,
+          "left": 8
         },
         "curve_types": {
           "fast": 10,
@@ -1272,7 +1272,7 @@
           }
         ],
         "basis": "telemetry_and_geometry",
-        "direction_method": "signed_curvature_from_multiviewer_centreline",
+        "direction_method": "published_operator_specification",
         "speed_method": "minimum_corner_speed_at_numbered_turn_markers",
         "speed_thresholds_kph": {
           "fast_min": 200,
@@ -1284,11 +1284,12 @@
         "source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
         "supporting_sources": [
           "https://www.formula1.com/en/racing/2027/great-britain",
-          "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
+          "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
+          "https://msvstatic.blob.core.windows.net/documents/BTC%20Silverstone%202024%20info%20250724.pdf#page=8"
         ],
-        "quality_note": "Categorías calculadas con velocidad mínima registrada en los puntos de curva de la vuelta rápida de referencia; los umbrales son una convención analítica, no una clasificación oficial FIA.",
+        "quality_note": "Direcciones calculadas a partir de la curvatura de la línea central y marcadores de curva; en los circuitos con recuento publicado por el operador/FIA se prioriza esa especificación. Categorías de velocidad calculadas con telemetría de clasificación.",
         "speed_source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
-        "direction_source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
+        "direction_source": "https://msvstatic.blob.core.windows.net/documents/BTC%20Silverstone%202024%20info%20250724.pdf#page=8"
       }
     },
     {
@@ -1423,7 +1424,7 @@
           "https://www.formula1.com/en/racing/2027/austria",
           "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
         ],
-        "quality_note": "Categorías calculadas con velocidad mínima registrada en los puntos de curva de la vuelta rápida de referencia; los umbrales son una convención analítica, no una clasificación oficial FIA.",
+        "quality_note": "Direcciones calculadas a partir de la curvatura de la línea central y marcadores de curva; en los circuitos con recuento publicado por el operador/FIA se prioriza esa especificación. Categorías de velocidad calculadas con telemetría de clasificación.",
         "speed_source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
         "direction_source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
       }
@@ -1562,7 +1563,7 @@
           "https://www.formula1.com/en/racing/2027/belgium",
           "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
         ],
-        "quality_note": "Categorías calculadas con velocidad mínima registrada en los puntos de curva de la vuelta rápida de referencia; los umbrales son una convención analítica, no una clasificación oficial FIA.",
+        "quality_note": "Direcciones calculadas a partir de la curvatura de la línea central y marcadores de curva; en los circuitos con recuento publicado por el operador/FIA se prioriza esa especificación. Categorías de velocidad calculadas con telemetría de clasificación.",
         "speed_source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
         "direction_source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
       }
@@ -1697,7 +1698,7 @@
           "https://www.formula1.com/en/racing/2027/hungary",
           "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
         ],
-        "quality_note": "Categorías calculadas con velocidad mínima registrada en los puntos de curva de la vuelta rápida de referencia; los umbrales son una convención analítica, no una clasificación oficial FIA.",
+        "quality_note": "Direcciones calculadas a partir de la curvatura de la línea central y marcadores de curva; en los circuitos con recuento publicado por el operador/FIA se prioriza esa especificación. Categorías de velocidad calculadas con telemetría de clasificación.",
         "speed_source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
         "direction_source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
       }
@@ -1836,7 +1837,7 @@
           "https://www.formula1.com/en/racing/2027/italy",
           "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
         ],
-        "quality_note": "Categorías calculadas con velocidad mínima registrada en los puntos de curva de la vuelta rápida de referencia; los umbrales son una convención analítica, no una clasificación oficial FIA.",
+        "quality_note": "Direcciones calculadas a partir de la curvatura de la línea central y marcadores de curva; en los circuitos con recuento publicado por el operador/FIA se prioriza esa especificación. Categorías de velocidad calculadas con telemetría de clasificación.",
         "speed_source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
         "direction_source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
       }
@@ -1974,7 +1975,7 @@
           "https://www.formula1.com/en/racing/2027/spain",
           "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
         ],
-        "quality_note": "Categorías calculadas con velocidad mínima registrada en los puntos de curva de la vuelta rápida de referencia; los umbrales son una convención analítica, no una clasificación oficial FIA.",
+        "quality_note": "Direcciones calculadas a partir de la curvatura de la línea central y marcadores de curva; en los circuitos con recuento publicado por el operador/FIA se prioriza esa especificación. Categorías de velocidad calculadas con telemetría de clasificación.",
         "speed_source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
         "direction_source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
       }
@@ -2085,7 +2086,7 @@
           "https://www.formula1.com/en/racing/2027/azerbaijan",
           "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
         ],
-        "quality_note": "Categorías calculadas con velocidad mínima registrada en los puntos de curva de la vuelta rápida de referencia; los umbrales son una convención analítica, no una clasificación oficial FIA.",
+        "quality_note": "Direcciones calculadas a partir de la curvatura de la línea central y marcadores de curva; en los circuitos con recuento publicado por el operador/FIA se prioriza esa especificación. Categorías de velocidad calculadas con telemetría de clasificación.",
         "speed_source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
         "direction_source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
       }
@@ -2334,7 +2335,7 @@
           "https://www.formula1.com/en/racing/2027/singapore",
           "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
         ],
-        "quality_note": "Categorías calculadas con velocidad mínima registrada en los puntos de curva de la vuelta rápida de referencia; los umbrales son una convención analítica, no una clasificación oficial FIA.",
+        "quality_note": "Direcciones calculadas a partir de la curvatura de la línea central y marcadores de curva; en los circuitos con recuento publicado por el operador/FIA se prioriza esa especificación. Categorías de velocidad calculadas con telemetría de clasificación.",
         "speed_source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
         "direction_source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
       }
@@ -2469,7 +2470,7 @@
           "https://www.formula1.com/en/racing/2027/united-states",
           "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
         ],
-        "quality_note": "Categorías calculadas con velocidad mínima registrada en los puntos de curva de la vuelta rápida de referencia; los umbrales son una convención analítica, no una clasificación oficial FIA.",
+        "quality_note": "Direcciones calculadas a partir de la curvatura de la línea central y marcadores de curva; en los circuitos con recuento publicado por el operador/FIA se prioriza esa especificación. Categorías de velocidad calculadas con telemetría de clasificación.",
         "speed_source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
         "direction_source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
       }
@@ -2608,7 +2609,7 @@
           "https://www.formula1.com/en/racing/2027/mexico",
           "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
         ],
-        "quality_note": "Categorías calculadas con velocidad mínima registrada en los puntos de curva de la vuelta rápida de referencia; los umbrales son una convención analítica, no una clasificación oficial FIA.",
+        "quality_note": "Direcciones calculadas a partir de la curvatura de la línea central y marcadores de curva; en los circuitos con recuento publicado por el operador/FIA se prioriza esa especificación. Categorías de velocidad calculadas con telemetría de clasificación.",
         "speed_source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
         "direction_source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
       }
@@ -2743,7 +2744,7 @@
           "https://www.formula1.com/en/racing/2027/brazil",
           "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
         ],
-        "quality_note": "Categorías calculadas con velocidad mínima registrada en los puntos de curva de la vuelta rápida de referencia; los umbrales son una convención analítica, no una clasificación oficial FIA.",
+        "quality_note": "Direcciones calculadas a partir de la curvatura de la línea central y marcadores de curva; en los circuitos con recuento publicado por el operador/FIA se prioriza esa especificación. Categorías de velocidad calculadas con telemetría de clasificación.",
         "speed_source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
         "direction_source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
       }
@@ -2882,7 +2883,7 @@
           "https://www.formula1.com/en/racing/2027/las-vegas",
           "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
         ],
-        "quality_note": "Categorías calculadas con velocidad mínima registrada en los puntos de curva de la vuelta rápida de referencia; los umbrales son una convención analítica, no una clasificación oficial FIA.",
+        "quality_note": "Direcciones calculadas a partir de la curvatura de la línea central y marcadores de curva; en los circuitos con recuento publicado por el operador/FIA se prioriza esa especificación. Categorías de velocidad calculadas con telemetría de clasificación.",
         "speed_source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
         "direction_source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
       }
@@ -3019,7 +3020,7 @@
           "https://www.formula1.com/en/racing/2027/qatar",
           "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
         ],
-        "quality_note": "Categorías calculadas con velocidad mínima registrada en los puntos de curva de la vuelta rápida de referencia; los umbrales son una convención analítica, no una clasificación oficial FIA.",
+        "quality_note": "Direcciones calculadas a partir de la curvatura de la línea central y marcadores de curva; en los circuitos con recuento publicado por el operador/FIA se prioriza esa especificación. Categorías de velocidad calculadas con telemetría de clasificación.",
         "speed_source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
         "direction_source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
       }
@@ -3154,7 +3155,7 @@
           "https://www.formula1.com/en/racing/2027/united-arab-emirates",
           "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
         ],
-        "quality_note": "Categorías calculadas con velocidad mínima registrada en los puntos de curva de la vuelta rápida de referencia; los umbrales son una convención analítica, no una clasificación oficial FIA.",
+        "quality_note": "Direcciones calculadas a partir de la curvatura de la línea central y marcadores de curva; en los circuitos con recuento publicado por el operador/FIA se prioriza esa especificación. Categorías de velocidad calculadas con telemetría de clasificación.",
         "speed_source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
         "direction_source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
       }
