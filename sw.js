@@ -15,7 +15,7 @@ const APP_SHELL=[
   "./f1-2027-circuit.css?v=2",
   "./f1-2027-circuit.js?v=2",
   "./data/f1/2027/circuits.json",
-  "./f1-2027-calendar.css?v=4",
+  "./f1-2027-calendar.css?v=5",
   "./f1-2027-calendar.js?v=5",
   "./data/f1/2027/calendar.json",
   "./F1-2027-fernando-alonso.html",
