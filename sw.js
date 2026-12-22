@@ -1,6 +1,6 @@
 "use strict";
 
-const CACHE_VERSION="wolfgames-pwa-20261222-f1-circuit-dna2";
+const CACHE_VERSION="wolfgames-pwa-20261222-f1-high-priority1";
 const SHELL_CACHE=`${CACHE_VERSION}-shell`;
 const RUNTIME_CACHE=`${CACHE_VERSION}-runtime`;
 const APP_SHELL=[
@@ -16,13 +16,13 @@ const APP_SHELL=[
   "./f1-2027-circuit.js?v=2",
   "./data/f1/2027/circuits.json",
   "./f1-2027-calendar.css?v=4",
-  "./f1-2027-calendar.js?v=4",
+  "./f1-2027-calendar.js?v=5",
   "./data/f1/2027/calendar.json",
   "./F1-2027-fernando-alonso.html",
   "./f1-2027-driver.css?v=1",
   "./f1-2027-driver.js?v=1",
   "./f1-2027-preview.css?v=4",
-  "./f1-2027-preview.js?v=5",
+  "./f1-2027-preview.js?v=6",
   "./f1-2027-driver-profile.css?v=1",
   "./f1-2027-driver-profile.js?v=1",
   "./F1-2027-kimi-antonelli.html",
