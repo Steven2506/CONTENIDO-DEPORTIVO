@@ -4,7 +4,7 @@ const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 const value=(v,unit="")=>v===null||v===undefined||v===""?"Por verificar":esc(v)+unit;
 const fmt=(v,d=3)=>v===null||v===undefined?"Por verificar":Number(v).toFixed(d).replace(".",",");
 const id=new URLSearchParams(location.search).get("id");
-const metric=(label,val,unit="")=>'<article class="f27-dna-metric"><span>'+label+'</span><strong>'+value(val,unit)+'</strong></article>';
+const metric=(label,val)=>'<article class="f27-dna-metric"><span>'+label+'</span><strong>'+value(val)+'</strong></article>';
 function renderSectors(c){
  const sectors=c.sectors||[];
  $("f27-circuit-sector-note").textContent="Longitudes y referencias publicadas en documentación FIA/F1. La temporada de referencia se indica en cada sector.";
@@ -16,12 +16,14 @@ function renderDNA(c){
   metric("Curvas totales",c.turns?.total),
   metric("A derechas",dirs.right),
   metric("A izquierdas",dirs.left),
-  metric("Rápidas",types.fast),
-  metric("Velocidad media",types.medium),
-  metric("Lentas",types.slow),
+  metric("Rápidas · ≥200 km/h",types.fast),
+  metric("Medias · 120–199 km/h",types.medium),
+  metric("Lentas · <120 km/h",types.slow),
   metric("Puntos de adelantamiento",a.overtaking_points)
  ].join("");
- $("f27-circuit-dna-note").textContent="Los recuentos direccionales, la clasificación por velocidad y los puntos de adelantamiento se incorporarán tras contrastarlos con planos y documentación técnica de cada configuración. No se estiman a partir de una imagen.";
+ const locations=a.overtaking_locations||[];
+ $("f27-circuit-overtaking").innerHTML=locations.map(x=>'<article class="f27-overtake-card"><strong>'+esc(x.turn)+'</strong><span>'+esc(x.reason)+'</span></article>').join("");
+ $("f27-circuit-dna-note").textContent=(a.quality_note||"")+ " Referencia: "+(a.reference_season||"sin año")+" · "+(a.reference_session||"sesión no especificada")+". Los puntos de adelantamiento son una selección técnica de oportunidades principales, no una cifra oficial de la FIA.";
 }
 async function init(){
  try{
