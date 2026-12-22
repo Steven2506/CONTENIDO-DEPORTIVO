@@ -1,6 +1,6 @@
 "use strict";
 
-const CACHE_VERSION="wolfgames-pwa-20261222-race-control4";
+const CACHE_VERSION="wolfgames-pwa-20261222-unified-ui1";
 const SHELL_CACHE=`${CACHE_VERSION}-shell`;
 const RUNTIME_CACHE=`${CACHE_VERSION}-runtime`;
 const APP_SHELL=[
@@ -59,6 +59,7 @@ const APP_SHELL=[
   "./widgets/wolfgames-agenda.json",
   "./widgets/wolfgames-agenda.svg",
   "./diseno.css?v=20261102-connectivity-health1",
+  "./wolfgames-ui.css?v=20261222-ui1",
   "./f1.css",
   "./f1-home.css",
   "./motogp-home-card.css",
