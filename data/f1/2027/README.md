@@ -8,7 +8,7 @@ Esta carpeta es la fuente de datos estructurada de la temporada 2027. Se mantien
 - `calendar.json`: 24 Grandes Premios, fechas oficiales de fin de semana y fines de semana Sprint.
 - `teams.json`: fichas de las 11 escuderías de la parrilla 2027, con datos pendientes identificados y fuentes asociadas.
 - `drivers.json`: fichas de los 22 pilotos de la parrilla 2027, con estadísticas y datos biográficos sujetos a su nivel de verificación.
-- `circuits.json`: ficha técnica de los 24 trazados, con mapas oficiales F1 2027 enlazados, clasificación del tipo de circuito, descripción técnica resumida, estadísticas históricas y fuentes. Los mapas se referencian desde media.formula1.com y no se copian al repositorio; comprobar los términos de uso antes de alojar copias locales. Las cifras no corroboradas siguen en `null`.
+- `circuits.json`: ficha técnica de los 24 trazados, con mapas oficiales F1 2027 enlazados, perfil técnico, estadísticas históricas, fuentes internas y estructura `analysis` para el futuro análisis cuantitativo de cada circuito. Los mapas se referencian desde media.formula1.com y no se copian al repositorio; comprobar los términos de uso antes de alojar copias locales. Las cifras no corroboradas siguen en `null`.
 - `standings.json`: clasificación de pilotos y constructores, con espacio para snapshots por ronda.
 - `results.json`: resultados por Gran Premio y sesión.
 
@@ -19,7 +19,7 @@ Esta carpeta es la fuente de datos estructurada de la temporada 2027. Se mantien
 - Las fichas admiten `sources` y `verificationStatus` para poder auditar cada dato.
 - Valores desconocidos: `null` o listas vacías. No introducir ceros como sustituto de información pendiente.
 - Récord oficial de carrera y récord absoluto de vuelta son campos distintos.
-- Curvas a derecha e izquierda se cuentan según la configuración exacta de trazado utilizada por F1 en 2027.
+- Curvas a derecha e izquierda, categorías de velocidad y puntos de adelantamiento solo se publican cuando existe una base técnica verificable para la configuración exacta. La estructura `analysis` mantiene `null` mientras no se haya completado esa auditoría; no se infieren cifras mirando únicamente el mapa.
 - Zonas de adelantamiento y DRS se separan: no son conceptos equivalentes.
 
 ## Imágenes de circuitos
