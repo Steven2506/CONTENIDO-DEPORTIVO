@@ -30,7 +30,7 @@ const sessionRows=e=>{
 const timeMarkup=e=>{
  const rows=sessionRows(e);
  if(!rows.length)return '<p class="f27-session-pending">Horarios pendientes de verificación.</p>';
- return '<div class="f27-session-times" aria-label="Horarios oficiales de las sesiones"><div class="f27-session-heading"><span>SESIÓN</span><span>HORA LOCAL</span><span>ESPAÑA</span></div>'+rows.map(r=>'<div class="f27-session-row"><span><strong>'+r.label+'</strong><small>'+r.day+'</small></span><strong>'+r.time+'</strong><strong>'+madridTime(r.date,r.time,e.timezone)+'</strong></div>').join("")+'<p class="f27-session-note">Horarios oficiales · hora del circuito y hora peninsular española.</p></div>';
+ return '<div class="f27-session-times" aria-label="Horarios oficiales de las sesiones"><div class="f27-session-heading"><span>SESIÓN</span><span>HORA LOCAL</span><span>ESPAÑA</span></div>'+rows.map(r=>'<div class="f27-session-row"><span><strong>'+r.label+'</strong><small>HORA OFICIAL</small></span><strong>'+r.time+'</strong><strong>'+madridTime(r.date,r.time,e.timezone)+'</strong></div>').join("")+'<p class="f27-session-note">Horarios oficiales · hora del circuito y hora peninsular española. '+(sessionTimesSourceUrl?'<a href="'+esc(sessionTimesSourceUrl)+'" target="_blank" rel="noopener noreferrer">Fuente oficial</a>':'')+'</p></div>';
 };
 const googleCalendarUrl=e=>{
  const addOneDay=iso=>addDays(iso,1).replace(/-/g,"");
