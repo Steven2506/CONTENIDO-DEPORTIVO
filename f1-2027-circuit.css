@@ -37,3 +37,46 @@
 .f27-google-calendar{border-color:#ff6a0055;background:#ff6a0014;color:#ff9a55}
 @media(max-width:650px){.f27-circuit-hero{padding:26px 20px;border-radius:15px}}
 
+
+
+/* RACING PULSE · neutralizar herencia global violeta en fichas técnicas */
+body.f1-page.f27-circuit-page{
+  --bg:#08090c;--panel:#111216;--panel-2:#17181d;--text:#f2f1ed;--muted:#a5a7ad;
+  --purple:#ff3b35;--purple-2:#ff6a00;--blue:#ff6a00;
+  --border:#ffffff20;--shadow:0 18px 48px #0007;
+  min-height:100vh;background:#08090c!important;color:#f2f1ed;
+  background-image:radial-gradient(ellipse at 88% 4%,#ff6a0015,transparent 36rem),linear-gradient(145deg,#090a0d,#08090c 65%,#0e0f12)!important;
+  background-attachment:fixed;
+}
+.f27-circuit-page .site-header{
+  max-width:1240px;padding:15px 20px;border-bottom:1px solid #ffffff17;
+}
+.f27-circuit-page .brand-mark{background:linear-gradient(135deg,#ff3b35,#b92720);box-shadow:0 0 20px #ff3b3538}
+.f27-circuit-page .menu a:hover,.f27-circuit-page .menu a:focus-visible,.f27-circuit-page .menu a.active{background:#ff3b3518;box-shadow:inset 0 0 0 1px #ff6a0050}
+.f27-circuit-page .menu-toggle{border-color:#ffffff25;background:#111216}
+.f27-circuit-page .f27-circuit-main{color:#f2f1ed}
+.f27-circuit-page .f27-circuit-map-wrap,
+.f27-circuit-page .f27-circuit-stats article,
+.f27-circuit-page .f27-circuit-records article,
+.f27-circuit-page .f27-dna-metric,
+.f27-circuit-page .f27-sector-card,
+.f27-circuit-page .f27-overtake-card{
+  border-color:#ffffff20!important;border-radius:3px!important;
+  background:linear-gradient(145deg,#191a1f,#0d0e12)!important;
+  box-shadow:0 12px 30px #0005;
+}
+.f27-circuit-page .f27-circuit-hero{border-radius:3px}
+.f27-circuit-page .f27-circuit-stats span,
+.f27-circuit-page .f27-circuit-records span,
+.f27-circuit-page .f27-dna-metric span,
+.f27-circuit-page .f27-sector-card span{color:#92959c}
+.f27-circuit-page .f27-circuit-section h2,
+.f27-circuit-page .f27-circuit-subheading{color:#f2f1ed}
+.f27-circuit-page .f27-circuit-section li,
+.f27-circuit-page .f27-circuit-records p,
+.f27-circuit-page .f27-overtake-card span{color:#b8b9bd}
+.f27-circuit-page .f27-circuit-note{border-left:2px solid #ff6a00;background:#ff6a000d;color:#c5c5c5}
+.f27-circuit-page .f27-google-calendar{border-radius:2px;background:#ff6a0015;color:#ff9a55}
+.f27-circuit-page .f27-google-calendar:hover{background:#ff6a0025;border-color:#ff6a00;color:#ffd0ad}
+.f27-circuit-page .site-footer{border-color:#ffffff18}
+.f27-circuit-page a:focus-visible,.f27-circuit-page button:focus-visible{outline:2px solid #ff6a00;outline-offset:3px}
