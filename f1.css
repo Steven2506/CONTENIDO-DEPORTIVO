@@ -950,3 +950,16 @@
 @media(max-width:850px){
   .f1-race-control .f1-dashboard{grid-template-columns:1fr;grid-template-areas:"next" "standings" "result"}
 }
+
+/* Keep shared WOLFGAMES utilities available in the Race Control topbar */
+.f1-race-control .f1-topbar .site-header{max-width:none;min-height:64px;margin:0;padding:9px clamp(18px,3vw,42px);border:0;background:#0b0c0f;color:#f2f1ed}
+.f1-race-control .f1-topbar .brand{color:#f2f1ed;font-size:.7rem;letter-spacing:.13em}
+.f1-race-control .f1-topbar .brand-mark{width:29px;height:29px;border-radius:3px;background:linear-gradient(145deg,var(--rp-red),#a91c1b);box-shadow:0 0 16px #ff3b3535}
+.f1-race-control .f1-topbar .navbar,.f1-race-control .f1-topbar .menu-toggle{display:none}
+.f1-race-control .f1-topbar .timezone-button,
+.f1-race-control .f1-topbar .pwa-install-button,
+.f1-race-control .f1-topbar .notification-button{
+  border:1px solid #ffffff22!important;border-radius:2px!important;background:#15161a!important;color:#e5e3de!important;
+}
+.f1-race-control .f1-topbar .timezone-button{padding:7px 10px!important}
+.f1-race-control .f1-topbar .notification-button{padding:7px 10px!important}
