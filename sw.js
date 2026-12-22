@@ -1,6 +1,6 @@
 "use strict";
 
-const CACHE_VERSION="wolfgames-pwa-20261222-racing-pulse3";
+const CACHE_VERSION="wolfgames-pwa-20261222-race-control4";
 const SHELL_CACHE=`${CACHE_VERSION}-shell`;
 const RUNTIME_CACHE=`${CACHE_VERSION}-runtime`;
 const APP_SHELL=[
@@ -12,7 +12,7 @@ const APP_SHELL=[
   "./F1-2027-preview.html",
   "./F1-2027-calendar.html",
   "./F1-2027-circuit.html",
-  "./f1-2027-circuit.css?v=3",
+  "./f1-2027-circuit.css?v=4",
   "./f1-2027-circuit.js?v=2",
   "./data/f1/2027/circuits.json",
   "./f1-2027-calendar.css?v=6",
