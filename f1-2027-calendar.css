@@ -11,3 +11,19 @@
 .f27-google-calendar{display:flex;align-items:center;justify-content:center;gap:7px;margin-top:13px;padding:10px 12px;border:1px solid #536a3c;border-radius:8px;background:#a8e84a12;color:#c5f18a;text-decoration:none;font-size:.76rem;font-weight:750;transition:background .2s,border-color .2s,color .2s}
 .f27-google-calendar:hover,.f27-google-calendar:focus-visible{background:#a8e84a24;border-color:#a8e84a;color:#e0ffad}
 .f27-google-calendar:focus-visible{outline:2px solid #a8e84a;outline-offset:3px}
+
+/* Horarios oficiales 2027: hora local del circuito y conversión a España. */
+.f27-session-times{display:grid;gap:0;margin:14px 0 2px;padding:11px 10px;border:1px solid #2d3944;border-radius:9px;background:#0a1017}
+.f27-session-heading,.f27-session-row{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(52px,.7fr) minmax(52px,.7fr);gap:7px;align-items:center}
+.f27-session-heading{padding:0 2px 7px;color:#85929e;font-size:.53rem;font-weight:850;letter-spacing:.09em}
+.f27-session-row{padding:7px 2px;border-top:1px solid #ffffff12;color:#e8edf2;font-size:.72rem;font-variant-numeric:tabular-nums}
+.f27-session-row>span{display:grid;gap:2px}
+.f27-session-row>span strong{font-size:.72rem}
+.f27-session-row small{color:#8795a1;font-size:.54rem;letter-spacing:.08em}
+.f27-session-row>strong{font-size:.72rem}
+.f27-session-row>strong:last-child{color:#c5f18a}
+.f27-session-note,.f27-session-pending{margin:8px 0 0;color:#82909d;font-size:.57rem;line-height:1.45}
+.f27-session-pending{padding:10px 0}
+@media(max-width:600px){.f27-session-times{padding:10px 9px}.f27-session-heading,.f27-session-row{grid-template-columns:minmax(0,1.2fr) minmax(48px,.7fr) minmax(48px,.7fr);gap:5px}}
+
+.f27-session-note a{color:#c5f18a;text-decoration:underline;text-underline-offset:2px}
