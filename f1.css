@@ -934,3 +934,19 @@
 @media(max-width:850px){.f1-race-control .f1-app-shell{grid-template-columns:76px minmax(0,1fr)}.f1-race-control .f1-sidebar{padding:18px 9px}.f1-race-control .f1-brand{justify-content:center;padding:0 0 25px}.f1-race-control .f1-brand>span:last-child,.f1-race-control .f1-sidebar-label,.f1-race-control .f1-side-nav a:not(.is-active){font-size:0}.f1-race-control .f1-side-nav a{justify-content:center;padding:0}.f1-race-control .f1-side-nav a>span{font-size:1.1rem}.f1-race-control .f1-sidebar-bottom{justify-content:center;padding:9px 0}.f1-race-control .f1-sidebar-bottom>div{display:none}.f1-race-control #contenido{width:calc(100% - 36px)}}
 @media(max-width:650px){.f1-race-control .f1-app-shell{display:block}.f1-race-control .f1-sidebar{position:relative;top:auto;width:100%;height:auto;display:block;padding:10px 14px;border-right:0;border-bottom:1px solid #ffffff19}.f1-race-control .f1-brand{justify-content:flex-start;padding:0}.f1-race-control .f1-brand>span:last-child{display:block!important}.f1-race-control .f1-sidebar-label,.f1-race-control .f1-sidebar-bottom{display:none}.f1-race-control .f1-side-nav{display:flex;gap:5px;overflow-x:auto;margin-top:10px;padding-bottom:3px}.f1-race-control .f1-side-nav a,.f1-race-control .f1-side-nav a:not(.is-active){flex:0 0 auto;min-height:36px;padding:0 10px;font-size:.64rem;white-space:nowrap}.f1-race-control .f1-side-nav a>span{font-size:.85rem}.f1-race-control .f1-topbar{position:relative;min-height:48px;padding:0 16px}.f1-race-control .f1-topbar-status{font-size:0}.f1-race-control #contenido{width:calc(100% - 28px);padding-top:18px}.f1-race-control .f1-hero-grid{grid-template-columns:1fr;gap:28px}.f1-race-control .f1-hero h1{font-size:clamp(3.3rem,15vw,5.5rem)}.f1-race-control .f1-telemetry{max-width:440px;transform:none}.f1-race-control .f1-dashboard{grid-template-columns:1fr}.f1-race-control .f1-next-card{grid-column:auto}.f1-race-control .f1-2027-launch{grid-template-columns:1fr;gap:20px}.f1-race-control .f1-2027-launch-link{width:fit-content}.f1-race-control .f1-section-heading{align-items:flex-start;flex-direction:column}}
 @media(prefers-reduced-motion:no-preference){.f1-race-control .f1-side-nav a{transition:background .18s,border-color .18s,color .18s}.f1-race-control .f1-hero:before{animation:rp-race-grid 22s linear infinite alternate}@keyframes rp-race-grid{from{transform:translateX(-1%)}to{transform:translateX(1%)}}}
+
+/* Dashboard composition: next race + championship, latest result as secondary panel */
+.f1-race-control .f1-dashboard{
+  grid-template-columns:minmax(280px,.82fr) minmax(390px,1.28fr);
+  grid-template-areas:"next standings" "result standings";
+  align-items:stretch;
+}
+.f1-race-control .f1-next-card{grid-area:next}
+.f1-race-control .f1-side-card:not(.f1-result-card){grid-area:standings}
+.f1-race-control .f1-result-card{grid-area:result}
+@media(max-width:1250px){
+  .f1-race-control .f1-dashboard{grid-template-columns:minmax(260px,.9fr) minmax(320px,1.1fr);grid-template-areas:"next standings" "result standings"}
+}
+@media(max-width:850px){
+  .f1-race-control .f1-dashboard{grid-template-columns:1fr;grid-template-areas:"next" "standings" "result"}
+}
