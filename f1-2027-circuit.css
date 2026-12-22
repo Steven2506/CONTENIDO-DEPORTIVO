@@ -80,3 +80,7 @@ body.f1-page.f27-circuit-page{
 .f27-circuit-page .f27-google-calendar:hover{background:#ff6a0025;border-color:#ff6a00;color:#ffd0ad}
 .f27-circuit-page .site-footer{border-color:#ffffff18}
 .f27-circuit-page a:focus-visible,.f27-circuit-page button:focus-visible{outline:2px solid #ff6a00;outline-offset:3px}
+
+.f27-circuit-page .timezone-button,.f27-circuit-page .pwa-install-button,.f27-circuit-page .notification-button{
+  border-color:#ffffff25!important;border-radius:2px!important;background:#15161a!important;color:#e5e3de!important;
+}
