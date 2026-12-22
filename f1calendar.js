@@ -103,7 +103,7 @@ async function loadF1LatestRace(){
 window.f1Ready=Promise.resolve(f1Races);
 
 function initF1Page(){
-  if(!document.getElementById("f1-calendar"))return;
+  if(!document.getElementById("next-f1-title"))return;
   const ready=window.f1Ready||Promise.resolve();
   ready.then(async()=>{
     renderF1Calendar();
