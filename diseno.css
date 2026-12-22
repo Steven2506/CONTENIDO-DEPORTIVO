@@ -301,3 +301,125 @@ body:not(.wolf-app-shell) .health-summary .btn-link{border-radius:3px;border-col
  body.f1-2027-page .site-header,body.f1-2027-calendar-page .site-header,body.f27-circuit-page .site-header,body.f27-driver-page .site-header,body.f27-profile-page .site-header,body.gp-page .site-header{width:calc(100% - 24px)}
  body.f1-2027-page main,body.f1-2027-calendar-page main,body.f27-circuit-page main,body.f27-driver-page main,body.f27-profile-page main,body.gp-page main{width:calc(100% - 24px);padding-top:18px}
 }
+
+
+/* WOLFGAMES · GLOBAL IDENTITY CORRECTION
+   Remove legacy violet treatments that survived the first visual rollout.
+   Section accents remain intentional: Racing Pulse, MotoGP amber, Creator cyan, Football green. */
+:root{
+  --purple:#ff3b35!important;
+  --purple-2:#ff6a00!important;
+}
+body.wolf-home,
+body.f1-2027-page,body.f1-2027-calendar-page,body.f27-circuit-page,
+body.f27-profile-page,body.f27-driver-page,body.gp-page:not(.motogp-gp-page),
+body.f1-race-control{
+  --purple:#ff3b35!important;
+  --purple-2:#ff6a00!important;
+}
+body.f1-2027-page,body.f1-2027-calendar-page,body.f27-circuit-page,
+body.f27-profile-page,body.f27-driver-page{
+  --f27-red:#ff3b35!important;
+  --f27-cyan:#ff6a00!important;
+  background-color:#08090c!important;
+  background-image:radial-gradient(ellipse at 88% 2%,#ff4a2617,transparent 34rem),linear-gradient(145deg,#090a0d,#08090c 68%,#111318)!important;
+}
+body.f1-2027-page .f27-overline,body.f1-2027-page .f27-season,
+body.f1-2027-page .f27-toolbar .f27-overline,
+body.f1-2027-page .f27-kicker,body.f1-2027-page .f27-note>span,
+body.f1-2027-calendar-page .f27-overline,body.f1-2027-calendar-page .f27-season,
+body.f1-2027-calendar-page .f27-kicker,body.f1-2027-calendar-page .f27-note>span,
+body.f27-circuit-page .f27-overline,body.f27-circuit-page .f27-kicker,
+body.f27-circuit-page .f27-note>span,
+body.f27-profile-page .f27-overline,body.f27-profile-page .f27-kicker,
+body.f27-profile-page .f27-note>span,
+body.f27-driver-page .f27-overline,body.f27-driver-page .f27-kicker,
+body.f27-driver-page .f27-note>span{
+  color:#ff6a00!important;
+}
+body.f1-2027-page .f27-hero h1 em,
+body.f1-2027-calendar-page .f27-calendar-hero h1 em,
+body.f27-circuit-page .f27-circuit-hero h1 em,
+body.f27-profile-page .f27-profile-hero h1 em{
+  color:#ff3b35!important;
+}
+body.f1-2027-page .f27-note,body.f1-2027-calendar-page .f27-note,
+body.f27-circuit-page .f27-note,body.f27-profile-page .f27-note,
+body.f27-driver-page .f27-note{
+  border-color:#ff6a0038!important;
+  background:linear-gradient(100deg,#ff6a0010,#ff3b3508)!important;
+}
+body.f1-2027-page .f27-controls :focus-visible,
+body.f1-2027-calendar-page .f27-controls :focus-visible,
+body.f27-circuit-page :focus-visible,body.f27-profile-page :focus-visible{
+  outline-color:#ff6a00!important;
+}
+body.gp-page:not(.motogp-gp-page){
+  --gp-accent:#ff6a00!important;
+  background-color:#08090c!important;
+  background-image:radial-gradient(ellipse at 88% 2%,#ff4a2617,transparent 34rem),linear-gradient(145deg,#090a0d,#08090c 68%,#111318)!important;
+}
+body.motogp-gp-page,body.motogp-page{
+  --gp-accent:#ff9d42!important;
+  --moto-red:#ff6a35!important;
+  --moto-orange:#ffb34e!important;
+}
+body.about-page{
+  --purple:#4ed9d0!important;
+  --purple-2:#4ed9d0!important;
+  background-image:radial-gradient(ellipse at 88% 2%,#4ed9d018,transparent 34rem),linear-gradient(145deg,#080b10,#090d13 68%,#0b1017)!important;
+}
+body.about-page .brand-mark{
+  background:linear-gradient(145deg,#4ed9d0,#2aa9a5)!important;
+}
+body.about-page #contenido>.section-heading,
+body.about-page #contenido>.content-panel{
+  border-color:#ffffff20!important;
+  background:linear-gradient(115deg,#121a20,#101218 68%)!important;
+}
+body.about-page #contenido>.section-heading{border-left:4px solid #4ed9d0!important}
+body.about-page .eyebrow,body.about-page .neon{color:#4ed9d0!important}
+body.about-page .setup-list li:hover,body.about-page .community-card:hover{
+  border-color:#4ed9d066!important;background:#4ed9d010!important;
+}
+/* Homepage legacy editorial blocks now use graphite, red and orange—not violet. */
+body.wolf-home #contenido>.hero.vivid-hero{
+  border-color:#ff6a0040!important;
+  background:radial-gradient(ellipse at 88% 18%,#ff6a0018,transparent 32%),linear-gradient(130deg,#191719,#0c0d11 62%,#101216)!important;
+}
+body.wolf-home #contenido>.hero.vivid-hero:after{
+  border-color:#ff6a0020!important;
+  box-shadow:0 0 0 28px #ff6a0008,0 0 0 58px #ff3b3508!important;
+}
+body.wolf-home #contenido>.hero.vivid-hero .eyebrow{
+  border-color:#ff6a0045!important;background:#ff6a0012!important;color:#ff9a54!important;
+}
+body.wolf-home .event-hub-section{
+  border-color:#ffffff18!important;
+  background:linear-gradient(145deg,#17191e,#0c0e12)!important;
+}
+body.wolf-home .timeline-event[href]:hover{
+  border-color:#ff6a0066!important;background:#191719!important;
+}
+/* Keep Twitch's recognizable violet only inside its own player/brand controls. */
+body.wolf-studio #videos.content-panel,
+body.wolf-studio #comunidad.content-panel{
+  background:linear-gradient(145deg,#171d24,#10151b)!important;
+}
+body.wolf-studio #videos .content-section-heading .eyebrow{color:#ff8b93!important}
+body.wolf-studio .studio-hero h1 span{color:#4ed9d0!important}
+body.wolf-football .content-panel,body.wolf-football .mini-standing,
+body.wolf-football .champions-fixtures-panel{
+  border-color:#ffffff20!important;
+}
+body:not(.wolf-app-shell) .health-summary,
+body:not(.wolf-app-shell) .health-explainer,
+body:not(.wolf-app-shell) .health-card{
+  border-color:#ffffff20!important;
+}
+@media(max-width:720px){
+  body.f1-2027-page main,body.f1-2027-calendar-page main,
+  body.f27-circuit-page main,body.f27-profile-page main{
+    width:calc(100% - 24px)!important;
+  }
+}
