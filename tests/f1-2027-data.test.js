@@ -27,8 +27,8 @@ test("el calendario incluye horarios oficiales locales y conversiones con zona h
   assert.equal(calendar.events.filter(e=>e.sprint && e.sessionTimes?.sprint).length,10);
   assert.equal(calendar.events.filter(e=>!e.sprint && e.sessionTimes?.sprint===null).length,14);
   for(const event of calendar.events){
-    assert.match(event.sessionTimes.race,/^\\d{2}:\\d{2}$/);
-    assert.match(event.sessionTimes.qualifying,/^\\d{2}:\\d{2}$/);
+    assert.ok(/^\d{2}:\d{2}$/.test(event.sessionTimes.race));
+    assert.ok(/^\d{2}:\d{2}$/.test(event.sessionTimes.qualifying));
     assert.ok(event.timezone.includes("/"));
   }
 });
@@ -127,10 +127,10 @@ test("los 22 perfiles tienen fotografía y atribución con licencia",()=>{
   const drivers=read("drivers.json");
   assert.equal(drivers.items.length,22);
   for(const driver of drivers.items){
-    assert.match(driver.portrait,/^https:\\/\\/commons\\.wikimedia\\.org\\/wiki\\/Special:FilePath\\//);
+    assert.ok(driver.portrait.startsWith("https://commons.wikimedia.org/wiki/Special:FilePath/"));
     assert.ok(driver.portraitCredit?.author);
     assert.ok(driver.portraitCredit?.license);
-    assert.match(driver.portraitCredit?.url||"",/^https:\\/\\/commons\\.wikimedia\\.org\\/wiki\\/File:/);
+    assert.ok(driver.portraitCredit?.url?.startsWith("https://commons.wikimedia.org/wiki/File:"));
   }
 });
 
