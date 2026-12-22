@@ -22,8 +22,8 @@
       "direction": null,
       "turns": {
         "total": 15,
-        "right": null,
-        "left": null
+        "right": 9,
+        "left": 6
       },
       "drs_zones": [],
       "overtaking_zones": [],
@@ -71,16 +71,45 @@
       "race_statistics_reference_year": 2026,
       "analysis": {
         "curve_directions": {
-          "right": null,
-          "left": null
+          "right": 9,
+          "left": 6
         },
         "curve_types": {
-          "fast": null,
-          "medium": null,
-          "slow": null
+          "fast": 4,
+          "medium": 7,
+          "slow": 4
         },
-        "overtaking_points": null,
-        "basis": "pending"
+        "overtaking_points": 3,
+        "overtaking_locations": [
+          {
+            "turn": "T1",
+            "reason": "Frenada al final de la recta principal; referencia principal de adelantamiento."
+          },
+          {
+            "turn": "T4",
+            "reason": "Frenada en subida tras la segunda recta; permite defender o preparar el ataque."
+          },
+          {
+            "turn": "T11",
+            "reason": "Frenada y cambio de dirección al final del sector intermedio."
+          }
+        ],
+        "basis": "telemetry_and_geometry",
+        "direction_method": "published_circuit_specification",
+        "speed_method": "minimum_corner_speed_at_numbered_turn_markers",
+        "speed_thresholds_kph": {
+          "fast_min": 200,
+          "medium_min": 120,
+          "slow_max_exclusive": 120
+        },
+        "reference_season": 2025,
+        "reference_session": "Clasificación 2025",
+        "source": "https://www.bahraingp.com/blog/events/bahrain-gp-history/",
+        "supporting_sources": [
+          "https://www.formula1.com/en/racing/2027/bahrain",
+          "https://www.bahraingp.com/blog/events/bahrain-gp-history/"
+        ],
+        "quality_note": "Direcciones ajustadas a la ficha oficial del circuito (9 derechas y 6 izquierdas). Categorías de velocidad calculadas con telemetría de clasificación 2025."
       }
     },
     {
@@ -103,8 +132,8 @@
       "direction": null,
       "turns": {
         "total": 27,
-        "right": null,
-        "left": null
+        "right": 11,
+        "left": 16
       },
       "drs_zones": [],
       "overtaking_zones": [],
@@ -155,16 +184,45 @@
       "race_statistics_reference_year": 2026,
       "analysis": {
         "curve_directions": {
-          "right": null,
-          "left": null
+          "right": 11,
+          "left": 16
         },
         "curve_types": {
-          "fast": null,
-          "medium": null,
-          "slow": null
+          "fast": 17,
+          "medium": 7,
+          "slow": 3
         },
-        "overtaking_points": null,
-        "basis": "pending"
+        "overtaking_points": 3,
+        "overtaking_locations": [
+          {
+            "turn": "T1",
+            "reason": "Frenada fuerte al final de la recta de meta."
+          },
+          {
+            "turn": "T13",
+            "reason": "Punto de frenada tras una de las rectas largas del trazado."
+          },
+          {
+            "turn": "T27",
+            "reason": "Última frenada fuerte antes de la recta principal."
+          }
+        ],
+        "basis": "telemetry_and_geometry",
+        "direction_method": "signed_curvature_from_multiviewer_centreline",
+        "speed_method": "minimum_corner_speed_at_numbered_turn_markers",
+        "speed_thresholds_kph": {
+          "fast_min": 200,
+          "medium_min": 120,
+          "slow_max_exclusive": 120
+        },
+        "reference_season": 2025,
+        "reference_session": "Qualifying · 2025-04-19",
+        "source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
+        "supporting_sources": [
+          "https://www.formula1.com/en/racing/2027/saudi-arabia",
+          "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
+        ],
+        "quality_note": "Categorías calculadas con velocidad mínima registrada en los puntos de curva de la vuelta rápida de referencia; los umbrales son una convención analítica, no una clasificación oficial FIA."
       }
     },
     {
@@ -187,8 +245,8 @@
       "direction": null,
       "turns": {
         "total": 14,
-        "right": null,
-        "left": null
+        "right": 10,
+        "left": 4
       },
       "drs_zones": [],
       "overtaking_zones": [],
@@ -262,16 +320,41 @@
       "race_statistics_reference_year": 2026,
       "analysis": {
         "curve_directions": {
-          "right": null,
-          "left": null
+          "right": 10,
+          "left": 4
         },
         "curve_types": {
-          "fast": null,
-          "medium": null,
-          "slow": null
+          "fast": 7,
+          "medium": 5,
+          "slow": 2
         },
-        "overtaking_points": null,
-        "basis": "pending"
+        "overtaking_points": 2,
+        "overtaking_locations": [
+          {
+            "turn": "T3",
+            "reason": "Frenada fuerte tras la recta entre T2 y T3."
+          },
+          {
+            "turn": "T11",
+            "reason": "Zona de frenada al final de la recta tras el sector rápido."
+          }
+        ],
+        "basis": "telemetry_and_geometry",
+        "direction_method": "signed_curvature_from_multiviewer_centreline",
+        "speed_method": "minimum_corner_speed_at_numbered_turn_markers",
+        "speed_thresholds_kph": {
+          "fast_min": 200,
+          "medium_min": 120,
+          "slow_max_exclusive": 120
+        },
+        "reference_season": 2025,
+        "reference_session": "Qualifying · 2025-03-15",
+        "source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
+        "supporting_sources": [
+          "https://www.formula1.com/en/racing/2027/australia",
+          "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
+        ],
+        "quality_note": "Categorías calculadas con velocidad mínima registrada en los puntos de curva de la vuelta rápida de referencia; los umbrales son una convención analítica, no una clasificación oficial FIA."
       }
     },
     {
@@ -294,8 +377,8 @@
       "direction": null,
       "turns": {
         "total": 18,
-        "right": null,
-        "left": null
+        "right": 10,
+        "left": 8
       },
       "drs_zones": [],
       "overtaking_zones": [],
@@ -369,16 +452,41 @@
       "race_statistics_reference_year": 2026,
       "analysis": {
         "curve_directions": {
-          "right": null,
-          "left": null
+          "right": 10,
+          "left": 8
         },
         "curve_types": {
-          "fast": null,
-          "medium": null,
-          "slow": null
+          "fast": 11,
+          "medium": 4,
+          "slow": 3
         },
-        "overtaking_points": null,
-        "basis": "pending"
+        "overtaking_points": 2,
+        "overtaking_locations": [
+          {
+            "turn": "T1",
+            "reason": "Frenada al final de la recta principal."
+          },
+          {
+            "turn": "T11",
+            "reason": "Horquilla lenta tras la recta trasera; oportunidad de ataque y contrataque."
+          }
+        ],
+        "basis": "telemetry_and_geometry",
+        "direction_method": "signed_curvature_from_multiviewer_centreline",
+        "speed_method": "minimum_corner_speed_at_numbered_turn_markers",
+        "speed_thresholds_kph": {
+          "fast_min": 200,
+          "medium_min": 120,
+          "slow_max_exclusive": 120
+        },
+        "reference_season": 2025,
+        "reference_session": "Qualifying · 2025-04-05",
+        "source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
+        "supporting_sources": [
+          "https://www.formula1.com/en/racing/2027/japan",
+          "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
+        ],
+        "quality_note": "Categorías calculadas con velocidad mínima registrada en los puntos de curva de la vuelta rápida de referencia; los umbrales son una convención analítica, no una clasificación oficial FIA."
       }
     },
     {
@@ -401,8 +509,8 @@
       "direction": null,
       "turns": {
         "total": 16,
-        "right": null,
-        "left": null
+        "right": 9,
+        "left": 7
       },
       "drs_zones": [],
       "overtaking_zones": [],
@@ -477,16 +585,45 @@
       "race_statistics_reference_year": 2026,
       "analysis": {
         "curve_directions": {
-          "right": null,
-          "left": null
+          "right": 9,
+          "left": 7
         },
         "curve_types": {
-          "fast": null,
-          "medium": null,
-          "slow": null
+          "fast": 4,
+          "medium": 5,
+          "slow": 7
         },
-        "overtaking_points": null,
-        "basis": "pending"
+        "overtaking_points": 3,
+        "overtaking_locations": [
+          {
+            "turn": "T1",
+            "reason": "Complejo de frenada y curva larga al final de la recta principal."
+          },
+          {
+            "turn": "T6",
+            "reason": "Frenada tras la larga curva inicial y zona de aceleración."
+          },
+          {
+            "turn": "T14",
+            "reason": "Frenada fuerte al final de la recta trasera."
+          }
+        ],
+        "basis": "telemetry_and_geometry",
+        "direction_method": "signed_curvature_from_multiviewer_centreline",
+        "speed_method": "minimum_corner_speed_at_numbered_turn_markers",
+        "speed_thresholds_kph": {
+          "fast_min": 200,
+          "medium_min": 120,
+          "slow_max_exclusive": 120
+        },
+        "reference_season": 2025,
+        "reference_session": "Qualifying · 2025-03-22",
+        "source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
+        "supporting_sources": [
+          "https://www.formula1.com/en/racing/2027/china",
+          "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
+        ],
+        "quality_note": "Categorías calculadas con velocidad mínima registrada en los puntos de curva de la vuelta rápida de referencia; los umbrales son una convención analítica, no una clasificación oficial FIA."
       }
     },
     {
@@ -509,8 +646,8 @@
       "direction": null,
       "turns": {
         "total": 19,
-        "right": null,
-        "left": null
+        "right": 7,
+        "left": 12
       },
       "drs_zones": [],
       "overtaking_zones": [],
@@ -585,16 +722,45 @@
       "race_statistics_reference_year": 2026,
       "analysis": {
         "curve_directions": {
-          "right": null,
-          "left": null
+          "right": 7,
+          "left": 12
         },
         "curve_types": {
-          "fast": null,
-          "medium": null,
-          "slow": null
+          "fast": 6,
+          "medium": 4,
+          "slow": 9
         },
-        "overtaking_points": null,
-        "basis": "pending"
+        "overtaking_points": 3,
+        "overtaking_locations": [
+          {
+            "turn": "T1",
+            "reason": "Frenada al final de la recta principal."
+          },
+          {
+            "turn": "T11",
+            "reason": "Frenada al final de la recta trasera."
+          },
+          {
+            "turn": "T17",
+            "reason": "Frenada antes del último sector y enlace con la recta."
+          }
+        ],
+        "basis": "telemetry_and_geometry",
+        "direction_method": "signed_curvature_from_multiviewer_centreline",
+        "speed_method": "minimum_corner_speed_at_numbered_turn_markers",
+        "speed_thresholds_kph": {
+          "fast_min": 200,
+          "medium_min": 120,
+          "slow_max_exclusive": 120
+        },
+        "reference_season": 2025,
+        "reference_session": "Qualifying · 2025-05-03",
+        "source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
+        "supporting_sources": [
+          "https://www.formula1.com/en/racing/2027/miami",
+          "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
+        ],
+        "quality_note": "Categorías calculadas con velocidad mínima registrada en los puntos de curva de la vuelta rápida de referencia; los umbrales son una convención analítica, no una clasificación oficial FIA."
       }
     },
     {
@@ -617,8 +783,8 @@
       "direction": null,
       "turns": {
         "total": 14,
-        "right": null,
-        "left": null
+        "right": 8,
+        "left": 6
       },
       "drs_zones": [],
       "overtaking_zones": [],
@@ -693,16 +859,41 @@
       "race_statistics_reference_year": 2026,
       "analysis": {
         "curve_directions": {
-          "right": null,
-          "left": null
+          "right": 8,
+          "left": 6
         },
         "curve_types": {
-          "fast": null,
-          "medium": null,
-          "slow": null
+          "fast": 2,
+          "medium": 6,
+          "slow": 6
         },
-        "overtaking_points": null,
-        "basis": "pending"
+        "overtaking_points": 2,
+        "overtaking_locations": [
+          {
+            "turn": "T1",
+            "reason": "Frenada fuerte al final de la recta de meta."
+          },
+          {
+            "turn": "T10",
+            "reason": "Horquilla L’Épingle, principal punto de ataque tras la larga recta."
+          }
+        ],
+        "basis": "telemetry_and_geometry",
+        "direction_method": "signed_curvature_from_multiviewer_centreline",
+        "speed_method": "minimum_corner_speed_at_numbered_turn_markers",
+        "speed_thresholds_kph": {
+          "fast_min": 200,
+          "medium_min": 120,
+          "slow_max_exclusive": 120
+        },
+        "reference_season": 2025,
+        "reference_session": "Qualifying · 2025-06-14",
+        "source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
+        "supporting_sources": [
+          "https://www.formula1.com/en/racing/2027/canada",
+          "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
+        ],
+        "quality_note": "Categorías calculadas con velocidad mínima registrada en los puntos de curva de la vuelta rápida de referencia; los umbrales son una convención analítica, no una clasificación oficial FIA."
       }
     },
     {
@@ -725,8 +916,8 @@
       "direction": null,
       "turns": {
         "total": 19,
-        "right": null,
-        "left": null
+        "right": 10,
+        "left": 9
       },
       "drs_zones": [],
       "overtaking_zones": [],
@@ -800,16 +991,37 @@
       "race_statistics_reference_year": 2026,
       "analysis": {
         "curve_directions": {
-          "right": null,
-          "left": null
+          "right": 10,
+          "left": 9
         },
         "curve_types": {
-          "fast": null,
-          "medium": null,
-          "slow": null
+          "fast": 4,
+          "medium": 7,
+          "slow": 8
         },
-        "overtaking_points": null,
-        "basis": "pending"
+        "overtaking_points": 1,
+        "overtaking_locations": [
+          {
+            "turn": "T1",
+            "reason": "Sainte-Dévote: principal oportunidad de adelantamiento, aunque el espacio es limitado."
+          }
+        ],
+        "basis": "telemetry_and_geometry",
+        "direction_method": "signed_curvature_from_multiviewer_centreline",
+        "speed_method": "minimum_corner_speed_at_numbered_turn_markers",
+        "speed_thresholds_kph": {
+          "fast_min": 200,
+          "medium_min": 120,
+          "slow_max_exclusive": 120
+        },
+        "reference_season": 2025,
+        "reference_session": "Qualifying · 2025-05-24",
+        "source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
+        "supporting_sources": [
+          "https://www.formula1.com/en/racing/2027/monaco",
+          "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
+        ],
+        "quality_note": "Categorías calculadas con velocidad mínima registrada en los puntos de curva de la vuelta rápida de referencia; los umbrales son una convención analítica, no una clasificación oficial FIA."
       }
     },
     {
@@ -832,8 +1044,8 @@
       "direction": null,
       "turns": {
         "total": 15,
-        "right": null,
-        "left": null
+        "right": 9,
+        "left": 6
       },
       "drs_zones": [],
       "overtaking_zones": [],
@@ -882,16 +1094,41 @@
       "race_statistics_reference_year": 2021,
       "analysis": {
         "curve_directions": {
-          "right": null,
-          "left": null
+          "right": 9,
+          "left": 6
         },
         "curve_types": {
-          "fast": null,
-          "medium": null,
-          "slow": null
+          "fast": 4,
+          "medium": 6,
+          "slow": 5
         },
-        "overtaking_points": null,
-        "basis": "pending"
+        "overtaking_points": 2,
+        "overtaking_locations": [
+          {
+            "turn": "T1",
+            "reason": "Frenada al final de la recta principal; punto de adelantamiento destacado por equipos y pilotos."
+          },
+          {
+            "turn": "T5",
+            "reason": "Frenada y cambio de dirección en la parte técnica; zona habitual para resolver batallas."
+          }
+        ],
+        "basis": "technical_estimate",
+        "direction_method": "published_circuit_specification",
+        "speed_method": "qualitative_classification_from_official_circuit_guides",
+        "speed_thresholds_kph": {
+          "fast_min": 200,
+          "medium_min": 120,
+          "slow_max_exclusive": 120
+        },
+        "reference_season": 2021,
+        "reference_session": "Análisis técnico de documentación oficial",
+        "source": "https://www.fia.com/events/fia-formula-one-world-championship/season-2021/portuguese-grand-prix/eventtiming-information",
+        "supporting_sources": [
+          "https://www.formula1.com/en/racing/2027/portugal",
+          "https://www.fia.com/events/fia-formula-one-world-championship/season-2021/portuguese-grand-prix/eventtiming-information"
+        ],
+        "quality_note": "Clasificación orientativa por descripción técnica del trazado; no procede de telemetría de una sesión cronometrada reciente."
       }
     },
     {
@@ -914,8 +1151,8 @@
       "direction": null,
       "turns": {
         "total": 18,
-        "right": null,
-        "left": null
+        "right": 11,
+        "left": 7
       },
       "drs_zones": [],
       "overtaking_zones": [],
@@ -990,16 +1227,45 @@
       "race_statistics_reference_year": 2026,
       "analysis": {
         "curve_directions": {
-          "right": null,
-          "left": null
+          "right": 11,
+          "left": 7
         },
         "curve_types": {
-          "fast": null,
-          "medium": null,
-          "slow": null
+          "fast": 10,
+          "medium": 3,
+          "slow": 5
         },
-        "overtaking_points": null,
-        "basis": "pending"
+        "overtaking_points": 3,
+        "overtaking_locations": [
+          {
+            "turn": "T3",
+            "reason": "Village: frenada al final de la recta Wellington."
+          },
+          {
+            "turn": "T6",
+            "reason": "Brooklands: frenada fuerte al final de la recta Hangar."
+          },
+          {
+            "turn": "T16",
+            "reason": "Vale: frenada tras Stowe, antes del complejo final."
+          }
+        ],
+        "basis": "telemetry_and_geometry",
+        "direction_method": "signed_curvature_from_multiviewer_centreline",
+        "speed_method": "minimum_corner_speed_at_numbered_turn_markers",
+        "speed_thresholds_kph": {
+          "fast_min": 200,
+          "medium_min": 120,
+          "slow_max_exclusive": 120
+        },
+        "reference_season": 2025,
+        "reference_session": "Qualifying · 2025-07-05",
+        "source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
+        "supporting_sources": [
+          "https://www.formula1.com/en/racing/2027/great-britain",
+          "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
+        ],
+        "quality_note": "Categorías calculadas con velocidad mínima registrada en los puntos de curva de la vuelta rápida de referencia; los umbrales son una convención analítica, no una clasificación oficial FIA."
       }
     },
     {
@@ -1022,8 +1288,8 @@
       "direction": null,
       "turns": {
         "total": 10,
-        "right": null,
-        "left": null
+        "right": 7,
+        "left": 3
       },
       "drs_zones": [],
       "overtaking_zones": [],
@@ -1100,16 +1366,41 @@
       "race_statistics_reference_year": 2026,
       "analysis": {
         "curve_directions": {
-          "right": null,
-          "left": null
+          "right": 7,
+          "left": 3
         },
         "curve_types": {
-          "fast": null,
-          "medium": null,
-          "slow": null
+          "fast": 7,
+          "medium": 1,
+          "slow": 2
         },
-        "overtaking_points": null,
-        "basis": "pending"
+        "overtaking_points": 2,
+        "overtaking_locations": [
+          {
+            "turn": "T3",
+            "reason": "Remus: frenada en bajada al final de la recta más larga."
+          },
+          {
+            "turn": "T4",
+            "reason": "Frenada tras la aceleración de la curva 3; permite ataques y cambios de línea."
+          }
+        ],
+        "basis": "telemetry_and_geometry",
+        "direction_method": "signed_curvature_from_multiviewer_centreline",
+        "speed_method": "minimum_corner_speed_at_numbered_turn_markers",
+        "speed_thresholds_kph": {
+          "fast_min": 200,
+          "medium_min": 120,
+          "slow_max_exclusive": 120
+        },
+        "reference_season": 2025,
+        "reference_session": "Qualifying · 2025-06-28",
+        "source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
+        "supporting_sources": [
+          "https://www.formula1.com/en/racing/2027/austria",
+          "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
+        ],
+        "quality_note": "Categorías calculadas con velocidad mínima registrada en los puntos de curva de la vuelta rápida de referencia; los umbrales son una convención analítica, no una clasificación oficial FIA."
       }
     },
     {
@@ -1132,8 +1423,8 @@
       "direction": null,
       "turns": {
         "total": 19,
-        "right": null,
-        "left": null
+        "right": 11,
+        "left": 8
       },
       "drs_zones": [],
       "overtaking_zones": [],
@@ -1208,16 +1499,45 @@
       "race_statistics_reference_year": 2026,
       "analysis": {
         "curve_directions": {
-          "right": null,
-          "left": null
+          "right": 11,
+          "left": 8
         },
         "curve_types": {
-          "fast": null,
-          "medium": null,
-          "slow": null
+          "fast": 10,
+          "medium": 6,
+          "slow": 3
         },
-        "overtaking_points": null,
-        "basis": "pending"
+        "overtaking_points": 3,
+        "overtaking_locations": [
+          {
+            "turn": "T1",
+            "reason": "La Source: horquilla lenta al final de la recta principal."
+          },
+          {
+            "turn": "T5",
+            "reason": "Les Combes: frenada tras Kemmel Straight."
+          },
+          {
+            "turn": "T18",
+            "reason": "Bus Stop: última chicane y oportunidad antes de meta."
+          }
+        ],
+        "basis": "telemetry_and_geometry",
+        "direction_method": "signed_curvature_from_multiviewer_centreline",
+        "speed_method": "minimum_corner_speed_at_numbered_turn_markers",
+        "speed_thresholds_kph": {
+          "fast_min": 200,
+          "medium_min": 120,
+          "slow_max_exclusive": 120
+        },
+        "reference_season": 2025,
+        "reference_session": "Qualifying · 2025-07-26",
+        "source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
+        "supporting_sources": [
+          "https://www.formula1.com/en/racing/2027/belgium",
+          "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
+        ],
+        "quality_note": "Categorías calculadas con velocidad mínima registrada en los puntos de curva de la vuelta rápida de referencia; los umbrales son una convención analítica, no una clasificación oficial FIA."
       }
     },
     {
@@ -1240,8 +1560,8 @@
       "direction": null,
       "turns": {
         "total": 14,
-        "right": null,
-        "left": null
+        "right": 8,
+        "left": 6
       },
       "drs_zones": [],
       "overtaking_zones": [],
@@ -1316,16 +1636,41 @@
       "race_statistics_reference_year": 2026,
       "analysis": {
         "curve_directions": {
-          "right": null,
-          "left": null
+          "right": 8,
+          "left": 6
         },
         "curve_types": {
-          "fast": null,
-          "medium": null,
-          "slow": null
+          "fast": 3,
+          "medium": 7,
+          "slow": 4
         },
-        "overtaking_points": null,
-        "basis": "pending"
+        "overtaking_points": 2,
+        "overtaking_locations": [
+          {
+            "turn": "T1",
+            "reason": "Frenada fuerte al final de la recta principal."
+          },
+          {
+            "turn": "T2",
+            "reason": "Curva en la que F1 destaca oportunidades de ataque por el interior y el exterior."
+          }
+        ],
+        "basis": "telemetry_and_geometry",
+        "direction_method": "signed_curvature_from_multiviewer_centreline",
+        "speed_method": "minimum_corner_speed_at_numbered_turn_markers",
+        "speed_thresholds_kph": {
+          "fast_min": 200,
+          "medium_min": 120,
+          "slow_max_exclusive": 120
+        },
+        "reference_season": 2025,
+        "reference_session": "Qualifying · 2025-08-02",
+        "source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
+        "supporting_sources": [
+          "https://www.formula1.com/en/racing/2027/hungary",
+          "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
+        ],
+        "quality_note": "Categorías calculadas con velocidad mínima registrada en los puntos de curva de la vuelta rápida de referencia; los umbrales son una convención analítica, no una clasificación oficial FIA."
       }
     },
     {
@@ -1348,8 +1693,8 @@
       "direction": null,
       "turns": {
         "total": 11,
-        "right": null,
-        "left": null
+        "right": 7,
+        "left": 4
       },
       "drs_zones": [],
       "overtaking_zones": [],
@@ -1424,16 +1769,45 @@
       "race_statistics_reference_year": 2026,
       "analysis": {
         "curve_directions": {
-          "right": null,
-          "left": null
+          "right": 7,
+          "left": 4
         },
         "curve_types": {
-          "fast": null,
-          "medium": null,
-          "slow": null
+          "fast": 4,
+          "medium": 3,
+          "slow": 4
         },
-        "overtaking_points": null,
-        "basis": "pending"
+        "overtaking_points": 3,
+        "overtaking_locations": [
+          {
+            "turn": "T1",
+            "reason": "Variante del Rettifilo: frenada más emblemática al final de meta."
+          },
+          {
+            "turn": "T4",
+            "reason": "Variante della Roggia: frenada al final de la segunda recta."
+          },
+          {
+            "turn": "T8",
+            "reason": "Entrada a Ascari tras la aceleración desde Lesmo."
+          }
+        ],
+        "basis": "telemetry_and_geometry",
+        "direction_method": "signed_curvature_from_multiviewer_centreline",
+        "speed_method": "minimum_corner_speed_at_numbered_turn_markers",
+        "speed_thresholds_kph": {
+          "fast_min": 200,
+          "medium_min": 120,
+          "slow_max_exclusive": 120
+        },
+        "reference_season": 2025,
+        "reference_session": "Qualifying · 2025-09-06",
+        "source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
+        "supporting_sources": [
+          "https://www.formula1.com/en/racing/2027/italy",
+          "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
+        ],
+        "quality_note": "Categorías calculadas con velocidad mínima registrada en los puntos de curva de la vuelta rápida de referencia; los umbrales son una convención analítica, no una clasificación oficial FIA."
       }
     },
     {
@@ -1456,8 +1830,8 @@
       "direction": null,
       "turns": {
         "total": 22,
-        "right": null,
-        "left": null
+        "right": 12,
+        "left": 10
       },
       "drs_zones": [],
       "overtaking_zones": [],
@@ -1527,16 +1901,49 @@
       "race_statistics_reference_year": 2026,
       "analysis": {
         "curve_directions": {
-          "right": null,
-          "left": null
+          "right": 12,
+          "left": 10
         },
         "curve_types": {
-          "fast": null,
-          "medium": null,
-          "slow": null
+          "fast": 8,
+          "medium": 6,
+          "slow": 8
         },
-        "overtaking_points": null,
-        "basis": "pending"
+        "overtaking_points": 4,
+        "overtaking_locations": [
+          {
+            "turn": "T1",
+            "reason": "Frenada desde la recta principal; oportunidad principal confirmada por el promotor."
+          },
+          {
+            "turn": "T5",
+            "reason": "Zona de frenada tras la recta urbana larga."
+          },
+          {
+            "turn": "T13",
+            "reason": "Frenada tras La Monumental, señalada como oportunidad clara de adelantamiento."
+          },
+          {
+            "turn": "T20",
+            "reason": "Horquilla lenta con frenada intensa, otro punto de ataque."
+          }
+        ],
+        "basis": "telemetry_and_geometry",
+        "direction_method": "signed_curvature_from_multiviewer_centreline",
+        "speed_method": "minimum_corner_speed_at_numbered_turn_markers",
+        "speed_thresholds_kph": {
+          "fast_min": 200,
+          "medium_min": 120,
+          "slow_max_exclusive": 120
+        },
+        "reference_season": 2026,
+        "reference_session": "Qualifying · 2026-09-12",
+        "source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
+        "supporting_sources": [
+          "https://www.formula1.com/en/racing/2027/spain",
+          "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
+        ],
+        "quality_note": "Categorías calculadas con velocidad mínima registrada en los puntos de curva de la vuelta rápida de referencia; los umbrales son una convención analítica, no una clasificación oficial FIA."
       }
     },
     {
@@ -1559,8 +1966,8 @@
       "direction": null,
       "turns": {
         "total": 20,
-        "right": null,
-        "left": null
+        "right": 7,
+        "left": 13
       },
       "drs_zones": [],
       "overtaking_zones": [],
@@ -1611,16 +2018,41 @@
       "race_statistics_reference_year": 2026,
       "analysis": {
         "curve_directions": {
-          "right": null,
-          "left": null
+          "right": 7,
+          "left": 13
         },
         "curve_types": {
-          "fast": null,
-          "medium": null,
-          "slow": null
+          "fast": 5,
+          "medium": 1,
+          "slow": 14
         },
-        "overtaking_points": null,
-        "basis": "pending"
+        "overtaking_points": 2,
+        "overtaking_locations": [
+          {
+            "turn": "T1",
+            "reason": "Frenada desde la recta de 2,2 km; principal zona de adelantamiento."
+          },
+          {
+            "turn": "T3",
+            "reason": "Frenada al final de la segunda recta, antes de la zona urbana."
+          }
+        ],
+        "basis": "telemetry_and_geometry",
+        "direction_method": "signed_curvature_from_multiviewer_centreline",
+        "speed_method": "minimum_corner_speed_at_numbered_turn_markers",
+        "speed_thresholds_kph": {
+          "fast_min": 200,
+          "medium_min": 120,
+          "slow_max_exclusive": 120
+        },
+        "reference_season": 2025,
+        "reference_session": "Race · 2025-09-21",
+        "source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
+        "supporting_sources": [
+          "https://www.formula1.com/en/racing/2027/azerbaijan",
+          "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
+        ],
+        "quality_note": "Categorías calculadas con velocidad mínima registrada en los puntos de curva de la vuelta rápida de referencia; los umbrales son una convención analítica, no una clasificación oficial FIA."
       }
     },
     {
@@ -1643,8 +2075,8 @@
       "direction": null,
       "turns": {
         "total": 14,
-        "right": null,
-        "left": null
+        "right": 6,
+        "left": 8
       },
       "drs_zones": [],
       "overtaking_zones": [],
@@ -1693,16 +2125,41 @@
       "race_statistics_reference_year": 2021,
       "analysis": {
         "curve_directions": {
-          "right": null,
-          "left": null
+          "right": 6,
+          "left": 8
         },
         "curve_types": {
-          "fast": null,
-          "medium": null,
-          "slow": null
+          "fast": 5,
+          "medium": 5,
+          "slow": 4
         },
-        "overtaking_points": null,
-        "basis": "pending"
+        "overtaking_points": 2,
+        "overtaking_locations": [
+          {
+            "turn": "T1",
+            "reason": "Frenada en bajada tras la recta principal; permite elegir distintas trazadas."
+          },
+          {
+            "turn": "T12",
+            "reason": "Frenada fuerte al final de la recta trasera; principal punto de adelantamiento."
+          }
+        ],
+        "basis": "technical_estimate",
+        "direction_method": "published_circuit_specification",
+        "speed_method": "qualitative_classification_from_official_circuit_guides",
+        "speed_thresholds_kph": {
+          "fast_min": 200,
+          "medium_min": 120,
+          "slow_max_exclusive": 120
+        },
+        "reference_season": 2021,
+        "reference_session": "Análisis técnico de documentación oficial",
+        "source": "https://tosfedistanbulpark.com/en/the-circuit/",
+        "supporting_sources": [
+          "https://www.formula1.com/en/racing/2027/turkey",
+          "https://tosfedistanbulpark.com/en/the-circuit/"
+        ],
+        "quality_note": "Clasificación orientativa por descripción técnica del trazado; no procede de telemetría de una sesión cronometrada reciente."
       }
     },
     {
@@ -1725,8 +2182,8 @@
       "direction": null,
       "turns": {
         "total": 19,
-        "right": null,
-        "left": null
+        "right": 7,
+        "left": 12
       },
       "drs_zones": [],
       "overtaking_zones": [],
@@ -1801,16 +2258,45 @@
       "race_statistics_reference_year": 2026,
       "analysis": {
         "curve_directions": {
-          "right": null,
-          "left": null
+          "right": 7,
+          "left": 12
         },
         "curve_types": {
-          "fast": null,
-          "medium": null,
-          "slow": null
+          "fast": 4,
+          "medium": 6,
+          "slow": 9
         },
-        "overtaking_points": null,
-        "basis": "pending"
+        "overtaking_points": 3,
+        "overtaking_locations": [
+          {
+            "turn": "T1",
+            "reason": "Frenada al final de la recta de meta."
+          },
+          {
+            "turn": "T7",
+            "reason": "Frenada al final de la recta Raffles Boulevard."
+          },
+          {
+            "turn": "T14",
+            "reason": "Frenada al final de la recta de Esplanade."
+          }
+        ],
+        "basis": "telemetry_and_geometry",
+        "direction_method": "signed_curvature_from_multiviewer_centreline",
+        "speed_method": "minimum_corner_speed_at_numbered_turn_markers",
+        "speed_thresholds_kph": {
+          "fast_min": 200,
+          "medium_min": 120,
+          "slow_max_exclusive": 120
+        },
+        "reference_season": 2025,
+        "reference_session": "Qualifying · 2025-10-04",
+        "source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
+        "supporting_sources": [
+          "https://www.formula1.com/en/racing/2027/singapore",
+          "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
+        ],
+        "quality_note": "Categorías calculadas con velocidad mínima registrada en los puntos de curva de la vuelta rápida de referencia; los umbrales son una convención analítica, no una clasificación oficial FIA."
       }
     },
     {
@@ -1833,8 +2319,8 @@
       "direction": null,
       "turns": {
         "total": 20,
-        "right": null,
-        "left": null
+        "right": 9,
+        "left": 11
       },
       "drs_zones": [],
       "overtaking_zones": [],
@@ -1909,16 +2395,41 @@
       "race_statistics_reference_year": 2026,
       "analysis": {
         "curve_directions": {
-          "right": null,
-          "left": null
+          "right": 9,
+          "left": 11
         },
         "curve_types": {
-          "fast": null,
-          "medium": null,
-          "slow": null
+          "fast": 10,
+          "medium": 3,
+          "slow": 7
         },
-        "overtaking_points": null,
-        "basis": "pending"
+        "overtaking_points": 2,
+        "overtaking_locations": [
+          {
+            "turn": "T1",
+            "reason": "Frenada en subida, amplia y con varias líneas posibles."
+          },
+          {
+            "turn": "T12",
+            "reason": "Frenada al final de la larga recta trasera."
+          }
+        ],
+        "basis": "telemetry_and_geometry",
+        "direction_method": "signed_curvature_from_multiviewer_centreline",
+        "speed_method": "minimum_corner_speed_at_numbered_turn_markers",
+        "speed_thresholds_kph": {
+          "fast_min": 200,
+          "medium_min": 120,
+          "slow_max_exclusive": 120
+        },
+        "reference_season": 2025,
+        "reference_session": "Qualifying · 2025-10-18",
+        "source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
+        "supporting_sources": [
+          "https://www.formula1.com/en/racing/2027/united-states",
+          "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
+        ],
+        "quality_note": "Categorías calculadas con velocidad mínima registrada en los puntos de curva de la vuelta rápida de referencia; los umbrales son una convención analítica, no una clasificación oficial FIA."
       }
     },
     {
@@ -1941,8 +2452,8 @@
       "direction": null,
       "turns": {
         "total": 17,
-        "right": null,
-        "left": null
+        "right": 10,
+        "left": 7
       },
       "drs_zones": [],
       "overtaking_zones": [],
@@ -2017,16 +2528,45 @@
       "race_statistics_reference_year": 2026,
       "analysis": {
         "curve_directions": {
-          "right": null,
-          "left": null
+          "right": 10,
+          "left": 7
         },
         "curve_types": {
-          "fast": null,
-          "medium": null,
-          "slow": null
+          "fast": 1,
+          "medium": 6,
+          "slow": 10
         },
-        "overtaking_points": null,
-        "basis": "pending"
+        "overtaking_points": 3,
+        "overtaking_locations": [
+          {
+            "turn": "T1",
+            "reason": "Frenada al final de la recta principal."
+          },
+          {
+            "turn": "T4",
+            "reason": "Frenada al final de la recta corta tras el primer sector."
+          },
+          {
+            "turn": "T12",
+            "reason": "Frenada antes de la sección del estadio."
+          }
+        ],
+        "basis": "telemetry_and_geometry",
+        "direction_method": "signed_curvature_from_multiviewer_centreline",
+        "speed_method": "minimum_corner_speed_at_numbered_turn_markers",
+        "speed_thresholds_kph": {
+          "fast_min": 200,
+          "medium_min": 120,
+          "slow_max_exclusive": 120
+        },
+        "reference_season": 2025,
+        "reference_session": "Qualifying · 2025-10-25",
+        "source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
+        "supporting_sources": [
+          "https://www.formula1.com/en/racing/2027/mexico",
+          "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
+        ],
+        "quality_note": "Categorías calculadas con velocidad mínima registrada en los puntos de curva de la vuelta rápida de referencia; los umbrales son una convención analítica, no una clasificación oficial FIA."
       }
     },
     {
@@ -2049,8 +2589,8 @@
       "direction": null,
       "turns": {
         "total": 15,
-        "right": null,
-        "left": null
+        "right": 5,
+        "left": 10
       },
       "drs_zones": [],
       "overtaking_zones": [],
@@ -2125,16 +2665,41 @@
       "race_statistics_reference_year": 2026,
       "analysis": {
         "curve_directions": {
-          "right": null,
-          "left": null
+          "right": 5,
+          "left": 10
         },
         "curve_types": {
-          "fast": null,
-          "medium": null,
-          "slow": null
+          "fast": 6,
+          "medium": 4,
+          "slow": 5
         },
-        "overtaking_points": null,
-        "basis": "pending"
+        "overtaking_points": 2,
+        "overtaking_locations": [
+          {
+            "turn": "T1",
+            "reason": "Senna S: frenada fuerte al final de la recta principal."
+          },
+          {
+            "turn": "T4",
+            "reason": "Descida do Lago: segundo punto destacado de ataque."
+          }
+        ],
+        "basis": "telemetry_and_geometry",
+        "direction_method": "signed_curvature_from_multiviewer_centreline",
+        "speed_method": "minimum_corner_speed_at_numbered_turn_markers",
+        "speed_thresholds_kph": {
+          "fast_min": 200,
+          "medium_min": 120,
+          "slow_max_exclusive": 120
+        },
+        "reference_season": 2025,
+        "reference_session": "Qualifying · 2025-11-08",
+        "source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
+        "supporting_sources": [
+          "https://www.formula1.com/en/racing/2027/brazil",
+          "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
+        ],
+        "quality_note": "Categorías calculadas con velocidad mínima registrada en los puntos de curva de la vuelta rápida de referencia; los umbrales son una convención analítica, no una clasificación oficial FIA."
       }
     },
     {
@@ -2157,8 +2722,8 @@
       "direction": null,
       "turns": {
         "total": 17,
-        "right": null,
-        "left": null
+        "right": 6,
+        "left": 11
       },
       "drs_zones": [],
       "overtaking_zones": [],
@@ -2233,16 +2798,45 @@
       "race_statistics_reference_year": 2026,
       "analysis": {
         "curve_directions": {
-          "right": null,
-          "left": null
+          "right": 6,
+          "left": 11
         },
         "curve_types": {
-          "fast": null,
-          "medium": null,
-          "slow": null
+          "fast": 5,
+          "medium": 2,
+          "slow": 10
         },
-        "overtaking_points": null,
-        "basis": "pending"
+        "overtaking_points": 3,
+        "overtaking_locations": [
+          {
+            "turn": "T1",
+            "reason": "Frenada al final de la larga recta de Strip."
+          },
+          {
+            "turn": "T5",
+            "reason": "Frenada tras la primera sección rápida."
+          },
+          {
+            "turn": "T14",
+            "reason": "Frenada al final de la recta trasera."
+          }
+        ],
+        "basis": "telemetry_and_geometry",
+        "direction_method": "signed_curvature_from_multiviewer_centreline",
+        "speed_method": "minimum_corner_speed_at_numbered_turn_markers",
+        "speed_thresholds_kph": {
+          "fast_min": 200,
+          "medium_min": 120,
+          "slow_max_exclusive": 120
+        },
+        "reference_season": 2025,
+        "reference_session": "Qualifying · 2025-11-22",
+        "source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
+        "supporting_sources": [
+          "https://www.formula1.com/en/racing/2027/las-vegas",
+          "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
+        ],
+        "quality_note": "Categorías calculadas con velocidad mínima registrada en los puntos de curva de la vuelta rápida de referencia; los umbrales son una convención analítica, no una clasificación oficial FIA."
       }
     },
     {
@@ -2265,8 +2859,8 @@
       "direction": null,
       "turns": {
         "total": 16,
-        "right": null,
-        "left": null
+        "right": 10,
+        "left": 6
       },
       "drs_zones": [],
       "overtaking_zones": [],
@@ -2343,16 +2937,41 @@
       "race_statistics_reference_year": 2026,
       "analysis": {
         "curve_directions": {
-          "right": null,
-          "left": null
+          "right": 10,
+          "left": 6
         },
         "curve_types": {
-          "fast": null,
-          "medium": null,
-          "slow": null
+          "fast": 10,
+          "medium": 5,
+          "slow": 1
         },
-        "overtaking_points": null,
-        "basis": "pending"
+        "overtaking_points": 2,
+        "overtaking_locations": [
+          {
+            "turn": "T1",
+            "reason": "Frenada al final de la recta principal."
+          },
+          {
+            "turn": "T6",
+            "reason": "Frenada tras la secuencia rápida y la recta intermedia."
+          }
+        ],
+        "basis": "telemetry_and_geometry",
+        "direction_method": "signed_curvature_from_multiviewer_centreline",
+        "speed_method": "minimum_corner_speed_at_numbered_turn_markers",
+        "speed_thresholds_kph": {
+          "fast_min": 200,
+          "medium_min": 120,
+          "slow_max_exclusive": 120
+        },
+        "reference_season": 2025,
+        "reference_session": "Qualifying · 2025-11-29",
+        "source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
+        "supporting_sources": [
+          "https://www.formula1.com/en/racing/2027/qatar",
+          "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
+        ],
+        "quality_note": "Categorías calculadas con velocidad mínima registrada en los puntos de curva de la vuelta rápida de referencia; los umbrales son una convención analítica, no una clasificación oficial FIA."
       }
     },
     {
@@ -2375,8 +2994,8 @@
       "direction": null,
       "turns": {
         "total": 16,
-        "right": null,
-        "left": null
+        "right": 7,
+        "left": 9
       },
       "drs_zones": [],
       "overtaking_zones": [],
@@ -2451,16 +3070,41 @@
       "race_statistics_reference_year": 2026,
       "analysis": {
         "curve_directions": {
-          "right": null,
-          "left": null
+          "right": 7,
+          "left": 9
         },
         "curve_types": {
-          "fast": null,
-          "medium": null,
-          "slow": null
+          "fast": 6,
+          "medium": 5,
+          "slow": 5
         },
-        "overtaking_points": null,
-        "basis": "pending"
+        "overtaking_points": 2,
+        "overtaking_locations": [
+          {
+            "turn": "T6",
+            "reason": "Frenada al final de la larga recta entre T5 y T6."
+          },
+          {
+            "turn": "T9",
+            "reason": "Frenada tras la segunda recta larga."
+          }
+        ],
+        "basis": "telemetry_and_geometry",
+        "direction_method": "signed_curvature_from_multiviewer_centreline",
+        "speed_method": "minimum_corner_speed_at_numbered_turn_markers",
+        "speed_thresholds_kph": {
+          "fast_min": 200,
+          "medium_min": 120,
+          "slow_max_exclusive": 120
+        },
+        "reference_season": 2025,
+        "reference_session": "Qualifying · 2025-12-06",
+        "source": "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json",
+        "supporting_sources": [
+          "https://www.formula1.com/en/racing/2027/united-arab-emirates",
+          "https://github.com/martintxortiz/f1data/blob/main/data/circuits.json"
+        ],
+        "quality_note": "Categorías calculadas con velocidad mínima registrada en los puntos de curva de la vuelta rápida de referencia; los umbrales son una convención analítica, no una clasificación oficial FIA."
       }
     }
   ]
