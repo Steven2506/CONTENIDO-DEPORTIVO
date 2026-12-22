@@ -47,3 +47,8 @@
 .wolf-football .section-heading .eyebrow,.wolf-football .scoreboard-heading .eyebrow{color:#68e0ae}
 .wolf-football .tab-button.active,.wolf-football .view-button.active{border-color:#45d69b;color:#75e8b8}
 .wolf-football .live-dot,.wolf-football .connection-dot{background:#45d69b;box-shadow:0 0 12px #45d69b}
+
+.wolf-topbar .navbar,.wolf-topbar .menu-toggle{display:none}
+.motogp-gp-page{--wolf-accent:#ff9d42;--wolf-accent-2:#ff4d35;background-color:#090b0e!important;background-image:radial-gradient(ellipse at 86% 4%,#ff9d4215,transparent 34rem),linear-gradient(145deg,#090a0d,#08090c 68%,#101115)!important;color:var(--wolf-paper)}
+.motogp-gp-page .gp-hero,.motogp-gp-page .gp-section,.motogp-gp-page .gp-countdown-panel,.motogp-gp-page .gp-facts>div{border-color:#ffffff20;border-radius:3px;background:linear-gradient(145deg,#1b1b1d,#101216);box-shadow:var(--wolf-shadow)}
+.motogp-gp-page .gp-country,.motogp-gp-page .gp-countdown-kicker,.motogp-gp-page .gp-data-tag,.motogp-gp-page .gp-result-link{color:#ffad59}
