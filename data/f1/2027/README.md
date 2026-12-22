@@ -8,7 +8,7 @@ Esta carpeta es la fuente de datos estructurada de la temporada 2027. Se mantien
 - `calendar.json`: 24 Grandes Premios, fechas oficiales de fin de semana y fines de semana Sprint.
 - `teams.json`: fichas de las 11 escuderías de la parrilla 2027, con datos pendientes identificados y fuentes asociadas.
 - `drivers.json`: fichas de los 22 pilotos de la parrilla 2027, con estadísticas y datos biográficos sujetos a su nivel de verificación.
-- `circuits.json`: ficha técnica de los 24 trazados, con mapas oficiales F1 2027 enlazados, clasificación del tipo de circuito, descripción técnica resumida, estadísticas históricas y fuentes. Los mapas se referencian desde media.formula1.com y no se copian al repositorio; comprobar los términos de uso antes de alojar copias locales. Las cifras no corroboradas siguen en `null`.
+- `circuits.json`: ficha técnica de los 24 trazados, con mapas oficiales F1 2027 enlazados, perfil técnico, estadísticas históricas y `analysis` con direcciones, categorías de velocidad y principales zonas de adelantamiento documentadas. Los mapas se referencian desde media.formula1.com y no se copian al repositorio; comprobar los términos de uso antes de alojar copias locales. Las cifras no corroboradas siguen en `null`.
 - `standings.json`: clasificación de pilotos y constructores, con espacio para snapshots por ronda.
 - `results.json`: resultados por Gran Premio y sesión.
 
@@ -19,8 +19,10 @@ Esta carpeta es la fuente de datos estructurada de la temporada 2027. Se mantien
 - Las fichas admiten `sources` y `verificationStatus` para poder auditar cada dato.
 - Valores desconocidos: `null` o listas vacías. No introducir ceros como sustituto de información pendiente.
 - Récord oficial de carrera y récord absoluto de vuelta son campos distintos.
-- Curvas a derecha e izquierda se cuentan según la configuración exacta de trazado utilizada por F1 en 2027.
-- Zonas de adelantamiento y DRS se separan: no son conceptos equivalentes.
+- Direcciones de curva: derivadas de la curvatura local de la línea central y de marcadores de curva MultiViewer/FastF1; Bahréin, Portimão e Istanbul Park se ajustan a especificaciones publicadas por los operadores/FIA. La suma derecha+izquierda debe coincidir con el total oficial de curvas.
+- Categorías de velocidad: para los circuitos con telemetría disponible se usa la velocidad mínima en el marcador de cada curva de la vuelta rápida de clasificación de referencia; rápida ≥200 km/h, media 120–199 km/h y lenta <120 km/h. Los umbrales son una convención analítica de WOLFGAMES, no una clasificación oficial FIA. Portimão e Istanbul Park usan una clasificación técnica cualitativa basada en guías oficiales y se identifican como estimación. Cada ficha conserva el año, sesión y enlaces de la fuente de telemetría o de la documentación técnica usada.
+- Adelantamientos: `overtaking_points` cuenta oportunidades principales seleccionadas editorialmente; `overtaking_locations` indica las curvas y el motivo. No es un recuento oficial FIA ni equivale al número de zonas DRS/Straight Mode.
+- Zonas de adelantamiento y DRS/Straight Mode se separan: no son conceptos equivalentes.
 
 ## Imágenes de circuitos
 

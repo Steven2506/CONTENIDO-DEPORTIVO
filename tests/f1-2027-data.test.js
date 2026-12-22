@@ -22,14 +22,25 @@ test("la base F1 2027 contiene 24 rondas y 10 fines de semana Sprint",()=>{
 
 test("las fichas de circuito cubren las 24 rondas sin inventar datos técnicos",()=>{
   const calendar=read("calendar.json"),circuits=read("circuits.json");
+  const publishedDirectionCounts={
+    bahrain:[9,6],"saudi-arabia":[11,16],japan:[10,8],china:[9,7],miami:[7,12],
+    austria:[7,3],"great-britain":[10,8],hungary:[8,6],italy:[7,4],
+    portugal:[9,6],turkiye:[6,8],qatar:[10,6],"abu-dhabi":[7,9]
+  };
   assert.equal(circuits.items.length,24);
   for(const event of calendar.events){
     const circuit=circuits.items.find(item=>item.id===event.id);
     assert.ok(circuit,"Falta ficha de "+event.id);
     assert.equal(circuit.round,event.round);
     assert.equal(circuit.country,event.country);
-    assert.equal(circuit.turns.right,null);
-    assert.equal(circuit.turns.left,null);
+    assert.equal(circuit.turns.right+circuit.turns.left,circuit.turns.total);
+    if(publishedDirectionCounts[circuit.id]) assert.deepEqual([circuit.turns.right,circuit.turns.left],publishedDirectionCounts[circuit.id]);
+    assert.deepEqual(circuit.analysis.curve_directions,{right:circuit.turns.right,left:circuit.turns.left});
+    assert.equal(circuit.analysis.curve_types.fast+circuit.analysis.curve_types.medium+circuit.analysis.curve_types.slow,circuit.turns.total);
+    assert.equal(circuit.analysis.overtaking_points,circuit.analysis.overtaking_locations.length);
+    assert.ok(circuit.analysis.reference_season>=2021);
+    assert.ok(circuit.analysis.source);
+    assert.ok(["telemetry_and_geometry","technical_estimate"].includes(circuit.analysis.basis));
     if(circuit.lap_records.official_race!==null){
       assert.match(circuit.lap_records.official_race.time,/^\d:\d{2}\.\d{3}$/);
       assert.ok(circuit.lap_records.official_race.driver);
@@ -61,7 +72,7 @@ test("las fichas de circuito cubren las 24 rondas sin inventar datos técnicos",
   assert.equal(circuits.items.filter(c=>c.images.track_map!==null).length,24);
   assert.equal(circuits.items.filter(c=>c.technical_profile?.highlights?.length).length,24);
   assert.equal(circuits.items.filter(c=>c.sectors.length===3).length,19);
-  // Solo estos cuatro trazados quedan sin longitudes de sector documentadas.
+  // Estos cinco trazados quedan sin longitudes de sector documentadas.
   assert.deepEqual(circuits.items.filter(c=>c.sectors.length===0).map(c=>c.id).sort(),["azerbaijan","bahrain","portugal","saudi-arabia","turkiye"]);
   assert.equal(circuits.items.filter(c=>c.coordinates!==null).length,24);
   for(const circuit of circuits.items){
