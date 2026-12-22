@@ -22,6 +22,11 @@ test("la base F1 2027 contiene 24 rondas y 10 fines de semana Sprint",()=>{
 
 test("las fichas de circuito cubren las 24 rondas sin inventar datos técnicos",()=>{
   const calendar=read("calendar.json"),circuits=read("circuits.json");
+  const publishedDirectionCounts={
+    bahrain:[9,6],"saudi-arabia":[11,16],japan:[10,8],china:[9,7],miami:[7,12],
+    austria:[7,3],"great-britain":[10,8],hungary:[8,6],italy:[7,4],
+    portugal:[9,6],turkiye:[6,8],qatar:[10,6],"abu-dhabi":[7,9]
+  };
   assert.equal(circuits.items.length,24);
   for(const event of calendar.events){
     const circuit=circuits.items.find(item=>item.id===event.id);
@@ -29,6 +34,7 @@ test("las fichas de circuito cubren las 24 rondas sin inventar datos técnicos",
     assert.equal(circuit.round,event.round);
     assert.equal(circuit.country,event.country);
     assert.equal(circuit.turns.right+circuit.turns.left,circuit.turns.total);
+    if(publishedDirectionCounts[circuit.id]) assert.deepEqual([circuit.turns.right,circuit.turns.left],publishedDirectionCounts[circuit.id]);
     assert.deepEqual(circuit.analysis.curve_directions,{right:circuit.turns.right,left:circuit.turns.left});
     assert.equal(circuit.analysis.curve_types.fast+circuit.analysis.curve_types.medium+circuit.analysis.curve_types.slow,circuit.turns.total);
     assert.equal(circuit.analysis.overtaking_points,circuit.analysis.overtaking_locations.length);
