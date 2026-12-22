@@ -25,3 +25,5 @@
 .f27-session-note,.f27-session-pending{margin:8px 0 0;color:#82909d;font-size:.57rem;line-height:1.45}
 .f27-session-pending{padding:10px 0}
 @media(max-width:600px){.f27-session-times{padding:10px 9px}.f27-session-heading,.f27-session-row{grid-template-columns:minmax(0,1.2fr) minmax(48px,.7fr) minmax(48px,.7fr);gap:5px}}
+
+.f27-session-note a{color:#c5f18a;text-decoration:underline;text-underline-offset:2px}
