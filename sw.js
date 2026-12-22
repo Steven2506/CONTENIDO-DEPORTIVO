@@ -1,6 +1,6 @@
 "use strict";
 
-const CACHE_VERSION="wolfgames-pwa-20261215-f1-2027-licensed-portraits";
+const CACHE_VERSION="wolfgames-pwa-20261222-f1-calendar-inline2";
 const SHELL_CACHE=`${CACHE_VERSION}-shell`;
 const RUNTIME_CACHE=`${CACHE_VERSION}-runtime`;
 const APP_SHELL=[
@@ -11,8 +11,8 @@ const APP_SHELL=[
   "./F1.html",
   "./F1-2027-preview.html",
   "./F1-2027-calendar.html",
-  "./f1-2027-calendar.css?v=1",
-  "./f1-2027-calendar.js?v=1",
+  "./f1-2027-calendar.css?v=2",
+  "./f1-2027-calendar.js?v=2",
   "./data/f1/2027/calendar.json",
   "./F1-2027-fernando-alonso.html",
   "./f1-2027-driver.css?v=1",
