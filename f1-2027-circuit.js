@@ -16,14 +16,14 @@ function renderDNA(c){
   metric("Curvas totales",c.turns?.total),
   metric("A derechas",dirs.right),
   metric("A izquierdas",dirs.left),
-  metric("Rápidas · ≥200 km/h",types.fast),
-  metric("Medias · 120–199 km/h",types.medium),
-  metric("Lentas · <120 km/h",types.slow),
+  metric("Rápidas",types.fast),
+  metric("Medias",types.medium),
+  metric("Lentas",types.slow),
   metric("Puntos de adelantamiento",a.overtaking_points)
  ].join("");
  const locations=a.overtaking_locations||[];
  $("f27-circuit-overtaking").innerHTML=locations.map(x=>'<article class="f27-overtake-card"><strong>'+esc(x.turn)+'</strong><span>'+esc(x.reason)+'</span></article>').join("");
- $("f27-circuit-dna-note").textContent=(a.quality_note||"")+ " Referencia: "+(a.reference_season||"sin año")+" · "+(a.reference_session||"sesión no especificada")+". Los puntos de adelantamiento son una selección técnica de oportunidades principales, no una cifra oficial de la FIA.";
+ $("f27-circuit-dna-note").textContent=(a.quality_note||"")+ " Referencia: "+(a.reference_season||"sin año")+" · "+(a.reference_session||"sesión no especificada")+". En telemetría: rápidas ≥200 km/h, medias 120–199 km/h y lentas <120 km/h. Los puntos de adelantamiento son una selección técnica de oportunidades principales, no una cifra oficial de la FIA.";
 }
 async function init(){
  try{
