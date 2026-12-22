@@ -15,3 +15,25 @@
 .f27-overtake-card strong{flex:0 0 auto;color:#c5f18a;font-size:.95rem;min-width:34px}
 .f27-overtake-card span{color:#c1cbd4;font-size:.86rem;line-height:1.45}
 @media(max-width:560px){.f27-overtake-grid{grid-template-columns:1fr}}
+
+
+/* RACING PULSE · fichas técnicas de circuito */
+:root{--rp-red:#ff3b35;--rp-orange:#ff6a00}
+.f27-circuit-main{max-width:1240px}
+.f27-back-link,.f27-circuit-bottom a,.f27-circuit-link,.f27-circuit-section a{color:#ff9257}
+.f27-circuit-hero{position:relative;margin:20px 0 24px;padding:clamp(28px,5vw,58px);overflow:hidden;border:1px solid #ff563b55;border-radius:20px;background:radial-gradient(ellipse at 85% 20%,#ff6a0028,transparent 42%),linear-gradient(115deg,#191318,#0a0b10 72%);box-shadow:0 22px 65px #0008}
+.f27-circuit-hero:after{content:"";position:absolute;right:-90px;bottom:-180px;width:360px;height:360px;border:1px solid #ff6a0045;border-radius:50%;box-shadow:0 0 0 35px #ff3b350c,0 0 0 75px #ff6a0008;pointer-events:none}
+.f27-circuit-kicker{color:#ff765c}
+.f27-circuit-round{color:#ff9a55}
+.f27-circuit-hero h1{max-width:900px;font-size:clamp(2.5rem,6.5vw,5.2rem);font-style:italic;letter-spacing:-.055em}
+.f27-circuit-map-wrap{position:relative;z-index:1;border-color:#ffffff25;background:#111217}
+.f27-circuit-stats article,.f27-circuit-records article,.f27-dna-metric,.f27-sector-card,.f27-overtake-card{border-color:#ffffff20;background:linear-gradient(145deg,#191a20,#0d0e13);box-shadow:0 10px 26px #0004}
+.f27-circuit-stats strong,.f27-circuit-records strong,.f27-dna-metric strong,.f27-overtake-card strong{color:#ff8a45}
+.f27-circuit-section{border-color:#ffffff1b}
+.f27-circuit-section h2{font-style:italic;letter-spacing:-.035em}
+.f27-circuit-subheading{color:#ff9a55}
+.f27-circuit-note{padding:12px 14px;border-left:2px solid var(--rp-orange);background:#ff6a000c}
+.f27-circuit-bottom{padding-top:18px;border-top:1px solid #ffffff1b}
+.f27-google-calendar{border-color:#ff6a0055;background:#ff6a0014;color:#ff9a55}
+@media(max-width:650px){.f27-circuit-hero{padding:26px 20px;border-radius:15px}}
+
