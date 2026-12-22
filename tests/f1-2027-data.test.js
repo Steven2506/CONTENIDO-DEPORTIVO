@@ -28,12 +28,13 @@ test("las fichas de circuito cubren las 24 rondas sin inventar datos técnicos",
     assert.ok(circuit,"Falta ficha de "+event.id);
     assert.equal(circuit.round,event.round);
     assert.equal(circuit.country,event.country);
-    assert.equal(circuit.turns.right,null);
-    assert.equal(circuit.turns.left,null);
-    assert.deepEqual(circuit.analysis.curve_directions,{right:null,left:null});
-    assert.deepEqual(circuit.analysis.curve_types,{fast:null,medium:null,slow:null});
-    assert.equal(circuit.analysis.overtaking_points,null);
-    assert.equal(circuit.analysis.basis,"pending");
+    assert.equal(circuit.turns.right+circuit.turns.left,circuit.turns.total);
+    assert.deepEqual(circuit.analysis.curve_directions,{right:circuit.turns.right,left:circuit.turns.left});
+    assert.equal(circuit.analysis.curve_types.fast+circuit.analysis.curve_types.medium+circuit.analysis.curve_types.slow,circuit.turns.total);
+    assert.equal(circuit.analysis.overtaking_points,circuit.analysis.overtaking_locations.length);
+    assert.ok(circuit.analysis.reference_season>=2021);
+    assert.ok(circuit.analysis.source);
+    assert.ok(["telemetry_and_geometry","technical_estimate"].includes(circuit.analysis.basis));
     if(circuit.lap_records.official_race!==null){
       assert.match(circuit.lap_records.official_race.time,/^\d:\d{2}\.\d{3}$/);
       assert.ok(circuit.lap_records.official_race.driver);
