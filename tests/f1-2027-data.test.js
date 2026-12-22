@@ -30,6 +30,10 @@ test("las fichas de circuito cubren las 24 rondas sin inventar datos técnicos",
     assert.equal(circuit.country,event.country);
     assert.equal(circuit.turns.right,null);
     assert.equal(circuit.turns.left,null);
+    assert.deepEqual(circuit.analysis.curve_directions,{right:null,left:null});
+    assert.deepEqual(circuit.analysis.curve_types,{fast:null,medium:null,slow:null});
+    assert.equal(circuit.analysis.overtaking_points,null);
+    assert.equal(circuit.analysis.basis,"pending");
     if(circuit.lap_records.official_race!==null){
       assert.match(circuit.lap_records.official_race.time,/^\d:\d{2}\.\d{3}$/);
       assert.ok(circuit.lap_records.official_race.driver);
@@ -61,7 +65,7 @@ test("las fichas de circuito cubren las 24 rondas sin inventar datos técnicos",
   assert.equal(circuits.items.filter(c=>c.images.track_map!==null).length,24);
   assert.equal(circuits.items.filter(c=>c.technical_profile?.highlights?.length).length,24);
   assert.equal(circuits.items.filter(c=>c.sectors.length===3).length,19);
-  // Solo estos cuatro trazados quedan sin longitudes de sector documentadas.
+  // Estos cinco trazados quedan sin longitudes de sector documentadas.
   assert.deepEqual(circuits.items.filter(c=>c.sectors.length===0).map(c=>c.id).sort(),["azerbaijan","bahrain","portugal","saudi-arabia","turkiye"]);
   assert.equal(circuits.items.filter(c=>c.coordinates!==null).length,24);
   for(const circuit of circuits.items){
