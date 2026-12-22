@@ -6,3 +6,8 @@
 .f27-inline-calendar .f27-calendar-grid{margin-top:0}
 .f27-inline-note{margin:20px 0 0;color:#9eabb7;font-size:.8rem}
 @media(max-width:600px){.f27-inline-calendar .f27-calendar-controls{display:grid;grid-template-columns:1fr}.f27-inline-calendar .f27-calendar-search input{width:100%;min-width:0}}
+
+/* Acceso directo para guardar cada fin de semana en Google Calendar */
+.f27-google-calendar{display:flex;align-items:center;justify-content:center;gap:7px;margin-top:13px;padding:10px 12px;border:1px solid #536a3c;border-radius:8px;background:#a8e84a12;color:#c5f18a;text-decoration:none;font-size:.76rem;font-weight:750;transition:background .2s,border-color .2s,color .2s}
+.f27-google-calendar:hover,.f27-google-calendar:focus-visible{background:#a8e84a24;border-color:#a8e84a;color:#e0ffad}
+.f27-google-calendar:focus-visible{outline:2px solid #a8e84a;outline-offset:3px}
