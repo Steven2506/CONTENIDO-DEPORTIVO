@@ -90,3 +90,15 @@
 .f1-2027-launch-link{display:inline-flex;align-items:center;gap:16px;flex:none;padding:13px 17px;border-radius:7px;background:#ff334f;color:#fff;text-decoration:none;font-size:.7rem;font-weight:950;letter-spacing:.08em;transition:transform .2s,background .2s}
 .f1-2027-launch-link:hover{transform:translateY(-2px);background:#ff5269}
 @media(max-width:620px){.f1-2027-launch{align-items:flex-start;flex-direction:column}.f1-2027-launch-link{width:100%;justify-content:space-between}}
+
+
+/* RACING PULSE · acceso desde la página principal de F1 */
+.f1-2027-launch{border-color:#ff6a0055;background:radial-gradient(ellipse at 85% 50%,#ff6a0028,transparent 42%),linear-gradient(115deg,#1b1519,#0b0c11);box-shadow:0 18px 42px #0006}
+.f1-2027-launch-tag{color:#ff8a45}
+.f1-2027-launch-link{background:linear-gradient(110deg,#ff3b35,#ff6a00);box-shadow:0 8px 22px #ff3b3528}
+.f1-2027-launch-link:hover{background:linear-gradient(110deg,#ff5148,#ff812b)}
+.f27-inline-calendar{position:relative;margin-top:55px;padding:34px 0 0;border-top:1px solid #ff6a0040}
+.f27-inline-calendar .f1-section-heading h2{color:#f5f6f8}
+.f27-inline-calendar .eyebrow,.f27-inline-calendar .f1-section-note{color:#ff8a45}
+.f27-inline-calendar .f1-section-note{border-color:#ff6a0040;background:#ff6a000c}
+.f27-inline-calendar .f1-calendar-intro{color:#aab1bf}
