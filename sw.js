@@ -1,6 +1,6 @@
 "use strict";
 
-const CACHE_VERSION="wolfgames-pwa-20261222-f1-high-priority1";
+const CACHE_VERSION="wolfgames-pwa-20261222-racing-pulse1";
 const SHELL_CACHE=`${CACHE_VERSION}-shell`;
 const RUNTIME_CACHE=`${CACHE_VERSION}-runtime`;
 const APP_SHELL=[
@@ -12,18 +12,18 @@ const APP_SHELL=[
   "./F1-2027-preview.html",
   "./F1-2027-calendar.html",
   "./F1-2027-circuit.html",
-  "./f1-2027-circuit.css?v=2",
+  "./f1-2027-circuit.css?v=3",
   "./f1-2027-circuit.js?v=2",
   "./data/f1/2027/circuits.json",
-  "./f1-2027-calendar.css?v=5",
+  "./f1-2027-calendar.css?v=6",
   "./f1-2027-calendar.js?v=5",
   "./data/f1/2027/calendar.json",
   "./F1-2027-fernando-alonso.html",
-  "./f1-2027-driver.css?v=1",
+  "./f1-2027-driver.css?v=2",
   "./f1-2027-driver.js?v=1",
-  "./f1-2027-preview.css?v=5",
+  "./f1-2027-preview.css?v=7",
   "./f1-2027-preview.js?v=6",
-  "./f1-2027-driver-profile.css?v=1",
+  "./f1-2027-driver-profile.css?v=2",
   "./f1-2027-driver-profile.js?v=1",
   "./F1-2027-kimi-antonelli.html",
   "./F1-2027-george-russell.html",
