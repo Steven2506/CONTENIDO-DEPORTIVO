@@ -119,3 +119,23 @@
 @media(max-width:850px){.f27-hero{background-position:58% center}}
 @media(max-width:560px){.f27-hero{background-position:61% center}}
 
+
+
+/* Racing Pulse integration: keep the 2027 grid inside the F1 Race Control experience. */
+.f1-2027-page{background-color:#08090c;background-image:radial-gradient(ellipse at 12% 5%,rgba(255,59,53,.13),transparent 38rem),radial-gradient(ellipse at 92% 34%,rgba(255,106,0,.07),transparent 34rem),linear-gradient(180deg,#0b0d12,#08090c 68%,#0b0d12)}
+.f1-2027-page .f27-hero{border-radius:3px;border-color:#ffffff20;background:radial-gradient(circle at 78% 45%,#ff3b351b,transparent 35%),linear-gradient(120deg,#171a20,#0b0d12 72%);box-shadow:0 24px 60px #0007}
+.f1-2027-page .f27-hero:after{background:linear-gradient(90deg,transparent,var(--rp-red) 22%,var(--rp-orange) 78%,transparent)}
+.f1-2027-page .f27-kicker span{background:var(--rp-orange);box-shadow:0 0 14px var(--rp-orange)}
+.f1-2027-page .f27-season,.f1-2027-page .f27-overline{color:#ff765c}
+.f1-2027-page .f27-hero h1 em{color:var(--rp-red)}
+.f1-2027-page .f27-ring{border-color:#ff3b3545;box-shadow:0 0 0 22px #ff3b3508,0 0 0 50px #ffffff05,0 0 65px #ff3b3520}
+.f1-2027-page .f27-ring:before{border-color:#ff6a0044}
+.f1-2027-page .f27-toolbar h2{font-style:normal}
+.f1-2027-page .f27-search,.f1-2027-page .f27-select-label{border-radius:3px;background:#11141b}
+.f1-2027-page .f27-team{border-radius:3px;background:linear-gradient(145deg,#15181e,#0c0e13)}
+.f1-2027-page .f27-team-head{background:linear-gradient(90deg,color-mix(in srgb,var(--team-accent) 13%,transparent),#ffffff03 78%)}
+.f1-2027-page .f27-driver{border-radius:2px}
+.f1-2027-page .f27-note{border-color:#ff6a0030;border-radius:3px;background:linear-gradient(100deg,#ff3b350d,#ff6a0008)}
+.f1-2027-page .f27-note>span{background:#ff6a0022;color:#ff9a54}
+.f1-2027-page .f27-season-nav a{border-radius:2px}
+@media(max-width:900px){.f1-race-control .f1-app-shell{grid-template-columns:1fr}.f1-race-control .f1-sidebar{position:relative;height:auto;padding:14px}.f1-race-control .f1-side-nav{grid-template-columns:repeat(2,minmax(0,1fr))}.f1-race-control .f1-sidebar-bottom{display:none}.f1-race-control #contenido{width:min(100% - 28px,1440px)}}

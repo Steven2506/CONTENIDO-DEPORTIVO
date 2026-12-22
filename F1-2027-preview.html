@@ -2,18 +2,39 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; connect-src 'self' https://api.open-meteo.com https://api.jolpi.ca; frame-src https://player.twitch.tv https://www.twitch.tv; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Descubre la parrilla de Fórmula 1 2027: pilotos, escuderías y perfiles en WOLFGAMES.">
-<meta name="theme-color" content="#090b10">
-<title>F1 2027 · Pilotos y equipos | WOLFGAMES</title>
-<link rel="stylesheet" href="diseno.css?v=20261102-connectivity-health1">
-<link rel="stylesheet" href="f1-2027-preview.css?v=7">
+<meta name="theme-color" content="#08090c">
+<title>F1 2027 · Parrilla | WOLFGAMES</title>
+<link rel="stylesheet" href="diseno.css?v=20261222-identity-fix1">
+<link rel="stylesheet" href="f1.css?v=20261222-race-control4">
+<link rel="stylesheet" href="f1-2027-preview.css?v=8">
+<link rel="stylesheet" href="wolfgames-ui.css?v=20261222-ui1">
 <script src="site.js?v=20261102-connectivity1" defer></script>
 <script src="f1-2027-preview.js?v=6" defer></script>
 </head>
-<body class="f1-page f1-2027-page">
+<body class="f1-page f1-race-control f1-2027-page">
 <a class="skip-link" href="#contenido">Saltar al contenido</a>
-<div data-site-header data-title="F1 2027"></div>
+<div class="f1-app-shell">
+<aside class="f1-sidebar" aria-label="Navegación de Fórmula 1">
+<a class="f1-brand" href="index.html"><span class="f1-brand-mark">W</span><span>WOLFGAMES<span>RACE CONTROL</span></span></a>
+<div class="f1-sidebar-label">RACE OPERATIONS</div>
+<nav class="f1-side-nav">
+<a href="F1.html#race-control"><span>▦</span> Dashboard</a>
+<a href="F1.html#f27-inline-title"><span>◷</span> Calendario</a>
+<a href="F1.html#championship"><span>♜</span> Clasificación</a>
+<a class="is-active" aria-current="page" href="F1-2027-preview.html"><span>♧</span> Parrilla 2027</a>
+<a href="F1.html#latest-race"><span>▤</span> Últimos resultados</a>
+<a href="index.html"><span>⌂</span> WOLFGAMES HQ</a>
+<a href="MotoGP.html"><span>◈</span> MotoGP · Pit Wall</a>
+<a href="deportes.html"><span>♜</span> Fútbol</a>
+<a href="directos.html"><span>▶</span> Gaming & contenido</a>
+</nav>
+<div class="f1-sidebar-bottom"><span class="f1-sidebar-pulse"></span><div><strong>RACE CONTROL</strong><small>WOLFGAMES · MOTORSPORT</small></div></div>
+</aside>
+<div class="f1-workspace">
+<div class="f1-topbar" data-site-header data-title="FORMULA 1 · PARRILLA 2027"></div>
 <main id="contenido" class="f27-main">
 <header class="f27-hero">
   <div class="f27-hero-copy">
@@ -25,7 +46,7 @@
   </div>
   <div class="f27-hero-art" aria-hidden="true"><div class="f27-ring"></div><div class="f27-car-mark">F1</div><div class="f27-hero-caption"><span>SEASON</span><strong>2027</strong><span>GRID ROSTER</span></div><div class="f27-hero-index">01 <i>/ 11 TEAMS</i></div></div>
 </header>
-<nav class="f27-season-nav" aria-label="Temporada 2027"><a href="F1-2027-calendar.html">Calendario 2027 ↗</a><a href="F1.html">Temporada 2026</a></nav>
+<nav class="f27-season-nav" aria-label="Temporada 2027"><a href="F1-2027-calendar.html">Calendario 2027 ↗</a><a href="F1.html">Volver a Race Control</a></nav>
 <section class="f27-toolbar" aria-label="Buscar pilotos">
   <div><p class="f27-overline">PARRILLA OFICIAL</p><h2>Los protagonistas</h2><p class="f27-muted">Explora los pilotos por equipo o busca por nombre, dorsal y nacionalidad.</p></div>
   <div class="f27-controls"><label class="f27-search"><span aria-hidden="true">⌕</span><input id="driver-search" type="search" placeholder="Buscar piloto…" autocomplete="off"></label><label class="f27-select-label"><span class="sr-only">Filtrar por equipo</span><select id="team-filter"><option value="all">Todos los equipos</option></select></label></div>
@@ -34,6 +55,9 @@
 <section id="team-grid" class="f27-team-grid" aria-label="Pilotos agrupados por escudería"></section>
 <section class="f27-note"><span>i</span><p>Versión preliminar. La parrilla y las relaciones piloto-equipo están cargadas desde la base de datos del proyecto. Los dorsales pendientes, fotografías y estadísticas aún no confirmadas se mostrarán como pendientes, sin inventar información.</p></section>
 </main>
+</div>
+</div>
 <div data-site-footer></div>
 <canvas id="particles" aria-hidden="true"></canvas>
-</body></html>
+</body>
+</html>
