@@ -5,7 +5,7 @@ if(!grid)return;
 const search=document.getElementById("f27-calendar-search");
 const filter=document.getElementById("f27-calendar-filter");
 const status=document.getElementById("f27-calendar-status");
-let events=[];
+let events=[],sessionTimesSourceUrl="";
 const esc=value=>String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const dateParts=iso=>{const d=new Date(iso+"T12:00:00Z");return {day:new Intl.DateTimeFormat("es-ES",{day:"2-digit",timeZone:"UTC"}).format(d),month:new Intl.DateTimeFormat("es-ES",{month:"long",timeZone:"UTC"}).format(d).toUpperCase()}};
 const weekend=e=>{const a=dateParts(e.weekend.start),b=dateParts(e.weekend.end);return a.month===b.month?{label:a.day+" — "+b.day,month:a.month}:{label:a.day+" "+a.month+" — "+b.day,month:b.month}};
@@ -35,7 +35,7 @@ const timeMarkup=e=>{
 const googleCalendarUrl=e=>{
  const addOneDay=iso=>addDays(iso,1).replace(/-/g,"");
  const start=e.weekend.start.replace(/-/g,""),end=addOneDay(e.weekend.end);
- const details=["Fin de semana del "+e.name+" en WOLFGAMES.","Horarios oficiales (hora local / hora peninsular española):",...sessionRows(e).map(r=>r.label+" ("+r.day+"): "+r.time+" / "+madridTime(r.date,r.time,e.timezone)),"Fuente: Formula1.com · horarios oficiales 2027."].join("\n");
+ const details=["Fin de semana del "+e.name+" en WOLFGAMES.","Horarios oficiales (hora local / hora peninsular española):",...sessionRows(e).map(r=>r.label+": "+r.time+" / "+madridTime(r.date,r.time,e.timezone)),"Fuente: Formula1.com · horarios oficiales 2027."].join("\n");
  return "https://calendar.google.com/calendar/render?action=TEMPLATE&text="+encodeURIComponent(e.name+" · F1 2027")+"&dates="+start+"/"+end+"&location="+encodeURIComponent(e.circuit+", "+e.location+", "+e.country)+"&details="+encodeURIComponent(details);
 };
 function render(){
@@ -49,7 +49,7 @@ async function init(){
   const response=await fetch(DATA_URL,{cache:"no-store"});if(!response.ok)throw new Error("HTTP "+response.status);
   const data=await response.json();
   if(data.season!==2027||!Array.isArray(data.events)||data.events.length!==24)throw new Error("El calendario no supera la validación básica.");
-  events=data.events;
+  events=data.events;sessionTimesSourceUrl=data.sessionTimesSource||"";
   if(events.some(e=>!e.timezone||!e.sessionTimes?.qualifying||!e.sessionTimes?.race||(e.sprint&&!e.sessionTimes.sprint)))throw new Error("Faltan horarios oficiales en uno o más Grandes Premios.");
   const total=document.getElementById("f27-total-races"),sprints=document.getElementById("f27-total-sprints");
   if(total)total.textContent=events.length;if(sprints)sprints.textContent=events.filter(e=>e.sprint).length;
