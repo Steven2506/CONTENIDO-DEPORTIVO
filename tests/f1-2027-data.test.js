@@ -20,6 +20,19 @@ test("la base F1 2027 contiene 24 rondas y 10 fines de semana Sprint",()=>{
   }
 });
 
+test("el calendario incluye horarios oficiales locales y conversiones con zona horaria",()=>{
+  const calendar=read("calendar.json");
+  assert.ok(calendar.sessionTimesSource && calendar.sessionTimesVerifiedAt);
+  assert.equal(calendar.events.filter(e=>e.sessionTimes?.race && e.sessionTimes?.qualifying && e.timezone).length,24);
+  assert.equal(calendar.events.filter(e=>e.sprint && e.sessionTimes?.sprint).length,10);
+  assert.equal(calendar.events.filter(e=>!e.sprint && e.sessionTimes?.sprint===null).length,14);
+  for(const event of calendar.events){
+    assert.match(event.sessionTimes.race,/^\\d{2}:\\d{2}$/);
+    assert.match(event.sessionTimes.qualifying,/^\\d{2}:\\d{2}$/);
+    assert.ok(event.timezone.includes("/"));
+  }
+});
+
 test("las fichas de circuito cubren las 24 rondas sin inventar datos técnicos",()=>{
   const calendar=read("calendar.json"),circuits=read("circuits.json");
   const publishedDirectionCounts={
@@ -108,6 +121,17 @@ test("la parrilla conserva los 22 pilotos y las 11 escuderías",()=>{
   }
   assert.equal(new Set(teams.items.flatMap(t=>t.drivers)).size,22);
   assert.ok(!JSON.stringify(teams).includes("polеPositions"),"Se ha detectado una clave con letra cirílica");
+});
+
+test("los 22 perfiles tienen fotografía y atribución con licencia",()=>{
+  const drivers=read("drivers.json");
+  assert.equal(drivers.items.length,22);
+  for(const driver of drivers.items){
+    assert.match(driver.portrait,/^https:\\/\\/commons\\.wikimedia\\.org\\/wiki\\/Special:FilePath\\//);
+    assert.ok(driver.portraitCredit?.author);
+    assert.ok(driver.portraitCredit?.license);
+    assert.match(driver.portraitCredit?.url||"",/^https:\\/\\/commons\\.wikimedia\\.org\\/wiki\\/File:/);
+  }
 });
 
 test("resultados y clasificaciones admiten comenzar vacíos antes de la temporada",()=>{
