@@ -102,3 +102,135 @@
 .f27-inline-calendar .eyebrow,.f27-inline-calendar .f1-section-note{color:#ff8a45}
 .f27-inline-calendar .f1-section-note{border-color:#ff6a0040;background:#ff6a000c}
 .f27-inline-calendar .f1-calendar-intro{color:#aab1bf}
+
+
+/* =========================================================
+   RACING PULSE · renovación integral de la portada F1
+   Identidad aplicada a toda la experiencia de la sección.
+   ========================================================= */
+:root{
+  --rp-red:#ff3b35;
+  --rp-orange:#ff6a00;
+  --rp-ink:#08090d;
+  --rp-panel:#11141b;
+  --rp-line:#ffffff1c;
+  --rp-muted:#9ba3af;
+  --f1-red:var(--rp-red);
+  --f1-cyan:var(--rp-orange);
+}
+.f1-page{
+  color:#f4f5f7;
+  background-color:var(--rp-ink);
+  background-image:
+    radial-gradient(ellipse at 8% 2%,#ff3b3524,transparent 36rem),
+    radial-gradient(ellipse at 96% 28%,#ff6a0018,transparent 34rem),
+    repeating-linear-gradient(135deg,#ffffff06 0 1px,transparent 1px 9px),
+    linear-gradient(180deg,#0b0c11 0%,#08090d 58%,#0d0e13 100%);
+}
+.f1-hero{
+  border:1px solid #ff563b55;
+  border-radius:22px;
+  background:
+    radial-gradient(ellipse at 83% 18%,#ff6a0028,transparent 30rem),
+    radial-gradient(ellipse at 12% 100%,#ff3b351c,transparent 32rem),
+    linear-gradient(125deg,#191318,#090a0f 68%);
+  box-shadow:0 28px 85px #000b;
+}
+.f1-hero:after{color:#ffffff08}
+.f1-kicker{color:#e1e3e7}
+.f1-signal{background:var(--rp-orange);box-shadow:0 0 16px var(--rp-orange)}
+.f1-hero .eyebrow,.f1-round-label{color:#ff765c}
+.f1-hero h1{color:#f7f7f8;text-shadow:0 12px 45px #0008}
+.f1-hero h1 span{color:var(--rp-red);text-shadow:0 0 32px #ff3b3544}
+.f1-lead{color:#b9bdc6}
+.f1-hero-meta span{border-color:#ffffff25;background:#ffffff07;color:#aab0ba}
+.f1-hero-meta b{color:#fff}
+.f1-telemetry{
+  border-color:#ff6a0045;
+  border-radius:14px;
+  background:linear-gradient(145deg,#17151aee,#090a0feF);
+  box-shadow:inset 0 1px #ffffff0b,0 18px 40px #0006;
+}
+.telemetry-top{color:#9ba3af}
+.telemetry-live{color:#ff9a55}
+.telemetry-live i{background:var(--rp-orange);box-shadow:0 0 12px var(--rp-orange)}
+.telemetry-line{background:linear-gradient(90deg,var(--rp-red),var(--rp-orange),#ffffff12,transparent)}
+.telemetry-grid small{color:#858b96}
+.telemetry-grid strong{color:#f5f5f6}
+.telemetry-bars span{background:linear-gradient(180deg,var(--rp-orange),#ff3b3520)}
+.f1-track-line{background:linear-gradient(90deg,transparent,var(--rp-red) 18%,var(--rp-orange) 70%,transparent)}
+.f1-dashboard{gap:17px}
+.f1-next-card,.f1-side-card{
+  border:1px solid #ffffff20;
+  border-radius:15px;
+  background:linear-gradient(145deg,#191a20,#0b0c11);
+  box-shadow:0 18px 48px #0007;
+}
+.f1-next-card{padding:25px}
+.f1-side-card{padding:23px}
+.f1-next-card:before{width:48%;height:3px;background:linear-gradient(90deg,var(--rp-red),var(--rp-orange),transparent);box-shadow:0 0 20px #ff563b66}
+.f1-panel-label{color:#ff8a45}
+.f1-next-main h2,.f1-side-card h2{color:#f6f6f7}
+.f1-round-label{border-color:#ff6a0055!important;background:#ff6a0018!important;color:#ffad7a!important}
+.f1-next-countdown{border-left-color:var(--rp-orange);background:linear-gradient(100deg,#ff3b351b,#ffffff05)}
+.f1-next-countdown strong{color:#ff9a55}
+.f1-next-countdown small,.f1-panel-copy{color:#a6abb5}
+.f1-status-orb{border-color:#ff6a0066;background:radial-gradient(circle,#ff6a0028,transparent 68%)}
+.f1-status-orb span{background:var(--rp-orange);box-shadow:0 0 14px var(--rp-orange)}
+.f1-status-orb small{color:#a0a5ae}
+.f1-next-divider,.f1-result-line{background:linear-gradient(90deg,#ff6a0055,#ffffff16,transparent)}
+.f1-side-card .text-link{color:#ff9a55}
+.f1-result-card{background:radial-gradient(ellipse at 90% 10%,#ff3b3518,transparent 55%),linear-gradient(145deg,#1b1418,#0b0c11)}
+.f1-result-icon{color:var(--rp-red)}
+.f1-standings-tabs{border-color:#ffffff20;background:#08090d}
+.f1-standings-tabs button{color:#a2a7b0}
+.f1-standings-tabs button[aria-selected="true"]{background:#ff3b3524;color:#fff;box-shadow:inset 0 -2px var(--rp-orange)}
+.f1-standings-tabs button:focus-visible{outline-color:var(--rp-orange)}
+.f1-data-pending{color:#a0a6b0}
+.f1-last-race-title{color:#fff}
+.f1-result-podium li{border-left-color:var(--rp-orange);background:#ffffff08}
+.f1-result-podium li>b{color:#ff9a55}
+.f1-last-race-facts{color:#a2a8b1}
+.f1-last-race-link,.mini-action{color:#ff9a55}
+.f1-data-attribution{color:#858b95}
+.f1-data-attribution a{color:#ff9a55}
+.f1-data-attribution a:hover{color:#ffd0ad}
+.session-row{border-color:#ffffff16;border-left-color:#ff6a0066;background:#ffffff06}
+.session-row.is-live{border-left-color:var(--rp-red);background:#ff3b3516}
+.session-row small,.session-row strong{color:#dfe1e5}
+.status{background:#ffffff0b;border-color:#ffffff1c;color:#c5c8ce}
+.standing-row{border-bottom-color:#ffffff14;background:#ffffff03}
+.standing-row>b,.standing-row small{color:#9299a4}
+.standing-row>strong{color:#f0f1f3}
+.f1-data-attribution a,.f1-side-card .text-link,.f1-last-race-link,.mini-action{ text-underline-offset:3px }
+.f1-section-heading h2{color:#f5f6f8}
+.f1-section-heading .eyebrow{color:#ff765c}
+.f1-section-note{border-color:#ff6a0040;background:#ff6a000c;color:#ff9a55}
+.f1-calendar-intro{color:#aab1bf}
+.weather-box{border-color:#ff6a0035;background:linear-gradient(110deg,#ff6a0014,#ffffff05);color:#e7e5e3}
+.weather-box small{color:#aab1bf}
+.f1-2027-launch{position:relative;overflow:hidden;border-color:#ff6a0055;background:radial-gradient(ellipse at 85% 50%,#ff6a0028,transparent 42%),linear-gradient(115deg,#1b1519,#0b0c11);box-shadow:0 18px 42px #0006}
+.f1-2027-launch:after{content:"2027";position:absolute;right:17%;top:50%;transform:translateY(-50%);color:#ffffff06;font-size:clamp(5rem,12vw,10rem);font-weight:1000;font-style:italic;letter-spacing:-.08em;pointer-events:none}
+.f1-2027-launch-copy,.f1-2027-launch-link{position:relative;z-index:1}
+.f1-2027-launch-tag{color:#ff8a45}
+.f1-2027-launch-copy h2{color:#f5f6f8}
+.f1-2027-launch-copy p{color:#b2b5bd}
+.f1-2027-launch-link{background:linear-gradient(110deg,var(--rp-red),var(--rp-orange));box-shadow:0 8px 22px #ff3b3528}
+.f1-2027-launch-link:hover{background:linear-gradient(110deg,#ff5148,#ff812b)}
+.f1-2027-launch-link:focus-visible,.f1-side-card a:focus-visible,.f1-data-attribution a:focus-visible{outline:2px solid var(--rp-orange);outline-offset:3px}
+.f27-inline-calendar{border-top-color:#ff6a0040}
+.f27-inline-calendar .f1-section-heading h2{color:#f5f6f8}
+.f27-inline-calendar .eyebrow,.f27-inline-calendar .f1-section-note{color:#ff8a45}
+.f27-inline-calendar .f1-section-note{border-color:#ff6a0040;background:#ff6a000c}
+.f27-inline-calendar .f1-calendar-intro{color:#aab1bf}
+@media(max-width:760px){
+  .f1-hero{border-radius:17px}
+  .f1-dashboard{gap:12px}
+  .f1-next-card,.f1-side-card{border-radius:12px}
+}
+@media(max-width:520px){
+  .f1-hero{padding:25px 18px}
+  .f1-telemetry{padding:15px}
+  .f1-next-card,.f1-side-card{padding:17px}
+  .f1-2027-launch:after{right:4%;top:24%;font-size:5rem}
+}
