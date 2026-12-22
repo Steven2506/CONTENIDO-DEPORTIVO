@@ -140,3 +140,11 @@ test("resultados y clasificaciones admiten comenzar vacíos antes de la temporad
   assert.deepEqual(standings.constructors,[]);
   assert.deepEqual(results.events,[]);
 });
+
+test("la parrilla F1 2027 carga la versión Racing Pulse incluida en la caché PWA",()=>{
+  const page=fs.readFileSync(path.join(__dirname,"..","F1-2027-preview.html"),"utf8");
+  const serviceWorker=fs.readFileSync(path.join(__dirname,"..","sw.js"),"utf8");
+  const stylesheet=page.match(/f1-2027-preview\\.css\\?v=(\\d+)/);
+  assert.ok(stylesheet,"La parrilla debe enlazar su hoja de estilos");
+  assert.ok(serviceWorker.includes(`./f1-2027-preview.css?v=${stylesheet[1]}`),"La caché PWA debe precargar la misma versión de estilos");
+});
