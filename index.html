@@ -1,13 +1,59 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; connect-src 'self' https://api.open-meteo.com https://api.jolpi.ca; frame-src https://player.twitch.tv https://www.twitch.tv; upgrade-insecure-requests"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="WOLFGAMES: calendarios de F1 y MotoGP, fútbol, directos y contenido gaming."><meta name="theme-color" content="#08090c"><meta property="og:title" content="WOLFGAMES"><meta property="og:description" content="Motor, fútbol, directos y gaming en un solo sitio."><meta property="og:type" content="website"><meta property="og:url" content="https://steven2506.github.io/CONTENIDO-DEPORTIVO/"><title>WOLFGAMES · Motor, fútbol y gaming</title><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><link rel="stylesheet" href="diseno.css?v=20261223-no-purple1"><link rel="stylesheet" href="f1-home.css?v=20260929-f1-home1"><link rel="stylesheet" href="motogp-home-card.css?v=20261002-home-card1"><link rel="stylesheet" href="wolfgames-ui.css?v=20261222-ui1"><script src="site.js?v=20261102-connectivity1" defer></script><script src="laliga-calendar.js?v=results-20261222-123454" defer></script><script src="sports-data.js?v=results-20261222-123454" defer></script><script src="laliga-current.js?v=results-20261222-123454" defer></script><script src="f1-data.js?v=20260929-gp-master1" defer></script><script src="motorsport-core.js?v=20260930-points8-9" defer></script><script src="f1calendar.js?v=20260930-points8-9" defer></script><script src="motogp-schedule-data.js?v=motogp-20261128-205630" defer></script><script src="motogpcalendar.js?v=20261001-motogp-close1" defer></script><script src="champions-data.js?v=champions-20260910-234136" defer></script><script src="champions-fixtures.js?v=20260910-results1" defer></script><script src="sports-widget.js?v=20260930-points8-9" defer></script><script src="home.js?v=20260930-points8-9" defer></script><script src="particles.js?v=20260914-performance1" defer></script></head><body class="wolf-home"><a class="skip-link" href="#contenido">Saltar al contenido</a>
- <div class="wolf-app-shell"><aside class="wolf-sidebar" aria-label="Navegación WOLFGAMES">
- <a class="wolf-sidebar-brand" href="index.html"><span class="wolf-sidebar-brand-mark">W</span><span>WOLFGAMES<small>HEADQUARTERS</small></span></a>
- <div class="wolf-sidebar-label">MAIN OPERATIONS</div>
- <nav class="wolf-sidebar-nav"><a href="index.html" aria-current="page"><span>⌂</span> HQ · Inicio</a><a href="F1.html"><span>▦</span> F1 · Race Control</a><a href="MotoGP.html"><span>◈</span> MotoGP · Pit Wall</a><a href="deportes.html"><span>♜</span> Fútbol</a><a href="directos.html"><span>▶</span> Gaming & contenido</a></nav>
- <div class="wolf-sidebar-bottom"><span class="wolf-sidebar-indicator"></span><div><strong>SYSTEM ONLINE</strong><small>WOLFGAMES HQ</small></div></div>
- </aside><div class="wolf-workspace"><div class="wolf-topbar" data-site-header data-title="WOLFGAMES · HQ"></div>
- <main id="contenido" class="wolf-main">
- <section class="wolf-home-hero"><div class="wolf-home-hero-copy"><p class="wolf-page-kicker">WOLFGAMES · CENTRAL HUB</p><h1>Un universo.<br><span>Mil emociones.</span></h1><p>Motor, competición, fútbol, gaming y contenido. Todo lo que sigues, reunido en un mismo centro de operaciones.</p><div class="wolf-home-hero-actions"><a href="F1.html">Entrar en F1</a><a class="secondary" href="directos.html#twitch">Ver directos</a></div></div><aside class="wolf-home-status"><span>WOLFGAMES HQ / STATUS</span><strong>ALL SYSTEMS READY</strong><span>F1 · MOTOGP · FOOTBALL · GAMING</span><strong>Tu centro de operaciones</strong></aside></section>
-<section class="event-hub-section"><div class="section-heading"><p class="eyebrow">Agenda WolfGames</p><h2 id="event-hub-title">Hoy y próximamente</h2><div id="home-priority-summary" class="home-priority-summary" aria-live="polite"></div></div><div id="event-hub" class="event-timeline" aria-live="polite"></div></section>
-<section class="next-events-section"><div class="section-heading"><h2>Próximos eventos de motor</h2><p>El contador avanza automáticamente entre sesiones y grandes premios.</p></div><div class="next-events-container"><article class="event-card f1-feature"><p class="event-label">🏎️ FÓRMULA 1</p><h3 id="f1-name">Cargando…</h3><p id="f1-circuit"></p><p id="f1-next-session" class="next-session"></p><div class="event-countdown" id="f1-countdown">--</div><ul id="f1-sessions" class="session-list"></ul><div class="card-actions"><a class="btn-link" href="F1.html">Calendario F1 →</a></div></article><article class="event-card motogp-card"><p class="event-label">🏍️ MOTOGP</p><h3 id="motogp-name">Cargando…</h3><p id="motogp-circuit"></p><p id="motogp-next-session" class="next-session"></p><div class="event-countdown" id="motogp-countdown">--</div><ul id="motogp-sessions" class="session-list"></ul><div class="card-actions"><a class="btn-link" href="MotoGP.html">Calendario MotoGP →</a></div></article></div></section>
-</main></div></div><div data-site-footer></div><canvas id="particles" aria-hidden="true"></canvas></body></html>
-<!-- pages-deploy:20260826-motogp-sessions -->
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; connect-src 'self' https://api.open-meteo.com https://api.jolpi.ca; frame-src https://player.twitch.tv https://www.twitch.tv; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="WOLFGAMES HQ: centro de mando deportivo para F1, MotoGP, fútbol, gaming y retransmisiones.">
+<meta name="theme-color" content="#08090c"><meta property="og:title" content="WOLFGAMES HQ"><meta property="og:description" content="Command meets broadcast. Motor, fútbol y gaming en un solo centro de mando."><meta property="og:type" content="website"><meta property="og:url" content="https://steven2506.github.io/CONTENIDO-DEPORTIVO/">
+<title>WOLFGAMES HQ · Command & Broadcast</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="diseno.css?v=20261223-no-purple1"><link rel="stylesheet" href="f1-home.css?v=20260929-f1-home1"><link rel="stylesheet" href="motogp-home-card.css?v=20261002-home-card1"><link rel="stylesheet" href="wolfgames-ui.css?v=20261223-hq-hybrid1">
+<script src="site.js?v=20261102-connectivity1" defer></script><script src="laliga-calendar.js?v=results-20261222-123454" defer></script><script src="sports-data.js?v=results-20261222-123454" defer></script><script src="laliga-current.js?v=results-20261222-123454" defer></script><script src="f1-data.js?v=20260929-gp-master1" defer></script><script src="motorsport-core.js?v=20260930-points8-9" defer></script><script src="f1calendar.js?v=20260930-points8-9" defer></script><script src="motogp-schedule-data.js?v=motogp-20261128-205630" defer></script><script src="motogpcalendar.js?v=20261001-motogp-close1" defer></script><script src="champions-data.js?v=champions-20260910-234136" defer></script><script src="champions-fixtures.js?v=20260910-results1" defer></script><script src="sports-widget.js?v=20260930-points8-9" defer></script><script src="home.js?v=20260930-points8-9" defer></script><script src="particles.js?v=20260914-performance1" defer></script>
+</head>
+<body class="wolf-home">
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<div class="wolf-app-shell">
+<aside class="wolf-sidebar" aria-label="Navegación WOLFGAMES">
+<a class="wolf-sidebar-brand" href="index.html"><span class="wolf-sidebar-brand-mark">W</span><span>WOLFGAMES<small>HEADQUARTERS</small></span></a>
+<div class="wolf-sidebar-label">MAIN OPERATIONS</div>
+<nav class="wolf-sidebar-nav"><a href="index.html" aria-current="page"><span>⌂</span> HQ · Inicio</a><a href="F1.html"><span>▦</span> F1 · Race Control</a><a href="MotoGP.html"><span>◈</span> MotoGP · Pit Wall</a><a href="deportes.html"><span>♜</span> Fútbol</a><a href="directos.html"><span>▶</span> Gaming & contenido</a></nav>
+<div class="wolf-sidebar-bottom"><span class="wolf-sidebar-indicator"></span><div><strong>HQ ACTIVE</strong><small>COMMAND & BROADCAST</small></div></div>
+</aside>
+<div class="wolf-workspace"><div class="wolf-topbar" data-site-header data-title="WOLFGAMES · HQ"></div>
+<main id="contenido" class="wolf-main wolf-hq-main">
+<section class="wolf-hq-hero" aria-labelledby="hq-title">
+<img class="wolf-hq-hero-image" src="assets/images/wolfgames-hq-sports-hero.jpg" alt="" aria-hidden="true" fetchpriority="high">
+<div class="wolf-hq-hero-copy">
+<p class="wolf-page-kicker"><span class="hq-live-pip"></span> WOLFGAMES · COMMAND & BROADCAST</p>
+<h1 id="hq-title">THE WORLD<br>IS <span>IN PLAY.</span></h1>
+<p class="wolf-hq-lead">Tu universo deportivo, bajo control. Competición, análisis, fútbol y creación de contenido en una sola central.</p>
+<div class="wolf-hq-actions"><a class="hq-primary-action" href="#hq-operations">EXPLORAR OPERACIONES <span>↘</span></a><a class="hq-secondary-action" href="directos.html#twitch">IR A CREATOR STUDIO <span>↗</span></a></div>
+</div>
+<div class="wolf-hq-hero-stamp" aria-label="WOLFGAMES Broadcast Network"><span>WG / BROADCAST NETWORK</span><strong>ONE UNIVERSE.<br>EVERY ARENA.</strong><small>HQ — 001 / MADRID</small></div>
+
+<div class="hq-hero-meta"><span>01 / CENTRAL OPERATIONS</span><span>RACE CONTROL · PIT WALL · SPORTS · STUDIO</span><span>SCROLL TO EXPLORE ↓</span></div>
+</section>
+<section class="wolf-hq-operations" id="hq-operations" aria-labelledby="hq-operations-title">
+<div class="wolf-hq-section-head"><div><p class="hq-section-kicker">01 — CONTROL DE OPERACIONES</p><h2 id="hq-operations-title">CHOOSE YOUR <span>ARENA.</span></h2></div><p>Acceso directo a cada división de WOLFGAMES.</p></div>
+<div class="wolf-hq-module-grid">
+<a class="wolf-hq-module hq-motorsport" href="F1.html"><span class="hq-module-index">01 / MOTORSPORT</span><span class="hq-module-symbol">F1</span><strong>RACE CONTROL</strong><span class="hq-module-description">Fórmula 1 · Parrilla · Calendario · Circuitos</span><span class="hq-module-link">ENTRAR EN F1 <b>↗</b></span></a>
+<a class="wolf-hq-module hq-motogp" href="MotoGP.html"><span class="hq-module-index">02 / MOTORSPORT</span><span class="hq-module-symbol">GP</span><strong>PIT WALL</strong><span class="hq-module-description">MotoGP · Grandes premios · Sesiones</span><span class="hq-module-link">ENTRAR EN MOTOGP <b>↗</b></span></a>
+<a class="wolf-hq-module hq-football" href="deportes.html"><span class="hq-module-index">03 / SPORTS INTELLIGENCE</span><span class="hq-module-symbol">⚽</span><strong>SPORTS CENTRE</strong><span class="hq-module-description">Fútbol · Marcadores · Competiciones</span><span class="hq-module-link">SEGUIR EL FÚTBOL <b>↗</b></span></a>
+<a class="wolf-hq-module hq-studio" href="directos.html"><span class="hq-module-index">04 / BROADCAST NETWORK</span><span class="hq-module-symbol">▶</span><strong>CREATOR STUDIO</strong><span class="hq-module-description">Directos · Gaming · Vídeos · Comunidad</span><span class="hq-module-link">ABRIR EL ESTUDIO <b>↗</b></span></a>
+</div>
+</section>
+<section class="event-hub-section wolf-hq-agenda" aria-labelledby="event-hub-title">
+<div class="wolf-hq-section-head"><div><p class="hq-section-kicker">02 — LIVE EVENT CENTER</p><h2 id="event-hub-title">THE NEXT <span>MOVE.</span></h2></div><div id="home-priority-summary" class="home-priority-summary" aria-live="polite"></div></div>
+<div id="event-hub" class="event-timeline" aria-live="polite"></div>
+</section>
+<section class="next-events-section wolf-hq-motor-desk">
+<div class="wolf-hq-section-head"><div><p class="hq-section-kicker">03 — MOTORSPORT DESK</p><h2>NEXT UP IN <span>MOTOR.</span></h2></div><p>Cuenta atrás y sesiones de los próximos grandes premios.</p></div>
+<div class="next-events-container">
+<article class="event-card f1-feature"><p class="event-label">01 / FORMULA 1</p><h3 id="f1-name">Cargando…</h3><p id="f1-circuit"></p><p id="f1-next-session" class="next-session"></p><div class="event-countdown" id="f1-countdown">--</div><ul id="f1-sessions" class="session-list"></ul><div class="card-actions"><a class="btn-link" href="F1.html">ABRIR RACE CONTROL →</a></div></article>
+<article class="event-card motogp-card"><p class="event-label">02 / MOTOGP</p><h3 id="motogp-name">Cargando…</h3><p id="motogp-circuit"></p><p id="motogp-next-session" class="next-session"></p><div class="event-countdown" id="motogp-countdown">--</div><ul id="motogp-sessions" class="session-list"></ul><div class="card-actions"><a class="btn-link" href="MotoGP.html">ABRIR PIT WALL →</a></div></article>
+</div>
+</section>
+<footer class="wolf-hq-footer"><span>WOLFGAMES / HEADQUARTERS</span><strong>BUILT FOR THE LOVE OF THE GAME.</strong><span>COMMAND · BROADCAST · COMMUNITY</span></footer>
+</main></div></div>
+<div data-site-footer></div><canvas id="particles" aria-hidden="true"></canvas>
+</body></html>
