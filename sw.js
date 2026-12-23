@@ -18,6 +18,7 @@ const APP_SHELL=[
   "./f1-2027-calendar.css?v=6",
   "./f1-2027-calendar.js?v=5",
   "./data/f1/2027/calendar.json",
+  "./data/motogp/2027/calendar.json",
   "./F1-2027-fernando-alonso.html",
   "./f1-2027-driver.css?v=2",
   "./f1-2027-driver.js?v=1",
