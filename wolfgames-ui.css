@@ -189,3 +189,83 @@
   .wolf-hq-hero .hq-hero-meta{right:18px;bottom:12px;left:18px}
   .wolf-hq-hero .hq-hero-meta span:last-child{display:none}
 }
+
+
+/* WOLFGAMES HQ · Show the complete original sports artwork */
+.wolf-hq-hero{
+  display:flex;
+  flex-direction:column;
+  align-items:stretch;
+  justify-content:flex-start;
+  gap:0;
+  min-height:0;
+  height:auto;
+  padding:0;
+  overflow:hidden;
+  background:#080a0e;
+}
+.wolf-hq-hero-image{
+  position:relative;
+  inset:auto;
+  z-index:0;
+  display:block;
+  width:100%;
+  height:auto;
+  max-height:none;
+  object-fit:contain;
+  object-position:center;
+  opacity:1;
+  background:#080a0e;
+}
+.wolf-hq-hero:before{display:none}
+.wolf-hq-hero-copy{
+  position:relative;
+  z-index:1;
+  width:100%;
+  max-width:none;
+  margin:0;
+  padding:clamp(28px,4vw,54px) clamp(22px,5vw,72px) 28px;
+  background:#080a0e;
+}
+.wolf-hq-hero h1{font-size:clamp(3.2rem,6.6vw,6.4rem)}
+.wolf-hq-hero-stamp{
+  position:relative;
+  z-index:1;
+  inset:auto;
+  align-self:flex-end;
+  max-width:none;
+  margin:0 clamp(22px,5vw,72px) 16px;
+  padding:0;
+  border:0;
+  background:transparent;
+  box-shadow:none;
+  backdrop-filter:none;
+}
+.wolf-hq-hero .hq-hero-meta{
+  position:relative;
+  inset:auto;
+  z-index:1;
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px 24px;
+  margin:0;
+  padding:15px clamp(22px,5vw,72px) 18px;
+  border-top:1px solid #ffffff20;
+  background:#080a0e;
+}
+@media(max-width:820px){
+  .wolf-hq-hero{min-height:0;height:auto}
+  .wolf-hq-hero-image{width:100%;height:auto;object-fit:contain;object-position:center}
+  .wolf-hq-hero-copy{padding:26px 24px 24px}
+  .wolf-hq-hero-stamp{margin:0 24px 14px}
+}
+@media(max-width:560px){
+  .wolf-hq-hero{min-height:0;padding:0}
+  .wolf-hq-hero-image{position:relative;width:100%;height:auto;max-height:none;object-fit:contain;object-position:center}
+  .wolf-hq-hero-copy{margin:0;padding:24px 18px 22px;background:#080a0e}
+  .wolf-hq-hero h1{font-size:clamp(3.1rem,13.5vw,4.4rem)}
+  .wolf-hq-actions{display:flex;flex-direction:column;align-items:stretch;gap:9px}
+  .wolf-hq-actions a{justify-content:space-between}
+  .wolf-hq-hero-stamp{position:relative;inset:auto;max-width:none;margin:0 18px 14px;padding:0}
+  .wolf-hq-hero .hq-hero-meta{position:relative;inset:auto;margin:0;padding:13px 18px 16px}
+}
