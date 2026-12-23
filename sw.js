@@ -1,6 +1,6 @@
 "use strict";
 
-const CACHE_VERSION="wolfgames-pwa-20261223-hq-full-artwork1";
+const CACHE_VERSION="wolfgames-pwa-20261223-live-center1";
 const SHELL_CACHE=`${CACHE_VERSION}-shell`;
 const RUNTIME_CACHE=`${CACHE_VERSION}-runtime`;
 const APP_SHELL=[
@@ -59,7 +59,7 @@ const APP_SHELL=[
   "./widgets/wolfgames-agenda.json",
   "./widgets/wolfgames-agenda.svg",
   "./diseno.css?v=20261223-no-purple1",
-  "./wolfgames-ui.css?v=20261223-hq-full-artwork1",
+  "./wolfgames-ui.css?v=20261223-live-center1",
   "./assets/images/wolfgames-hq-sports-hero.jpg",
   "./f1.css",
   "./f1-home.css",
@@ -78,6 +78,7 @@ const APP_SHELL=[
   "./motogp-gp.js",
   "./gp.js",
   "./home.js",
+  "./hq-live-events.js?v=20261223-live-center1",
   "./sports-widget.js",
   "./preferences.js",
   "./particles.js",
@@ -91,7 +92,7 @@ const APP_SHELL=[
 const LIVE_DATA_FILES=new Set([
   "sports-data.js","laliga-current.js","laliga-calendar.js","football.js",
   "champions-data.js","champions-fixtures.js","champions-draw.js","champions-centre.js","champions.js","widget-data.json",
-  "f1-2027-preview.js","f1-2027-preview.css","f1-2027-calendar.js","f1-2027-calendar.css","f1-2027-circuit.js","f1-2027-circuit.css","circuits.json","calendar.json","f1-2027-driver.js","f1-2027-driver.css","f1-2027-driver-profile.js","f1-2027-driver-profile.css","drivers.json","teams.json","f1-data.js","motorsport-core.js","f1calendar.js","motogpcalendar.js","motogp-schedule-data.js","motogp-results-data.js","sports-widget.js","home.js","status.js","weather.js"
+  "f1-2027-preview.js","f1-2027-preview.css","f1-2027-calendar.js","f1-2027-calendar.css","f1-2027-circuit.js","f1-2027-circuit.css","circuits.json","calendar.json","f1-2027-driver.js","f1-2027-driver.css","f1-2027-driver-profile.js","f1-2027-driver-profile.css","drivers.json","teams.json","f1-data.js","motorsport-core.js","f1calendar.js","motogpcalendar.js","motogp-schedule-data.js","motogp-results-data.js","sports-widget.js","home.js","hq-live-events.js","status.js","weather.js"
 ]);
 
 self.addEventListener("install",event=>{
