@@ -269,3 +269,29 @@
   .wolf-hq-hero-stamp{position:relative;inset:auto;max-width:none;margin:0 18px 14px;padding:0}
   .wolf-hq-hero .hq-hero-meta{position:relative;inset:auto;margin:0;padding:13px 18px 16px}
 }
+
+
+/* WOLFGAMES HQ · Live Event Center command filters and event intelligence */
+.wolf-hq-agenda .hq-event-control-row{display:flex;align-items:center;justify-content:space-between;gap:18px;margin:0 0 15px}
+.wolf-hq-agenda .hq-event-filters{display:flex;flex-wrap:wrap;gap:7px}
+.wolf-hq-agenda .hq-event-filters button{display:inline-flex;align-items:center;gap:9px;min-height:34px;padding:0 12px;border:1px solid #ffffff24;background:#11161d;color:#aab3bf;font:900 .55rem/1 inherit;letter-spacing:.1em;cursor:pointer;transition:background .18s,border-color .18s,color .18s}
+.wolf-hq-agenda .hq-event-filters button span{color:#788391;font-size:.57rem;font-variant-numeric:tabular-nums}
+.wolf-hq-agenda .hq-event-filters button:hover,.wolf-hq-agenda .hq-event-filters button:focus-visible{border-color:#ff7045;color:#fff;outline-offset:3px}
+.wolf-hq-agenda .hq-event-filters button.is-active{border-color:#ff7045;background:#ff70451a;color:#ff9a76}
+.wolf-hq-agenda .hq-event-filters button.is-active span{color:#ffb49a}
+.wolf-hq-agenda .hq-event-source-status{margin:0;color:#77818e;font-size:.56rem;font-weight:800;letter-spacing:.04em;text-align:right}
+.wolf-hq-agenda .event-timeline{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.wolf-hq-agenda .timeline-event{grid-template-columns:42px minmax(0,1fr) auto;min-height:88px;padding:14px 16px;border-left-width:3px;transition:transform .18s,border-color .18s,background .18s}
+.wolf-hq-agenda .timeline-event:hover{transform:translateY(-2px);border-color:#ffffff45;border-left-color:#ff7045;background:linear-gradient(110deg,#202630,#11161d)}
+.wolf-hq-agenda .timeline-event.is-live{border-left-color:#ff5148}
+.wolf-hq-agenda .timeline-event.is-date-only{border-left-color:#ff9d42}
+.wolf-hq-agenda .timeline-sport-icon{display:grid;place-items:center;width:36px;height:36px;border:1px solid #ffffff20;background:#ffffff08;font-size:1.12rem}
+.wolf-hq-agenda .timeline-event-copy{min-width:0}
+.wolf-hq-agenda .timeline-event-copy strong{font-size:.79rem;line-height:1.35}
+.wolf-hq-agenda .timeline-event-copy small{font-size:.61rem;line-height:1.5}
+.wolf-hq-agenda .event-state{padding:6px 7px;border:1px solid #ffffff18;background:#ffffff06;white-space:nowrap}
+.wolf-hq-agenda .event-state.live{border-color:#ff514866;background:#ff514811}
+.wolf-hq-agenda .event-state:not(.live){color:#ffad7d}
+.wolf-hq-agenda .home-empty{min-height:112px;display:flex;flex-direction:column;justify-content:center}
+@media(max-width:820px){.wolf-hq-agenda .hq-event-control-row{align-items:flex-start;flex-direction:column}.wolf-hq-agenda .hq-event-source-status{text-align:left}.wolf-hq-agenda .event-timeline{grid-template-columns:1fr}}
+@media(max-width:560px){.wolf-hq-agenda .hq-event-filters{width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.wolf-hq-agenda .hq-event-filters button{justify-content:space-between;padding:0 10px}.wolf-hq-agenda .timeline-event{grid-template-columns:34px minmax(0,1fr);gap:9px;padding:12px 10px}.wolf-hq-agenda .timeline-sport-icon{width:31px;height:31px}.wolf-hq-agenda .event-state{grid-column:2;justify-self:start;margin-top:-3px}.wolf-hq-agenda .timeline-event-copy strong{font-size:.72rem}}
