@@ -423,3 +423,107 @@ body:not(.wolf-app-shell) .health-card{
     width:calc(100% - 24px)!important;
   }
 }
+
+
+/* WOLFGAMES · FINAL PURPLE CLEANUP · Creator Studio + Sports Centre */
+body.wolf-studio{
+  --wolf-accent:#4ed9d0!important;--wolf-accent-2:#ff6a00!important;
+  --purple:#4ed9d0!important;--purple-2:#4ed9d0!important;
+  --border:#ffffff24!important;--panel:#11161c!important;--panel-2:#171d24!important;
+  background:radial-gradient(ellipse at 85% 4%,#4ed9d00d,transparent 34rem),linear-gradient(145deg,#080b10,#090d13 65%,#0b1017)!important;
+}
+body.wolf-studio .content-panel,
+body.wolf-studio #twitch.content-panel,
+body.wolf-studio #videos.content-panel,
+body.wolf-studio #comunidad.content-panel{
+  border-color:#ffffff20!important;
+  background:linear-gradient(145deg,#171d24,#10151b)!important;
+  box-shadow:0 18px 44px #0007!important;
+}
+body.wolf-studio #twitch .eyebrow,
+body.wolf-studio #twitch .content-section-heading .eyebrow{color:#4ed9d0!important}
+body.wolf-studio #twitch .btn-link,
+body.wolf-studio #twitch .embed-chat summary,
+body.wolf-studio #videos .btn-main{
+  border:1px solid #4ed9d066!important;
+  background:linear-gradient(110deg,#123b3b,#14232a)!important;
+  color:#eaffff!important;box-shadow:none!important;
+}
+body.wolf-studio #twitch .btn-link:hover,
+body.wolf-studio #videos .btn-main:hover{
+  border-color:#4ed9d0!important;background:#164444!important;
+  box-shadow:0 8px 22px #4ed9d018!important;
+}
+body.wolf-studio .embed-box{
+  border:1px solid #ffffff24!important;background:#050607!important;
+}
+body.wolf-studio .community-card:hover,
+body.wolf-studio .community-card:focus-visible{
+  border-color:#4ed9d066!important;background:#4ed9d00d!important;
+}
+body.wolf-studio .wolf-sidebar-brand-mark,
+body.wolf-studio .wolf-topbar .brand-mark{
+  background:linear-gradient(145deg,#4ed9d0,#ff6a00)!important;
+}
+body.wolf-football{
+  --wolf-accent:#45d69b!important;--wolf-accent-2:#20a9a0!important;
+  --purple:#45d69b!important;--purple-2:#68e0ae!important;
+  --border:#ffffff24!important;--panel:#111719!important;--panel-2:#171d1c!important;
+  background:radial-gradient(ellipse at 86% 4%,#45d69b0d,transparent 34rem),linear-gradient(145deg,#080b0d,#090d11 68%,#0d1414)!important;
+}
+body.wolf-football .tab-button,
+body.wolf-football .view-button,
+body.wolf-football .refresh-scores,
+body.wolf-football .btn-link{
+  border-color:#45d69b55!important;
+}
+body.wolf-football .tab-button.active,
+body.wolf-football .view-button.active{
+  border-color:#45d69b!important;
+  background:linear-gradient(110deg,#164b39,#123a35)!important;
+  color:#eafff5!important;box-shadow:0 7px 18px #45d69b18!important;
+}
+body.wolf-football .refresh-scores{
+  background:#45d69b12!important;color:#d9fff0!important;
+}
+body.wolf-football .champions-draw-hero{
+  border-color:#45d69b30!important;
+  background:radial-gradient(circle at 85% 20%,#45d69b18,transparent 35%),linear-gradient(135deg,#142c28,#111a1b)!important;
+}
+body.wolf-football .champions-empty{
+  border-color:#45d69b30!important;
+  background:linear-gradient(135deg,#45d69b12,#20a9a008)!important;
+}
+body.wolf-football .champions-bracket{
+  border-color:#ffffff24!important;background:radial-gradient(circle at 50% 45%,#f5c04012,transparent 24%),#0d1212!important;
+}
+body.wolf-football .bracket-round h4,
+body.wolf-football .standing-table thead th,
+body.wolf-football .score-chip-top strong{color:#68e0ae!important}
+body.wolf-football .competition-option input{accent-color:#45d69b!important}
+body.wolf-football .team-trigger{
+  border-color:#45d69b55!important;background:#45d69b12!important;
+}
+body.wolf-football .team-dialog,
+body.wolf-football .team-dialog select{
+  border-color:#45d69b44!important;background:linear-gradient(145deg,#14231f,#0b1112)!important;
+}
+body.wolf-football .team-dialog optgroup{background:#14231f!important;color:#8cebc1!important}
+body.wolf-football .match-detail-dialog{
+  border-color:#45d69b55!important;background:linear-gradient(145deg,#121c19,#090e10 65%)!important;
+}
+body.wolf-football .detail-close{background:#172a25!important}
+body.wolf-football .detail-close:hover{background:#1b5944!important}
+body.wolf-football .detail-score{
+  border-color:#45d69b38!important;
+  background:radial-gradient(circle at 50% 0,#45d69b14,transparent 58%),#0e1715!important;
+}
+body.wolf-football .detail-title span,
+body.wolf-football .detail-hint,
+body.wolf-football .sync-note{color:#8cebc1!important}
+body.wolf-football .probability-item i b,
+body.wolf-football .detail-stat>i b{background:linear-gradient(90deg,#20a9a0,#45d69b)!important}
+body.wolf-football .lineup-team li b{background:#45d69b20!important;color:#b9ffdf!important}
+body.wolf-football .standing-table tbody tr:hover>*{background:#45d69b0d!important}
+body.wolf-football .champions-draw-hero .draw-label{color:#68e0ae!important}
+body.wolf-football .champions-draw-hero .champions-phase-badge{border-color:#45d69b30!important;background:#45d69b0d!important}
