@@ -527,3 +527,16 @@ body.wolf-football .lineup-team li b{background:#45d69b20!important;color:#b9ffd
 body.wolf-football .standing-table tbody tr:hover>*{background:#45d69b0d!important}
 body.wolf-football .champions-draw-hero .draw-label{color:#68e0ae!important}
 body.wolf-football .champions-draw-hero .champions-phase-badge{border-color:#45d69b30!important;background:#45d69b0d!important}
+
+body.wolf-football .btn-link,
+body.wolf-football .text-link{
+  border-color:#45d69b55!important;background:linear-gradient(110deg,#123b30,#142522)!important;color:#c9ffe5!important;
+}
+body.wolf-football .btn-link:hover{background:#164b39!important;box-shadow:0 8px 22px #45d69b18!important}
+body.wolf-football .score-chip{background:#101615!important}
+body.wolf-football .detail-section,
+body.wolf-football .lineup-team{background:#111917!important}
+body.wolf-football .team-dialog select,
+body.wolf-football .round-picker select{background:#101715!important}
+body.wolf-football .champions-fixtures-panel,
+body.wolf-football .champions-table-panel{background:linear-gradient(145deg,#171d1c,#101513)!important}
