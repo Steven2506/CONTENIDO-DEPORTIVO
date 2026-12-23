@@ -14,7 +14,11 @@
    f1CalendarLabel="F1 2027 · 24 GP · verificado "+(data.verifiedAt||"fecha no indicada");
   }catch(error){f1CalendarLabel="Calendario F1 2027 no disponible";console.warn("WOLFGAMES HQ calendar:",error);}
  }
+ async function loadMoto(){
+  try{const response=await fetch("data/motogp/2027/calendar.json",{cache:"no-store"});if(!response.ok)throw new Error("HTTP "+response.status);const data=await response.json();if(data.season!==2027||!Array.isArray(data.events)||data.events.length!==22||data.events.some(e=>!e.id||!e.weekend?.start||!e.weekend?.end))throw new Error("Calendario no válido");motoEvents=data.events.map(e=>({id:"motogp-2027-"+e.id,title:e.name,time:new Date(e.weekend.start+"T12:00:00Z").getTime(),dateOnly:true,dateEnd:e.weekend.end,url:"MotoGP.html",icon:"🏍️",competition:"MotoGP 2027",summary:e.location+" · "+e.circuit+" · Round "+e.round,state:"scheduled"}));motoCalendarLabel="MotoGP 2027 · 22 GP · verificado "+(data.verifiedAt||"fecha no indicada");}catch(error){motoCalendarLabel="Calendario MotoGP 2027 no disponible";console.warn("WOLFGAMES MotoGP calendar:",error);}
+ }
  function collectEvents(){
+  window.registerHomeSportsProviders?.();
   const football=(window.SportsWidget?.events(Date.now())||[]).filter(e=>["laliga","champions"].includes(e.competition)).map(e=>({id:e.id,title:e.title,time:e.startAt,url:e.href,icon:e.icon,competition:e.competitionLabel,summary:e.summary,teams:(e.participants||[]).join("|"),state:e.status||"scheduled"}));
   return [...football,...f1Events,...motoEvents].filter(e=>Number.isFinite(Number(e.time))&&e.state!=="finished"&&e.state!=="pending"&&e.time>=Date.now()-3*60*60*1000);
  }
