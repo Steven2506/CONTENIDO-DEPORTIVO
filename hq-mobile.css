@@ -1,0 +1,32 @@
+/* WOLFGAMES HQ · mobile layout hardening.
+   Separate versioned asset so already-installed service-worker caches cannot mask the fix. */
+@media (max-width:1100px) and (hover:none) and (pointer:coarse){
+  .wolf-app-shell{display:block}
+  .wolf-sidebar{position:relative;top:auto;width:100%;height:auto;display:block;padding:10px 13px;border-right:0;border-bottom:1px solid var(--wolf-line)}
+  .wolf-sidebar-brand{justify-content:flex-start;padding:0}
+  .wolf-sidebar-brand>span:last-child{display:block}
+  .wolf-sidebar-label,.wolf-sidebar-bottom{display:none}
+  .wolf-sidebar-nav{display:flex;gap:5px;overflow-x:auto;margin-top:9px;padding-bottom:3px}
+  .wolf-sidebar-nav a{flex:0 0 auto;min-height:38px;padding:0 10px;font-size:.66rem;white-space:nowrap}
+  .wolf-sidebar-nav a span{font-size:.86rem}
+  .wolf-topbar{position:relative}
+  .wolf-hq-main{width:calc(100% - 26px);padding-top:16px}
+  .wolf-hq-hero{min-height:0;height:auto;padding:0;gap:0}
+  .wolf-hq-hero-image{position:relative;inset:auto;display:block;width:100%;height:auto;max-height:none;object-fit:contain;object-position:center}
+  .wolf-hq-hero:before{display:none}
+  .wolf-hq-hero-copy{width:100%;padding:24px 18px 22px;background:#080a0e}
+  .wolf-hq-hero h1{font-size:clamp(3.1rem,13.5vw,4.4rem)}
+  .wolf-hq-actions{display:grid;grid-template-columns:1fr;gap:9px}
+  .wolf-hq-actions a{justify-content:space-between}
+  .wolf-hq-hero-stamp{position:relative;inset:auto;max-width:none;margin:0 18px 14px;padding:0}
+  .wolf-hq-hero .hq-hero-meta{position:relative;inset:auto;display:flex;flex-wrap:wrap;margin:0;padding:13px 18px 16px}
+  .wolf-hq-hero .hq-hero-meta span:nth-child(2){display:none}
+  .wolf-hq-section-head{align-items:flex-start;flex-direction:column}
+  .wolf-hq-module-grid{grid-template-columns:minmax(0,1fr);gap:10px}
+  .wolf-hq-module{min-height:190px;padding:17px}
+  .wolf-hq-agenda .event-timeline{grid-template-columns:minmax(0,1fr)}
+  .wolf-hq-agenda .timeline-event{grid-template-columns:34px minmax(0,1fr);gap:9px;padding:12px}
+  .wolf-hq-agenda .event-state{grid-column:2;justify-self:start;margin-top:-2px}
+  .wolf-hq-motor-desk .next-events-container{grid-template-columns:minmax(0,1fr)}
+  .wolf-hq-footer{flex-direction:column}
+}

@@ -1,0 +1,13 @@
+/* F1 2027 calendar · touch-screen layout hardening.
+   Single-column cards prevent clipped rounds; fixed minimum time columns prevent overlap. */
+@media (max-width:1100px) and (hover:none) and (pointer:coarse){
+  .f27-calendar-grid,.f27-inline-calendar .f27-calendar-grid{grid-template-columns:minmax(0,1fr)!important}
+  .f27-round-card{min-width:0;width:100%;padding:17px}
+  .f27-session-times{width:100%;min-width:0;padding:11px 12px}
+  .f27-session-heading,.f27-session-row{grid-template-columns:minmax(0,1.25fr) minmax(64px,.75fr) minmax(64px,.75fr);gap:8px}
+  .f27-session-heading{font-size:.58rem;letter-spacing:.07em}
+  .f27-session-row{font-size:.78rem}
+  .f27-session-row>span strong,.f27-session-row>strong{font-size:.78rem}
+  .f27-session-row small{font-size:.58rem}
+  .f27-session-note,.f27-session-pending{font-size:.64rem;line-height:1.5}
+}
