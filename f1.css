@@ -1091,3 +1091,45 @@
     padding:0 14px;
   }
 }
+
+
+/* F1 · Navegación móvil compacta y separación entre navegación local y global.
+   Solo afecta a la página Race Control de Fórmula 1. */
+.f1-race-control .f1-sidebar{display:block;min-height:0;padding:10px clamp(14px,2.4vw,32px);border-right:0;border-bottom:1px solid #ffffff19}
+.f1-race-control .f1-navigation-inner{display:flex;align-items:center;gap:clamp(12px,2vw,28px);width:100%;min-width:0}
+.f1-race-control .f1-brand{flex:0 0 auto;padding:0;white-space:nowrap}
+.f1-race-control .f1-section-menu{display:contents}
+.f1-race-control .f1-section-menu>summary{display:none}
+.f1-race-control .f1-side-nav{flex:1 1 auto;min-width:0;justify-content:flex-start;overflow:visible}
+.f1-race-control .f1-global-nav-wrap{display:flex;flex:0 0 auto;align-items:center;gap:8px;margin-left:auto;padding-left:14px;border-left:1px solid #ffffff24}
+.f1-race-control .f1-global-nav-label{color:#777e89;font-size:.5rem;font-weight:950;letter-spacing:.13em}
+.f1-race-control .f1-global-nav{display:flex;align-items:center;gap:4px}
+.f1-race-control .f1-global-nav a{display:inline-flex;align-items:center;min-height:32px;padding:0 8px;border:1px solid #ffffff16;color:#aeb5bf;text-decoration:none;font-size:.59rem;font-weight:850;white-space:nowrap}
+.f1-race-control .f1-global-nav a:hover{border-color:#ffffff35;background:#ffffff08;color:#fff}
+@media(max-width:1050px){
+  .f1-race-control .f1-navigation-inner{gap:12px}
+  .f1-race-control .f1-side-nav{flex-wrap:nowrap;overflow-x:auto}
+  .f1-race-control .f1-global-nav-wrap{gap:5px;padding-left:9px}
+  .f1-race-control .f1-global-nav-label{display:none}
+}
+@media(max-width:760px){
+  .f1-race-control .f1-sidebar{padding:10px 14px}
+  .f1-race-control .f1-navigation-inner{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:9px 12px}
+  .f1-race-control .f1-brand{grid-column:1/-1;justify-content:flex-start;padding:0}
+  .f1-race-control .f1-section-menu{position:relative;display:block;min-width:0}
+  .f1-race-control .f1-section-menu>summary{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:40px;padding:0 12px;border:1px solid #ffffff27;background:#14171c;color:#f1f2f4;font-size:.68rem;font-weight:900;letter-spacing:.08em;list-style:none;cursor:pointer}
+  .f1-race-control .f1-section-menu>summary::-webkit-details-marker{display:none}
+  .f1-race-control .f1-menu-chevron{color:#ff765c;font-size:1.05rem}
+  .f1-race-control .f1-side-nav{display:none;position:absolute;top:calc(100% + 6px);left:0;z-index:20;width:min(290px,calc(100vw - 28px));padding:7px;border:1px solid #ffffff25;background:#101318;box-shadow:0 16px 35px #000b}
+  .f1-race-control .f1-section-menu[open] .f1-side-nav{display:grid;gap:4px;overflow:visible}
+  .f1-race-control .f1-side-nav a,.f1-race-control .f1-side-nav a:not(.is-active){justify-content:flex-start;min-height:40px;padding:0 10px;font-size:.72rem}
+  .f1-race-control .f1-global-nav-wrap{display:flex;min-width:0;max-width:100%;margin:0;padding:0;border:0}
+  .f1-race-control .f1-global-nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px}
+  .f1-race-control .f1-global-nav a{min-height:36px;padding:0 8px;font-size:.58rem}
+  .f1-race-control .f1-topbar{min-height:46px}
+}
+@media(max-width:390px){
+  .f1-race-control .f1-navigation-inner{grid-template-columns:minmax(0,1fr) auto;gap:8px}
+  .f1-race-control .f1-global-nav{gap:3px}
+  .f1-race-control .f1-global-nav a{padding:0 6px;font-size:.54rem}
+}
