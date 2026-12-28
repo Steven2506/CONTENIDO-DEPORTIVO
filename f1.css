@@ -967,7 +967,7 @@
 
 /* =========================================================
    WOLFGAMES + F1 · SISTEMA DE NAVEGACIÓN
-   Navegación global y local con jerarquía y estados coherentes.
+   Navegación global con identidad web; navegación local con identidad F1.
    ========================================================= */
 .f1-race-control .f1-app-shell{display:block;min-height:100vh}
 .f1-race-control .f1-sidebar{
@@ -996,7 +996,7 @@
 }
 .f1-race-control .f1-sidebar-label,.f1-race-control .f1-sidebar-bottom{display:none}
 
-/* Global WOLFGAMES navigation */
+/* Navegación global: replica el lenguaje visual del menú general WOLFGAMES */
 .f1-race-control .f1-global-nav-wrap{
   order:2;display:flex;flex:0 1 auto;align-items:center;gap:9px;
   min-width:0;margin-left:auto;padding-left:clamp(10px,1.5vw,20px);
@@ -1007,20 +1007,23 @@
 }
 .f1-race-control .f1-global-nav{display:flex;align-items:center;gap:5px;min-width:0}
 .f1-race-control .f1-global-nav a{
-  display:inline-flex;align-items:center;justify-content:center;min-height:38px;
-  padding:0 11px;border:1px solid #ffffff20;border-bottom:2px solid transparent;
-  border-radius:2px;background:#111318;color:#b9bbc1;
-  font-size:.63rem;font-weight:850;letter-spacing:.07em;
-  text-decoration:none;white-space:nowrap;
-  transition:background .18s,border-color .18s,color .18s;
+  display:block;min-height:0;padding:8px 10px;
+  border:0;border-radius:9px;background:transparent;
+  color:#e9e7ef;text-decoration:none!important;
+  font-size:.8rem;font-weight:750;letter-spacing:normal;line-height:1.4;
+  white-space:nowrap;box-shadow:none;
+  transition:background .2s ease,color .2s ease,box-shadow .2s ease;
 }
 .f1-race-control .f1-global-nav a:hover,
 .f1-race-control .f1-global-nav a:focus-visible{
-  border-color:#ffffff45;background:#ffffff0b;color:#fff;
+  border:0;background:rgba(162,0,255,.18);color:#fff;
+  text-decoration:none!important;box-shadow:inset 0 0 0 1px var(--border);
 }
 
-/* F1 local navigation: inline links on wide screens */
-.f1-race-control .f1-section-menu{order:3;position:relative;display:block;flex:0 1 auto;min-width:0}
+/* Navegación local F1: conserva el estilo propio de Race Control */
+.f1-race-control .f1-section-menu{
+  order:3;position:relative;display:block;flex:0 1 auto;min-width:0;
+}
 .f1-race-control .f1-section-menu>summary{display:none}
 .f1-race-control .f1-side-nav{
   display:flex;align-items:center;justify-content:flex-start;flex-wrap:wrap;
@@ -1030,7 +1033,7 @@
   display:inline-flex;align-items:center;justify-content:center;gap:7px;
   min-height:38px;padding:0 10px;border:1px solid #ffffff18;
   border-bottom:2px solid transparent;border-radius:2px;
-  background:#111318;color:#a6a8ad;text-decoration:none;
+  background:#111318;color:#a6a8ad;text-decoration:none!important;
   font-size:.63rem;font-weight:800;white-space:nowrap;
   transition:background .18s,border-color .18s,color .18s;
 }
@@ -1038,6 +1041,7 @@
 .f1-race-control .f1-side-nav a:hover,
 .f1-race-control .f1-side-nav a:focus-visible{
   border-color:#ffffff40;background:#ffffff0b;color:#fff;
+  text-decoration:none!important;
 }
 .f1-race-control .f1-side-nav a.is-active{
   border-color:#ff563b55;border-bottom-color:var(--rp-red);
@@ -1050,7 +1054,7 @@
   .f1-race-control .f1-navigation-inner{gap:10px}
   .f1-race-control .f1-global-nav-wrap{gap:5px;padding-left:10px}
   .f1-race-control .f1-global-nav-label{display:none}
-  .f1-race-control .f1-global-nav a,
+  .f1-race-control .f1-global-nav a{padding:8px 9px;font-size:.75rem}
   .f1-race-control .f1-side-nav a{padding-right:8px;padding-left:8px;font-size:.59rem}
 }
 @media(max-width:760px){
@@ -1066,8 +1070,9 @@
   .f1-race-control .f1-global-nav-label{display:none}
   .f1-race-control .f1-global-nav{display:flex;width:100%;flex-wrap:nowrap;gap:6px}
   .f1-race-control .f1-global-nav a{
-    flex:1 1 0;min-width:0;min-height:38px;padding:0 6px;
-    font-size:.6rem;text-align:center;
+    display:flex;flex:1 1 0;align-items:center;justify-content:center;
+    min-width:0;min-height:38px;padding:8px 6px;
+    font-size:.7rem;text-align:center;
   }
   .f1-race-control .f1-section-menu{
     grid-row:3;grid-column:1;display:block;position:relative;width:100%;min-width:0;
@@ -1075,37 +1080,45 @@
   .f1-race-control .f1-section-menu>summary{
     display:flex;align-items:center;justify-content:space-between;gap:14px;
     width:100%;min-height:42px;padding:0 12px;
-    border:1px solid #ffffff27;border-bottom:2px solid #ff6a0066;
-    border-radius:2px;background:#14171c;color:#f1f2f4;
-    font-size:.67rem;font-weight:900;letter-spacing:.09em;
-    list-style:none;cursor:pointer;
+    border:1px solid #ff6a0066;border-left:3px solid var(--rp-red);
+    border-radius:2px;background:linear-gradient(100deg,#1b1718,#14171c);
+    color:#f1f2f4;font-size:.67rem;font-weight:900;letter-spacing:.09em;
+    list-style:none;cursor:pointer;text-decoration:none;
+    transition:border-color .18s,background .18s,color .18s;
   }
   .f1-race-control .f1-section-menu>summary::-webkit-details-marker{display:none}
   .f1-race-control .f1-menu-chevron{color:var(--rp-orange);font-size:1.05rem}
+  .f1-race-control .f1-section-menu>summary:hover,
+  .f1-race-control .f1-section-menu>summary:focus-visible,
   .f1-race-control .f1-section-menu[open]>summary{
-    border-color:#ff563b66;border-bottom-color:var(--rp-red);
-    background:linear-gradient(180deg,#ff3b3517,#14171c);color:#fff;
+    border-color:#ff563b88;border-left-color:var(--rp-red);
+    background:linear-gradient(100deg,#2a1718,#17191e);color:#fff;
   }
   .f1-race-control .f1-section-menu .f1-side-nav{
     display:none;position:absolute;top:calc(100% + 5px);left:0;right:0;z-index:40;
-    width:100%;padding:7px;border:1px solid #ffffff2b;
+    width:100%;padding:7px;border:1px solid #ff6a0055;
     background:#101318;box-shadow:0 16px 35px #000b;
   }
   .f1-race-control .f1-section-menu[open] .f1-side-nav{display:grid;gap:4px}
   .f1-race-control .f1-section-menu .f1-side-nav a{
     display:flex;justify-content:flex-start;width:100%;min-height:42px;
-    padding:0 11px;border:1px solid transparent;border-bottom:2px solid transparent;
-    background:transparent;font-size:.72rem;
+    padding:0 11px;border:1px solid transparent;border-left:3px solid transparent;
+    border-bottom:1px solid #ffffff12;border-radius:2px;
+    background:transparent;color:#b9bbc1;font-size:.72rem;
+    text-decoration:none!important;
   }
-  .f1-race-control .f1-section-menu .f1-side-nav a:hover{
-    border-color:#ffffff24;background:#ffffff09;color:#fff;
+  .f1-race-control .f1-section-menu .f1-side-nav a:hover,
+  .f1-race-control .f1-section-menu .f1-side-nav a:focus-visible{
+    border-color:#ffffff24;border-left-color:var(--rp-orange);
+    background:#ffffff09;color:#fff;text-decoration:none!important;
   }
   .f1-race-control .f1-section-menu .f1-side-nav a.is-active{
-    border-color:#ff563b44;border-bottom-color:var(--rp-red);
+    border-color:#ff563b44;border-left-color:var(--rp-red);
+    border-bottom-color:#ff563b44;
     background:linear-gradient(90deg,#ff3b351b,#ff3b3505);color:#fff;
   }
 }
 @media(max-width:390px){
   .f1-race-control .f1-global-nav{gap:4px}
-  .f1-race-control .f1-global-nav a{padding:0 4px;font-size:.55rem;letter-spacing:.02em}
+  .f1-race-control .f1-global-nav a{padding:8px 4px;font-size:.65rem;letter-spacing:0}
 }
