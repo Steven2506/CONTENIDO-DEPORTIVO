@@ -963,3 +963,131 @@
 }
 .f1-race-control .f1-topbar .timezone-button{padding:7px 10px!important}
 .f1-race-control .f1-topbar .notification-button{padding:7px 10px!important}
+
+
+/* =========================================================
+   F1 RACE CONTROL · navegación horizontal superior
+   Cambio limitado al menú: conserva destinos y funcionalidades.
+   ========================================================= */
+.f1-race-control .f1-app-shell{
+  display:block;
+  min-height:100vh;
+}
+.f1-race-control .f1-sidebar{
+  position:sticky;
+  top:0;
+  z-index:6;
+  width:100%;
+  height:auto;
+  min-height:72px;
+  display:flex;
+  flex-direction:row;
+  align-items:center;
+  gap:clamp(14px,2vw,30px);
+  padding:12px clamp(16px,3vw,42px);
+  border-right:0;
+  border-bottom:1px solid #ffffff19;
+  background:#0b0c0ff5;
+  backdrop-filter:blur(16px);
+}
+.f1-race-control .f1-brand{
+  flex:0 0 auto;
+  padding:0;
+}
+.f1-race-control .f1-sidebar-label,
+.f1-race-control .f1-sidebar-bottom{
+  display:none;
+}
+.f1-race-control .f1-side-nav{
+  display:flex;
+  flex:1 1 auto;
+  min-width:0;
+  align-items:center;
+  justify-content:flex-end;
+  flex-wrap:wrap;
+  gap:4px;
+}
+.f1-race-control .f1-side-nav a{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:7px;
+  min-height:38px;
+  padding:0 10px;
+  border:1px solid transparent;
+  border-radius:2px;
+  color:#a6a8ad;
+  font-size:.65rem;
+  white-space:nowrap;
+}
+.f1-race-control .f1-side-nav a>span{
+  width:auto;
+  font-size:.9rem;
+}
+.f1-race-control .f1-side-nav a:hover{
+  border-color:#ffffff20;
+  background:#ffffff08;
+  color:#fff;
+}
+.f1-race-control .f1-side-nav a.is-active{
+  border:1px solid #ff563b44;
+  border-bottom:2px solid var(--rp-red);
+  background:linear-gradient(180deg,#ff3b3517,#ff3b3505);
+  color:#fff;
+  box-shadow:none;
+}
+.f1-race-control .f1-side-nav a.is-active>span{
+  color:#ff765c;
+}
+.f1-race-control .f1-topbar{
+  position:relative;
+  top:auto;
+}
+@media(max-width:1050px){
+  .f1-race-control .f1-sidebar{
+    gap:14px;
+  }
+  .f1-race-control .f1-side-nav{
+    flex-wrap:nowrap;
+    justify-content:flex-start;
+    overflow-x:auto;
+    overscroll-behavior-x:contain;
+    scrollbar-width:thin;
+    scrollbar-color:#ff6a0066 transparent;
+  }
+}
+@media(max-width:650px){
+  .f1-race-control .f1-sidebar{
+    display:grid;
+    grid-template-columns:minmax(0,1fr);
+    gap:9px;
+    min-height:0;
+    padding:10px 14px;
+  }
+  .f1-race-control .f1-brand{
+    justify-content:flex-start;
+  }
+  .f1-race-control .f1-brand>span:last-child{
+    display:block!important;
+    font-size:1rem;
+  }
+  .f1-race-control .f1-side-nav{
+    width:100%;
+    margin:0;
+    padding:0 0 3px;
+    gap:5px;
+  }
+  .f1-race-control .f1-side-nav a{
+    flex:0 0 auto;
+    min-height:36px;
+    padding:0 10px;
+    font-size:.64rem;
+  }
+  .f1-race-control .f1-side-nav a>span{
+    font-size:.85rem;
+  }
+  .f1-race-control .f1-topbar{
+    min-height:48px;
+    padding:0 14px;
+  }
+}
