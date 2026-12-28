@@ -1,0 +1,273 @@
+{
+  "season": 2027,
+  "competition": "MotoGP",
+  "source": "MotoGP.com",
+  "sourceUrl": "https://www.motogp.com/es/news/2026/11/05/motogp-2027-schedule-race-dates-circuits-how-to-sync-calendar/1184232",
+  "verifiedAt": "2026-11-05",
+  "events": [
+    {
+      "round": 1,
+      "id": "thailand",
+      "name": "GP de Tailandia",
+      "circuit": "Chang International Circuit",
+      "location": "Buriram",
+      "weekend": {
+        "start": "2027-03-05",
+        "end": "2027-03-07"
+      },
+      "status": "scheduled"
+    },
+    {
+      "round": 2,
+      "id": "qatar",
+      "name": "GP de Qatar",
+      "circuit": "Lusail International Circuit",
+      "location": "Lusail",
+      "weekend": {
+        "start": "2027-03-12",
+        "end": "2027-03-14"
+      },
+      "status": "scheduled"
+    },
+    {
+      "round": 3,
+      "id": "brazil",
+      "name": "GP de Brasil",
+      "circuit": "Autódromo Internacional de Goiânia – Ayrton Senna",
+      "location": "Goiânia",
+      "weekend": {
+        "start": "2027-04-02",
+        "end": "2027-04-04"
+      },
+      "status": "scheduled"
+    },
+    {
+      "round": 4,
+      "id": "argentina",
+      "name": "GP de Argentina",
+      "circuit": "Autódromo Oscar y Juan Gálvez",
+      "location": "Buenos Aires",
+      "weekend": {
+        "start": "2027-04-09",
+        "end": "2027-04-11"
+      },
+      "status": "scheduled"
+    },
+    {
+      "round": 5,
+      "id": "usa",
+      "name": "GP de Estados Unidos",
+      "circuit": "Circuit of the Americas",
+      "location": "Austin",
+      "weekend": {
+        "start": "2027-04-23",
+        "end": "2027-04-25"
+      },
+      "status": "scheduled"
+    },
+    {
+      "round": 6,
+      "id": "spain",
+      "name": "GP de España",
+      "circuit": "Circuito de Jerez - Ángel Nieto",
+      "location": "Jerez",
+      "weekend": {
+        "start": "2027-05-07",
+        "end": "2027-05-09"
+      },
+      "status": "scheduled"
+    },
+    {
+      "round": 7,
+      "id": "france",
+      "name": "GP de Francia",
+      "circuit": "Le Mans",
+      "location": "Le Mans",
+      "weekend": {
+        "start": "2027-05-14",
+        "end": "2027-05-16"
+      },
+      "status": "scheduled"
+    },
+    {
+      "round": 8,
+      "id": "italy",
+      "name": "GP de Italia",
+      "circuit": "Autodromo Internazionale del Mugello",
+      "location": "Mugello",
+      "weekend": {
+        "start": "2027-05-28",
+        "end": "2027-05-30"
+      },
+      "status": "scheduled"
+    },
+    {
+      "round": 9,
+      "id": "catalonia",
+      "name": "GP de Cataluña",
+      "circuit": "Circuit de Barcelona-Catalunya",
+      "location": "Barcelona",
+      "weekend": {
+        "start": "2027-06-11",
+        "end": "2027-06-13"
+      },
+      "status": "scheduled"
+    },
+    {
+      "round": 10,
+      "id": "netherlands",
+      "name": "GP de los Países Bajos",
+      "circuit": "TT Circuit Assen",
+      "location": "Assen",
+      "weekend": {
+        "start": "2027-06-25",
+        "end": "2027-06-27"
+      },
+      "status": "scheduled"
+    },
+    {
+      "round": 11,
+      "id": "germany",
+      "name": "GP de Alemania",
+      "circuit": "Sachsenring",
+      "location": "Hohenstein-Ernstthal",
+      "weekend": {
+        "start": "2027-07-09",
+        "end": "2027-07-11"
+      },
+      "status": "scheduled"
+    },
+    {
+      "round": 12,
+      "id": "czechia",
+      "name": "GP de Chequia",
+      "circuit": "Autodrom Brno",
+      "location": "Brno",
+      "weekend": {
+        "start": "2027-07-16",
+        "end": "2027-07-18"
+      },
+      "status": "scheduled"
+    },
+    {
+      "round": 13,
+      "id": "great-britain",
+      "name": "GP de Gran Bretaña",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "weekend": {
+        "start": "2027-08-13",
+        "end": "2027-08-15"
+      },
+      "status": "scheduled"
+    },
+    {
+      "round": 14,
+      "id": "austria",
+      "name": "GP de Austria",
+      "circuit": "Red Bull Ring - Spielberg",
+      "location": "Spielberg",
+      "weekend": {
+        "start": "2027-08-27",
+        "end": "2027-08-29"
+      },
+      "status": "scheduled"
+    },
+    {
+      "round": 15,
+      "id": "san-marino",
+      "name": "GP de San Marino",
+      "circuit": "Misano World Circuit Marco Simoncelli",
+      "location": "Misano",
+      "weekend": {
+        "start": "2027-09-10",
+        "end": "2027-09-12"
+      },
+      "status": "scheduled"
+    },
+    {
+      "round": 16,
+      "id": "aragon",
+      "name": "GP de Aragón",
+      "circuit": "MotorLand Aragón",
+      "location": "Alcañiz",
+      "weekend": {
+        "start": "2027-09-17",
+        "end": "2027-09-19"
+      },
+      "status": "scheduled"
+    },
+    {
+      "round": 17,
+      "id": "portugal",
+      "name": "GP de Portugal",
+      "circuit": "Autódromo Internacional do Algarve",
+      "location": "Portimão",
+      "weekend": {
+        "start": "2027-10-01",
+        "end": "2027-10-03"
+      },
+      "status": "scheduled"
+    },
+    {
+      "round": 18,
+      "id": "japan",
+      "name": "GP de Japón",
+      "circuit": "Mobility Resort Motegi",
+      "location": "Motegi",
+      "weekend": {
+        "start": "2027-10-15",
+        "end": "2027-10-17"
+      },
+      "status": "scheduled"
+    },
+    {
+      "round": 19,
+      "id": "malaysia",
+      "name": "GP de Malasia",
+      "circuit": "Petronas Sepang International Circuit",
+      "location": "Sepang",
+      "weekend": {
+        "start": "2027-10-22",
+        "end": "2027-10-24"
+      },
+      "status": "scheduled"
+    },
+    {
+      "round": 20,
+      "id": "indonesia",
+      "name": "GP de Indonesia",
+      "circuit": "Pertamina Mandalika International Circuit",
+      "location": "Mandalika",
+      "weekend": {
+        "start": "2027-10-29",
+        "end": "2027-10-31"
+      },
+      "status": "scheduled"
+    },
+    {
+      "round": 21,
+      "id": "australia",
+      "name": "GP de Australia",
+      "circuit": "Adelaide Street Circuit",
+      "location": "Adelaide",
+      "weekend": {
+        "start": "2027-11-12",
+        "end": "2027-11-14"
+      },
+      "status": "scheduled"
+    },
+    {
+      "round": 22,
+      "id": "valencia",
+      "name": "GP de Valencia",
+      "circuit": "Circuit Ricardo Tormo",
+      "location": "Cheste",
+      "weekend": {
+        "start": "2027-11-26",
+        "end": "2027-11-28"
+      },
+      "status": "scheduled"
+    }
+  ]
+}
