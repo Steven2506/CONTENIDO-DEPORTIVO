@@ -12,3 +12,59 @@
 
 .motogp-standings-tabs{display:flex;gap:5px;margin:0 0 10px;padding:3px;border:1px solid #ffffff12;border-radius:7px;background:#0004}.motogp-standings-tabs button{flex:1;padding:7px 8px;border:0;border-radius:5px;background:transparent;color:#99949e;font:inherit;font-size:.62rem;font-weight:900;cursor:pointer}.motogp-standings-tabs button[aria-selected="true"]{background:#fa334b20;color:#fff;box-shadow:inset 0 -2px var(--moto-red)}.motogp-standings-tabs button:focus-visible{outline:2px solid var(--moto-orange);outline-offset:2px}.motogp-standings-list{display:grid;gap:4px}.motogp-standing-row{display:grid;grid-template-columns:20px minmax(0,1fr) auto;gap:8px;align-items:center;padding:7px 6px;border-bottom:1px solid #ffffff0c}.motogp-standing-row>b{color:#8c8791;font-size:.64rem}.motogp-standing-row>span{min-width:0;color:#e7e2e8;font-size:.64rem;font-weight:850}.motogp-standing-row>span small{display:block;overflow:hidden;color:#88828c;font-size:.52rem;font-weight:500;text-overflow:ellipsis;white-space:nowrap}.motogp-standing-row>strong{color:#f2edf2;font-size:.63rem;font-variant-numeric:tabular-nums}.motogp-standing-row>strong small{color:#918b96;font-size:.48rem}.motogp-standings-updated{margin:8px 0 0;color:#88828c;font-size:.52rem}
 
+
+
+/* =========================================================
+   WOLFGAMES + MOTOGP · Navegación compartida con Race Control
+   Navegación global arriba; navegación Pit Wall local debajo.
+   ========================================================= */
+.motogp-app-shell{display:block;min-height:100vh}
+.motogp-sidebar{position:sticky;top:0;z-index:30;width:100%;height:auto;min-height:0;display:block;padding:12px clamp(14px,2.4vw,36px);border:0;border-bottom:1px solid #ffffff20;background:#0b0c0ff5;backdrop-filter:blur(16px)}
+.motogp-navigation-inner{display:flex;align-items:center;gap:clamp(12px,1.8vw,24px);width:100%;min-width:0}
+.motogp-brand{display:flex;flex:0 0 auto;align-items:center;gap:12px;padding:0;color:#f5f4f0;text-decoration:none;white-space:nowrap}
+.motogp-brand-mark{display:grid;place-items:center;width:39px;height:39px;background:linear-gradient(145deg,var(--moto-red),#a91c1b);color:#fff;font-size:1.35rem;font-style:italic;box-shadow:0 0 25px #fa334b35;transform:skew(-7deg)}
+.motogp-brand>span:last-child{font-size:1rem;font-weight:1000;letter-spacing:-.04em}
+.motogp-brand>span:last-child>span{display:block;color:#ff795d;font-size:.57rem;letter-spacing:.24em}
+.motogp-global-nav-wrap{order:2;display:flex;flex:0 1 auto;align-items:center;gap:9px;min-width:0;margin-left:auto;padding-left:clamp(10px,1.5vw,20px);border-left:1px solid #ffffff24}
+.motogp-global-nav-label{color:#777e89;font-size:.53rem;font-weight:950;letter-spacing:.15em}
+.motogp-global-nav{display:flex;align-items:center;gap:5px;min-width:0}
+.motogp-global-nav a{display:block;min-height:0;padding:8px 10px;border:0;border-radius:9px;background:transparent;color:#e9e7ef;text-decoration:none!important;font-size:.8rem;font-weight:750;line-height:1.4;white-space:nowrap;box-shadow:none;transition:background .2s ease,color .2s ease}
+.motogp-global-nav a:hover,.motogp-global-nav a:focus-visible{border:0;background:rgba(162,0,255,.18);color:#fff;text-decoration:none!important;box-shadow:inset 0 0 0 1px var(--border)}
+.motogp-section-menu{order:3;position:relative;display:block;flex:0 1 auto;min-width:0}
+.motogp-section-menu>summary{display:none}
+.motogp-side-nav{display:flex;align-items:center;justify-content:flex-start;flex-wrap:wrap;gap:5px;min-width:0}
+.motogp-side-nav a{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:38px;padding:0 10px;border:1px solid #ffffff18;border-bottom:2px solid transparent;border-radius:2px;background:#111318;color:#aaa5ae;text-decoration:none!important;font-size:.63rem;font-weight:800;white-space:nowrap;transition:background .18s,border-color .18s,color .18s}
+.motogp-side-nav a>span{width:auto;color:#88818b;font-size:.9rem}
+.motogp-side-nav a:hover,.motogp-side-nav a:focus-visible{border-color:#ffffff40;background:#ffffff0b;color:#fff;text-decoration:none!important}
+.motogp-side-nav a.is-active{border-color:#fa334b66;border-bottom-color:var(--moto-red);background:linear-gradient(180deg,#fa334b20,#fa334b06);color:#fff}
+.motogp-side-nav a.is-active>span{color:#ff795d}
+.motogp-topbar{position:relative;top:auto}
+@media(max-width:1120px){
+ .motogp-navigation-inner{gap:10px}
+ .motogp-global-nav-wrap{gap:5px;padding-left:10px}
+ .motogp-global-nav-label{display:none}
+ .motogp-global-nav a{padding:8px 9px;font-size:.75rem}
+ .motogp-side-nav a{padding-right:8px;padding-left:8px;font-size:.59rem}
+}
+@media(max-width:760px){
+ .motogp-sidebar{padding:10px 14px}
+ .motogp-navigation-inner{display:grid;grid-template-columns:minmax(0,1fr);gap:9px;align-items:stretch}
+ .motogp-brand{grid-row:1;grid-column:1}
+ .motogp-global-nav-wrap{grid-row:2;grid-column:1;display:flex;width:100%;max-width:none;margin:0;padding:0 0 8px;border:0;border-bottom:1px solid #ffffff20}
+ .motogp-global-nav-label{display:none}
+ .motogp-global-nav{display:flex;width:100%;flex-wrap:nowrap;gap:6px}
+ .motogp-global-nav a{display:flex;flex:1 1 0;align-items:center;justify-content:center;min-width:0;min-height:38px;padding:8px 6px;font-size:.7rem;text-align:center}
+ .motogp-section-menu{grid-row:3;grid-column:1;display:block;position:relative;width:100%;min-width:0}
+ .motogp-section-menu>summary{display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;min-height:42px;padding:0 12px;border:1px solid #ff7b3566;border-left:3px solid var(--moto-red);border-radius:2px;background:linear-gradient(100deg,#211519,#14171c);color:#f1f2f4;font-size:.67rem;font-weight:900;letter-spacing:.09em;list-style:none;cursor:pointer;text-decoration:none;transition:border-color .18s,background .18s,color .18s}
+ .motogp-section-menu>summary::-webkit-details-marker{display:none}
+ .motogp-menu-chevron{color:var(--moto-orange);font-size:1.05rem}
+ .motogp-section-menu>summary:hover,.motogp-section-menu>summary:focus-visible,.motogp-section-menu[open]>summary{border-color:#ff7b3588;border-left-color:var(--moto-red);background:linear-gradient(100deg,#30171e,#17191e);color:#fff}
+ .motogp-section-menu .motogp-side-nav{display:none;position:absolute;top:calc(100% + 5px);left:0;right:0;z-index:40;width:100%;padding:7px;border:1px solid #ff7b3555;background:#101318;box-shadow:0 16px 35px #000b}
+ .motogp-section-menu[open] .motogp-side-nav{display:grid;gap:4px}
+ .motogp-section-menu .motogp-side-nav a{display:flex;justify-content:flex-start;width:100%;min-height:42px;padding:0 11px;border:1px solid transparent;border-left:3px solid transparent;border-bottom:1px solid #ffffff12;border-radius:2px;background:transparent;color:#b9bbc1;font-size:.72rem;text-decoration:none!important}
+ .motogp-section-menu .motogp-side-nav a:hover,.motogp-section-menu .motogp-side-nav a:focus-visible{border-color:#ffffff24;border-left-color:var(--moto-orange);background:#ffffff09;color:#fff;text-decoration:none!important}
+ .motogp-section-menu .motogp-side-nav a.is-active{border-color:#fa334b55;border-left-color:var(--moto-red);border-bottom-color:#fa334b55;background:linear-gradient(90deg,#fa334b20,#fa334b05);color:#fff}
+ .motogp-topbar{position:relative;min-height:48px}
+ .motogp-main{width:calc(100% - 28px);padding-top:18px}
+}
+@media(max-width:390px){.motogp-global-nav{gap:4px}.motogp-global-nav a{padding:8px 4px;font-size:.65rem;letter-spacing:0}}

@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#101014">
   <title>MotoGP 2026 · WOLFGAMES</title>
   <link rel="stylesheet" href="diseno.css?v=20261223-no-purple1">
-  <link rel="stylesheet" href="motogp-home.css?v=20261001-motogp-results1">
+  <link rel="stylesheet" href="motogp-home.css?v=20261229-nav-mobile1">
   <link rel="stylesheet" href="wolfgames-ui.css?v=20261222-ui1">
   <script src="site.js?v=20261102-connectivity1" defer></script>
   <script src="motorsport-core.js?v=20260930-points8-9" defer></script>
@@ -18,14 +18,27 @@
   <script src="particles.js?v=20260914-performance1" defer></script>
 </head>
 <body class="motogp-page"><a class="skip-link" href="#contenido">Saltar al contenido</a>
-  <div class="wolf-app-shell">
-    <aside class="wolf-sidebar" aria-label="Navegación WOLFGAMES">
-      <a class="wolf-sidebar-brand" href="index.html"><span class="wolf-sidebar-brand-mark">W</span><span>WOLFGAMES<small>MOTORSPORT DIVISION</small></span></a>
-      <div class="wolf-sidebar-label">RACE OPERATIONS</div>
-      <nav class="wolf-sidebar-nav"><a href="index.html"><span>⌂</span> Inicio</a><a href="F1.html"><span>▦</span> F1 · Race Control</a><a href="MotoGP.html" aria-current="page"><span>◈</span> MotoGP · Pit Wall</a><a href="deportes.html"><span>♜</span> Fútbol</a><a href="directos.html"><span>▶</span> Gaming & contenido</a></nav>
-      <div class="wolf-sidebar-bottom"><span class="wolf-sidebar-indicator"></span><div><strong>PIT WALL ONLINE</strong><small>WOLFGAMES · MOTOGP</small></div></div>
+  <div class="motogp-app-shell">
+    <aside class="motogp-sidebar" aria-label="Navegación de WOLFGAMES y MotoGP">
+      <div class="motogp-navigation-inner">
+        <a class="motogp-brand" href="index.html"><span class="motogp-brand-mark">W</span><span>WOLFGAMES<span>PIT WALL</span></span></a>
+        <div class="motogp-global-nav-wrap"><span class="motogp-global-nav-label">WOLFGAMES</span>
+          <nav class="motogp-global-nav" aria-label="Navegación global WOLFGAMES">
+            <a href="index.html">HQ</a><a href="F1.html">F1</a><a href="deportes.html">Fútbol</a><a href="directos.html">Gaming</a>
+          </nav>
+        </div>
+        <details class="motogp-section-menu">
+          <summary aria-label="Abrir navegación interna de MotoGP"><span>SECCIONES MOTOGP</span><span class="motogp-menu-chevron" aria-hidden="true">⌄</span></summary>
+          <nav class="motogp-side-nav" aria-label="Navegación interna de MotoGP">
+            <a class="is-active" href="#motogp-dashboard"><span>▦</span> Dashboard</a>
+            <a href="#motogp-calendar"><span>◷</span> Calendario</a>
+            <a href="#motogp-standings"><span>♜</span> Clasificación</a>
+            <a href="#motogp-results"><span>▤</span> Últimos resultados</a>
+          </nav>
+        </details>
+      </div>
     </aside>
-    <div class="wolf-workspace"><div class="wolf-topbar" data-site-header data-title="MOTOGP · PIT WALL"></div>
+    <div class="motogp-workspace"><div class="motogp-topbar" data-site-header data-title="MOTOGP · PIT WALL"></div>
   <main id="contenido" class="motogp-main wolf-main">
     <header class="motogp-hero">
       <div class="motogp-hero-copy">
@@ -45,7 +58,7 @@
       <div class="motogp-track-line" aria-hidden="true"></div>
     </header>
 
-    <section class="motogp-dashboard" aria-label="Resumen del campeonato">
+    <section id="motogp-dashboard" class="motogp-dashboard" aria-label="Resumen del campeonato">
       <article class="motogp-panel motogp-next-panel">
         <div class="motogp-panel-label"><span>NEXT ON TRACK</span><span>01</span></div>
         <div class="motogp-next-main"><div>
@@ -60,7 +73,7 @@
         <ul id="next-moto-sessions" class="motogp-session-list" aria-live="polite"></ul>
       </article>
 
-      <article class="motogp-panel">
+      <article id="motogp-standings" class="motogp-panel">
         <div class="motogp-panel-label"><span>CHAMPIONSHIP</span><span>02</span></div>
         <h2>Clasificaciones</h2>
         <div class="motogp-standings-tabs" role="tablist" aria-label="Clasificaciones oficiales de MotoGP">
@@ -73,7 +86,7 @@
         <a id="motogp-standings-link" class="motogp-inline-link" href="https://www.motogp.com/en/world-standing/2026/motogp/championship-standings" target="_blank" rel="noopener noreferrer">Clasificación oficial MotoGP ↗</a>
       </article>
 
-      <article class="motogp-panel motogp-result-panel">
+      <article id="motogp-results" class="motogp-panel motogp-result-panel">
         <div class="motogp-panel-label"><span>LAST GRAND PRIX</span><span>03</span></div>
         <div class="motogp-result-number" aria-hidden="true">02</div>
         <h2>Último Gran Premio</h2>
