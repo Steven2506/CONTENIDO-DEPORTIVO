@@ -61,7 +61,7 @@ const APP_SHELL=[
   "./diseno.css?v=20261223-no-purple1",
   "./wolfgames-ui.css?v=20261223-hq-full-artwork1",
   "./assets/images/wolfgames-hq-sports-hero.jpg",
-  "./f1.css",
+  "./f1.css?v=20261229-nav-final2",
   "./f1-home.css",
   "./motogp-home-card.css",
   "./gp.css",
