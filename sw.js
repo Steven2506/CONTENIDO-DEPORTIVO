@@ -1,6 +1,6 @@
 "use strict";
 
-const CACHE_VERSION="wolfgames-pwa-20261223-hq-full-artwork1";
+const CACHE_VERSION="wolfgames-pwa-20261229-nav-cache-fix1";
 const SHELL_CACHE=`${CACHE_VERSION}-shell`;
 const RUNTIME_CACHE=`${CACHE_VERSION}-runtime`;
 const APP_SHELL=[
@@ -160,7 +160,7 @@ async function networkFirst(request,{offline=false}={}){
 }
 
 async function cacheFirst(request){
-  const cached=await caches.match(request,{ignoreSearch:true});
+  const cached=await caches.match(request);
   if(cached)return cached;
   const response=await fetch(request);
   if(response.ok)(await caches.open(RUNTIME_CACHE)).put(request,response.clone());
