@@ -125,12 +125,14 @@ test("el núcleo comparte estados de sesión sin cruzar calendarios deportivos",
 test("MotoGP carga el calendario y añade identidad de ficha a todas las rondas",()=>{
   const context={Date,Intl};context.window=context;context.globalThis=context;vm.createContext(context);vm.runInContext(fs.readFileSync("motorsport-core.js","utf8"),context);vm.runInContext(fs.readFileSync("motogpcalendar.js","utf8"),context);
   assert.equal(context.MotoGPSchedule.calendar.length,22);
-  assert.equal(context.MotoGPSchedule.calendar.find(race=>race.id==="japan")?.name,"GP Japón 🇯🇵");
+  assert.equal(context.MotoGPSchedule.season,2027);
+  assert(context.MotoGPSchedule.calendar.every(race=>race.year===2027&&race.sessions.some(session=>session.name==="Tissot Sprint")));
+  assert.equal(context.MotoGPSchedule.calendar.find(race=>race.id==="japan")?.name,"GP de Japón");
   assert(context.MotoGPSchedule.calendar.every(race=>race.country&&race.accent&&race.id));
   const japan=context.MotoGPSchedule.calendar.find(race=>race.id==="japan"),australia=context.MotoGPSchedule.calendar.find(race=>race.id==="australia");
-  assert.equal(japan.sessions.filter(session=>session.name.startsWith("Clasificación")).length,2);
-  assert.equal(australia.date,"2026-10-23T09:00:00+11:00");
-  assert.match(context.motoCalendarUrl(australia),/dates=20261023\/20261026/);
+  assert.equal(japan.sessions.filter(session=>session.name==="Grand Prix Qualifying").length,1);
+  assert.equal(australia.date,"2027-11-12T09:00:00+10:30");
+  assert.match(context.motoCalendarUrl(australia),/dates=20271112\/20271115/);
 });
 
 test("la ficha MotoGP pinta el GP solicitado y declara pendientes los datos no disponibles",()=>{
@@ -138,8 +140,8 @@ test("la ficha MotoGP pinta el GP solicitado y declara pendientes los datos no d
   const context={Date,Intl,URLSearchParams,location:{search:"?id=japan"},document:{title:"",body:{style:{setProperty(){}}},documentElement:{style:{setProperty(){}}},getElementById:element,querySelector:()=>element("gp-countdown-kicker")},setInterval(){}};
   context.window=context;context.globalThis=context;vm.createContext(context);
   for(const file of ["motorsport-core.js","motogpcalendar.js","motogp-gp.js"])vm.runInContext(fs.readFileSync(file,"utf8"),context);
-  assert.equal(element("gp-title").textContent,"GP Japón 🇯🇵");
-  assert.match(element("gp-sessions").innerHTML,/Clasificación Q1/);
+  assert.equal(element("gp-title").textContent,"GP de Japón");
+  assert.match(element("gp-sessions").innerHTML,/Grand Prix Qualifying/);
   assert.match(element("gp-results").innerHTML,/Datos de esta sesión pendientes/);
   assert.match(element("gp-conditions").innerHTML,/Condiciones pendientes/);
 });

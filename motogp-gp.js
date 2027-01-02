@@ -11,7 +11,7 @@
 
   const resultRecord=officialResults[race.round]||null;
   document.title=`${race.name} · MotoGP · WOLFGAMES`;document.body.style.setProperty("--gp-accent",race.accent);
-  $("gp-country").textContent=`${race.flag} ${race.country}`;$("gp-title").textContent=race.name;$("gp-circuit-name").textContent=race.circuit;$("gp-round").textContent=`${race.round} / ${motogpCalendar.length}`;$("gp-dates").textContent=race.label;$("gp-location").textContent=`${race.circuit} · ${race.country}`;
+  $("gp-country").textContent=`${race.flag} ${race.country}`;$("gp-title").textContent=race.name;$("gp-circuit-name").textContent=race.circuit;$("gp-round").textContent=`${race.round} / ${motogpCalendar.length}`;$("gp-dates").textContent=race.label;$("gp-location").textContent=`${race.circuit} · ${race.country}${race.homologationStatus?` · ${race.homologationStatus}`:""}`;
 
   const sessions=race.sessions||[],lastEnd=motorsportRaceEnd("motogp",race),now=Date.now();
   $("gp-status").textContent=now>lastEnd?"FIN DE SEMANA FINALIZADO":sessions.some(session=>motoSessionState(session,now)==="live")?"EN CURSO":now>new Date(race.date).getTime()?"PROGRAMA PENDIENTE":"PRÓXIMAMENTE";
@@ -19,8 +19,8 @@
   if(sessions.length){
     $("gp-sessions").innerHTML=sessions.map((session,index)=>{
       const view=motorsportSessionView("motogp",session),label={live:"EN DIRECTO",finished:"FINALIZADA",upcoming:"PRÓXIMA",pending:"PENDIENTE",postponed:"APLAZADA",cancelled:"CANCELADA"}[view.status]||"PENDIENTE",stamp=new Intl.DateTimeFormat("es-ES",{weekday:"short",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit",timeZone:window.WolfTimezone?.get()||"Europe/Madrid"}).format(new Date(view.start));
-      return `<li class="gp-session ${view.status==="live"?"is-live":""}"><span class="gp-session-number">${String(index+1).padStart(2,"0")}</span><span class="gp-session-info"><strong>${esc(view.name)}</strong><small>${esc(stamp)}</small></span><span class="status">${label}</span><a class="gp-result-link" href="#moto-result-${index}">Datos de sesión ↘</a></li>`;
-    }).join("");
+      return `<li class="gp-session ${view.status==="live"?"is-live":""}"><span class="gp-session-number">${String(index+1).padStart(2,"0")}</span><span class="gp-session-info"><strong>${esc(session.day||"")} · ${esc(session.category||"MotoGP")} · ${esc(view.name)}</strong><small>${esc(stamp)} · ${session.duration?`${session.duration} min`:"duración pendiente"}</small></span><span class="status">${label}</span><a class="gp-result-link" href="#moto-result-${index}">Datos de sesión ↘</a></li>`;
+    }).join("") + (race.pendingSessions||[]).map(item=>`<li class="gp-session gp-session-pending"><span class="gp-session-number">—</span><span class="gp-session-info"><strong>${esc(item.day)} · ${esc(item.category)} · ${esc(item.name)}</strong><small>${esc(item.detail)}</small></span><span class="status">PENDIENTE</span></li>`).join("");
     $("gp-results").innerHTML=sessions.map((session,index)=>{
       const info=resultRecord?.sessions?.[session.name];
       return `<article class="gp-result-panel" id="moto-result-${index}"><div><p class="eyebrow">${esc(session.name)}</p><h3>${info?.classificationType==="podium"?"Podio oficial":info?"Primeros puestos oficiales":"Resultado de sesión"}</h3></div>${info?motoResultTable(info):pending("Datos de esta sesión pendientes","Se incorporarán cuando tengamos una clasificación oficial disponible para esta sesión.")}</article>`;
