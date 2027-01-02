@@ -23,7 +23,7 @@ class SeasonCompletionTests(unittest.TestCase):
     def test_all_22_local_rounds_finished(self):
         self.assertTrue(sync.season_is_complete(self.races, self.today))
 
-    def test_repository_2026_calendar_is_in_off_season(self):
+    def test_repository_2027_calendar_is_not_in_off_season_yet(self):
         actual_races = sync.calendar_races()
         self.assertEqual(len(actual_races), 22)
         self.assertEqual([race["round"] for race in actual_races], list(range(1, 23)))
