@@ -11,7 +11,7 @@
 
   const resultRecord=officialResults[race.round]||null;
   document.title=`${race.name} · MotoGP · WOLFGAMES`;document.body.style.setProperty("--gp-accent",race.accent);
-  $("gp-country").textContent=`${race.flag} ${race.country}`;$("gp-title").textContent=race.name;$("gp-circuit-name").textContent=race.circuit;$("gp-round").textContent=`${race.round} / ${motogpCalendar.length}`;$("gp-dates").textContent=race.label;$("gp-location").textContent=`${race.circuit} · ${race.country}`;
+  $("gp-country").textContent=`${race.flag} ${race.country}`;$("gp-title").textContent=race.name;$("gp-circuit-name").textContent=race.circuit;$("gp-round").textContent=`${race.round} / ${motogpCalendar.length}`;$("gp-dates").textContent=race.label;$("gp-location").textContent=`${race.circuit} · ${race.country}${race.homologationStatus?` · ${race.homologationStatus}`:""}`;
 
   const sessions=race.sessions||[],lastEnd=motorsportRaceEnd("motogp",race),now=Date.now();
   $("gp-status").textContent=now>lastEnd?"FIN DE SEMANA FINALIZADO":sessions.some(session=>motoSessionState(session,now)==="live")?"EN CURSO":now>new Date(race.date).getTime()?"PROGRAMA PENDIENTE":"PRÓXIMAMENTE";
