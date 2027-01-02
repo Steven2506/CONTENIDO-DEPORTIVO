@@ -124,7 +124,9 @@ test("el núcleo comparte estados de sesión sin cruzar calendarios deportivos",
 
 test("MotoGP carga el calendario y añade identidad de ficha a todas las rondas",()=>{
   const context={Date,Intl};context.window=context;context.globalThis=context;vm.createContext(context);vm.runInContext(fs.readFileSync("motorsport-core.js","utf8"),context);vm.runInContext(fs.readFileSync("motogpcalendar.js","utf8"),context);
-  assert.equal(context.MotoGPSchedule.calendar.length,22);\n  assert.equal(context.MotoGPSchedule.season,2027);\n  assert(context.MotoGPSchedule.calendar.every(race=>race.year===2027&&race.sessions.some(session=>session.name==="Tissot Sprint")));
+  assert.equal(context.MotoGPSchedule.calendar.length,22);
+  assert.equal(context.MotoGPSchedule.season,2027);
+  assert(context.MotoGPSchedule.calendar.every(race=>race.year===2027&&race.sessions.some(session=>session.name==="Tissot Sprint")));
   assert.equal(context.MotoGPSchedule.calendar.find(race=>race.id==="japan")?.name,"GP de Japón");
   assert(context.MotoGPSchedule.calendar.every(race=>race.country&&race.accent&&race.id));
   const japan=context.MotoGPSchedule.calendar.find(race=>race.id==="japan"),australia=context.MotoGPSchedule.calendar.find(race=>race.id==="australia");
