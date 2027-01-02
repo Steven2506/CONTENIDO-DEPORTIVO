@@ -14,7 +14,7 @@ import update_motogp_schedule as sync
 
 class SeasonCompletionTests(unittest.TestCase):
     def setUp(self):
-        self.today = date(2026, 12, 14)
+        self.today = date(2027, 1, 2)
         self.races = [
             {"date": (date(2026, 1, 2) + timedelta(days=7 * i)).isoformat()}
             for i in range(22)
@@ -26,7 +26,9 @@ class SeasonCompletionTests(unittest.TestCase):
     def test_repository_2026_calendar_is_in_off_season(self):
         actual_races = sync.calendar_races()
         self.assertEqual(len(actual_races), 22)
-        self.assertTrue(sync.season_is_complete(actual_races, date(2026, 12, 14)))
+        self.assertEqual([race["round"] for race in actual_races], list(range(1, 23)))
+        self.assertTrue(all(race["date"].startswith("2027-") for race in actual_races))
+        self.assertFalse(sync.season_is_complete(actual_races, date(2027, 1, 2)))
 
     def test_missing_round_does_not_confirm_completion(self):
         self.assertFalse(sync.season_is_complete(self.races[:-1], self.today))
