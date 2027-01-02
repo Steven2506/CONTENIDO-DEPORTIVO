@@ -1629,6 +1629,7 @@ const motogpCalendar = [
     ]
   }
 ];
+motogpCalendar.forEach(race=>{race.pendingSessions=[{day:"VIERNES",category:"Moto3 / Moto2",name:"Entrenamientos y práctica clasificatoria",detail:"Horario por categoría pendiente del programa individual."},{day:"VIERNES",category:"MotoGP",name:"FP2",detail:"La sesión finaliza a las 15:45; falta confirmar la hora de inicio."},{day:"SÁBADO",category:"MotoGP",name:"FP3",detail:"Hora individual pendiente."},{day:"SÁBADO",category:"Moto3 / Moto2",name:"Entrenamientos y clasificaciones",detail:"Horario por categoría pendiente del programa individual."},{day:"SÁBADO",category:"MotoGP",name:"Hero Walk y actividades",detail:"Integrados en el programa del sábado; hora pendiente."}];});
 function motoWeekendEnd(race){return motorsportRaceEnd("motogp",race);}
 function getNextMotoGP(now=Date.now()){return motorsportNextRace("motogp",motogpCalendar,now)||null;}
 function getLastMotoGP(){return [...motogpCalendar].filter(race=>motoWeekendEnd(race)<=Date.now()).pop()||null;}
