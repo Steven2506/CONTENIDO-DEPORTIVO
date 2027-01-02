@@ -46,7 +46,7 @@ function setupMotoStandingsTabs(){
   tabs.forEach(tab=>tab.addEventListener("click",()=>{
     tabs.forEach(item=>{const selected=item===tab;item.setAttribute("aria-selected",String(selected));item.tabIndex=selected?0:-1;const panel=document.getElementById(item.getAttribute("aria-controls"));if(panel)panel.hidden=!selected;});
     const key=tab.dataset.motogpStandingsTab,link=document.getElementById("motogp-standings-link"),snapshot=window.MOTOGP_OFFICIAL_RESULTS?.currentStandings;
-    if(link&&snapshot)link.href=key==="constructors"?snapshot.constructorsSourceUrl:"https://www.motogp.com/en/world-standing/2026/motogp/championship-standings";
+    if(link&&snapshot)link.href=key==="constructors"?snapshot.constructorsSourceUrl:"https://www.motogp.com/en/world-standing/2027/motogp/championship-standings";
   }));
   tabs.forEach((tab,index)=>tab.addEventListener("keydown",event=>{if(!["ArrowLeft","ArrowRight"].includes(event.key))return;event.preventDefault();tabs[(index+(event.key==="ArrowRight"?1:tabs.length-1))%tabs.length].focus();tabs[(index+(event.key==="ArrowRight"?1:tabs.length-1))%tabs.length].click();}));
 }
