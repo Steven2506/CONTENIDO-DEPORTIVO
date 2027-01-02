@@ -48,7 +48,7 @@ def api_json(path: str, params: dict | None = None):
 
 def calendar_races() -> list[dict]:
     source = CALENDAR_FILE.read_text(encoding="utf-8")
-    match = re.search(r"const motogpCalendar\\s*=\\s*(\\[.*?\\]);", source, re.DOTALL)
+    match = re.search(r"const motogpCalendar\s*=\s*(\[.*?\]);", source, re.DOTALL)
     if not match:
         raise RuntimeError("No se encontró el array oficial de MotoGP 2027")
     try:
@@ -154,7 +154,13 @@ def main() -> int:
         )
         return 0
 
-    # El API legado todavía devuelve el esquema anterior (Practice/Warm Up).\n    # No permitir que sobrescriba el nuevo formato 2027 ni las horas oficiales locales.\n    if SEASON == 2027:\n        print("Sincronización automática pausada: el formato 2027 requiere validar el nuevo esquema de sesiones por categoría antes de aceptar datos del API.")\n        return 0\n\n    seasons = api_json("results/seasons")
+    # El API legado todavía devuelve el esquema anterior (Practice/Warm Up).
+    # No permitir que sobrescriba el nuevo formato 2027 ni las horas oficiales locales.
+    if SEASON == 2027:
+        print("Sincronización automática pausada: el formato 2027 requiere validar el nuevo esquema de sesiones por categoría antes de aceptar datos del API.")
+        return 0
+
+    seasons = api_json("results/seasons")
     season = next((item for item in seasons if item.get("year") == SEASON), None)
     if not season or not season.get("id"):
         raise RuntimeError(f"MotoGP no devolvió el identificador de la temporada {SEASON}")
