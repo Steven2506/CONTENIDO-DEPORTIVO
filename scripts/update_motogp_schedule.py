@@ -14,7 +14,7 @@ import requests
 
 ROOT = Path(__file__).resolve().parents[1]
 API = "https://api.motogp.pulselive.com/motogp/v1"
-SEASON = 2026
+SEASON = 2027
 CATEGORY_UUID = "e8c110ad-64aa-4e8e-8a86-f2f152f6a942"
 DATA_FILE = ROOT / "motogp-schedule-data.js"
 CALENDAR_FILE = ROOT / "motogpcalendar.js"
@@ -48,15 +48,23 @@ def api_json(path: str, params: dict | None = None):
 
 def calendar_races() -> list[dict]:
     source = CALENDAR_FILE.read_text(encoding="utf-8")
-    block = source.split("].map(([name,circuit,date,label],i)=>", 1)[0]
-    rows = re.findall(r'^\s*\["([^"]+)","([^"]+)","([^"]+)","([^"]+)"\],?\s*$', block, re.MULTILINE)
-    if len(rows) != 22:
-        raise RuntimeError(f"El calendario local no contiene 22 rondas reconocibles (recibidas: {len(rows)})")
+    match = re.search(r"const motogpCalendar\\s*=\\s*(\\[.*?\\]);", source, re.DOTALL)
+    if not match:
+        raise RuntimeError("No se encontró el array oficial de MotoGP 2027")
+    try:
+        rows = json.loads(match.group(1))
+    except json.JSONDecodeError as error:
+        raise RuntimeError("El calendario MotoGP 2027 no contiene JSON válido") from error
+    if not isinstance(rows, list) or len(rows) != 22:
+        raise RuntimeError(f"El calendario local no contiene 22 rondas reconocibles (recibidas: {len(rows) if isinstance(rows, list) else 0})")
+    if [row.get("round") for row in rows] != list(range(1, 23)):
+        raise RuntimeError("El calendario MotoGP 2027 no conserva el orden oficial de las 22 rondas")
+    if any(row.get("year") != 2027 or not row.get("id") for row in rows):
+        raise RuntimeError("El calendario contiene una ronda sin identidad de temporada 2027")
     return [
-        {"round": index, "name": name, "circuit": circuit, "date": start}
-        for index, (name, circuit, start, _label) in enumerate(rows, start=1)
+        {"round": row["round"], "name": row["name"], "circuit": row["circuit"], "date": row["date"]}
+        for row in rows
     ]
-
 
 def event_sessions(event_id: str) -> list[dict]:
     sessions = api_json(
@@ -146,7 +154,7 @@ def main() -> int:
         )
         return 0
 
-    seasons = api_json("results/seasons")
+    # El API legado todavía devuelve el esquema anterior (Practice/Warm Up).\n    # No permitir que sobrescriba el nuevo formato 2027 ni las horas oficiales locales.\n    if SEASON == 2027:\n        print("Sincronización automática pausada: el formato 2027 requiere validar el nuevo esquema de sesiones por categoría antes de aceptar datos del API.")\n        return 0\n\n    seasons = api_json("results/seasons")
     season = next((item for item in seasons if item.get("year") == SEASON), None)
     if not season or not season.get("id"):
         raise RuntimeError(f"MotoGP no devolvió el identificador de la temporada {SEASON}")
